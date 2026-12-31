@@ -1,0 +1,35 @@
+===ZA===
+    versionCode=3101 minSdk=29 targetSdk=34
+    versionName=3.10.1
+===OMNI===
+    versionCode=280 minSdk=29 targetSdk=34
+    versionName=2.8.0
+===HOME===
+com.sec.android.app.launcher
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.sec.android.app.launcher/.activities.LauncherActivity
+===PROCS===
+15947
+===CRASH===
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.moveToState(FragmentManager.java:1455)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.dispatchStateChange(FragmentManager.java:3034)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.dispatchCreate(FragmentManager.java:2941)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.FragmentController.dispatchCreate(FragmentController.java:252)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.FragmentActivity.onCreate(FragmentActivity.java:219)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at com.tom.rv2ide.app.BaseIDEActivity.onCreate(BaseIDEActivity.kt:54)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at com.tom.rv2ide.app.EdgeToEdgeIDEActivity.onCreate(EdgeToEdgeIDEActivity.kt:114)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at com.tom.rv2ide.activities.editor.BaseEditorActivity.onCreate(BaseEditorActivity.kt:683)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at com.tom.rv2ide.activities.editor.ProjectHandlerActivity.onCreate(ProjectHandlerActivity.kt:129)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at com.tom.rv2ide.activities.editor.EditorHandlerActivity.onCreate(EditorHandlerActivity.kt:103)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9784)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9753)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1546)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:5111)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	... 17 more
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: Caused by: java.lang.NoSuchMethodException: com.tom.rv2ide.fragments.sidebar.AIPreferencesFragment.<init> []
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at java.lang.Class.getConstructor0(Class.java:3391)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at java.lang.Class.getConstructor(Class.java:2484)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.Fragment.instantiate(Fragment.java:672)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	... 52 more
+===ACTIVEADMINS===
+User 0: admin=com.zachery.omnidevient/.admin.OmniAdminReceiver,DeviceOwner

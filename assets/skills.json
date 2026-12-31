@@ -1,0 +1,1708 @@
+{
+ "generatedBy": "tools/gen_skill_library.py",
+ "note": "One entry per custom skill. Descriptions only — skill bodies never ship in the APK.",
+ "count": 189,
+ "entries": [
+  {
+   "id": "skill:local-gamedev-ai-behavior-trees-utility-ai",
+   "name": "AI Behavior Trees Utility AI",
+   "category": "Gamedev",
+   "summary": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring.",
+   "detail": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or pathfinding (`game-ai`) or Unreal BT, EQS and StateTree (`unreal-behavior-trees`).",
+   "payload": "",
+   "source": "local-gamedev-ai-behavior-trees-utility-ai"
+  },
+  {
+   "id": "skill:local-gamedev-audio-design",
+   "name": "Audio Design",
+   "category": "Gamedev",
+   "summary": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and…",
+   "detail": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to combat, fixing repetitive footsteps or beat sync, or a mix that clips or pumps. Not for the Godot audio API (`godot-audio`).",
+   "payload": "",
+   "source": "local-gamedev-audio-design"
+  },
+  {
+   "id": "skill:local-gamedev-bevy-ecs",
+   "name": "Bevy Ecs",
+   "category": "Gamedev",
+   "summary": "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests.",
+   "detail": "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. Use when Cargo.toml depends on bevy, on a B0001 query-conflict panic, or pre-0.20 code (EventReader, SpriteBundle). Not for engine-neutral AI, generation, physics or shaders (`game-ai`, `procedural-gen`, `physics-tuning`, `shader-programming`).",
+   "payload": "",
+   "source": "local-gamedev-bevy-ecs"
+  },
+  {
+   "id": "skill:local-gamedev-camera-systems",
+   "name": "Camera Systems",
+   "category": "Gamedev",
+   "summary": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen.",
+   "detail": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, jitters while following, shows past the level edge, clips through walls or changes with frame rate. Not for shake (`game-feel`) or physics timestep jitter (`physics-tuning`).",
+   "payload": "",
+   "source": "local-gamedev-camera-systems"
+  },
+  {
+   "id": "skill:local-gamedev-card-game",
+   "name": "Card Game",
+   "category": "Gamedev",
+   "summary": "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles.",
+   "detail": "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles. Use for a Slay the Spire- or Balatro-like or a TCG, or cards that duplicate or streaky shuffles. Pair with the engine skill for card data and hand UI (`godot-resources`, `godot-ui-control`, `unity-scriptableobjects`). Not for grid crawlers (`roguelike`).",
+   "payload": "",
+   "source": "local-gamedev-card-game"
+  },
+  {
+   "id": "skill:local-gamedev-create-game-assets",
+   "name": "Create Game Assets",
+   "category": "Gamedev",
+   "summary": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records.",
+   "detail": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking Steam AI disclosure. Not for engine import (`godot-tilemap`, `godot-animation`, `unity-tilemap-2d`), UI layout (`game-ui-ux`) or sound (`audio-design`).",
+   "payload": "",
+   "source": "local-gamedev-create-game-assets"
+  },
+  {
+   "id": "skill:local-gamedev-defold-core",
+   "name": "Defold Core",
+   "category": "Gamedev",
+   "summary": "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds.",
+   "detail": "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. Use for .collection or .script files, on_input never firing, a proxy that never loads, or \"could not be found when dispatching message\". Not for LÖVE (`love2d-core`), HUD rules (`game-ui-ux`) or physics feel (`physics-tuning`).",
+   "payload": "",
+   "source": "local-gamedev-defold-core"
+  },
+  {
+   "id": "skill:local-gamedev-dialogue-systems",
+   "name": "Dialogue Systems",
+   "category": "Gamedev",
+   "summary": "Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs.",
+   "detail": "Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs. Use for NPC conversations, dialogue trees, barks, .ink or .yarn files, or dialogue that dead-ends. Not for visual-novel backlog and skip (`visual-novel`), quests (`rpg`) or text box widgets (`godot-ui-control`, `game-ui-ux`).",
+   "payload": "",
+   "source": "local-gamedev-dialogue-systems"
+  },
+  {
+   "id": "skill:local-gamedev-ebitengine-game",
+   "name": "Ebitengine Game",
+   "category": "Gamedev",
+   "summary": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds.",
+   "detail": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds. Use when go.mod requires ebiten/v2 or the user wants a game in Go, or on blurry pixel art, missed key presses or stutter. Not for engine patches; pair with `game-feel`, `game-ui-ux` or a genre skill for design.",
+   "payload": "",
+   "source": "local-gamedev-ebitengine-game"
+  },
+  {
+   "id": "skill:local-gamedev-fps-shooter",
+   "name": "Fps Shooter",
+   "category": "Gamedev",
+   "summary": "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits.",
+   "detail": "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`, `unity-physics`).",
+   "payload": "",
+   "source": "local-gamedev-fps-shooter"
+  },
+  {
+   "id": "skill:local-gamedev-game-ai",
+   "name": "Game AI",
+   "category": "Gamedev",
+   "summary": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding.",
+   "detail": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. Use for patrol and chase, \"find a path to the player\", agents stuck on corners or AI that sees through walls. Not for BT or utility code (`ai-behavior-trees-utility-ai`), Unreal AI (`unreal-behavior-trees`) or Unity NavMesh (`unity-navmesh`).",
+   "payload": "",
+   "source": "local-gamedev-game-ai"
+  },
+  {
+   "id": "skill:local-gamedev-game-docs",
+   "name": "Game Docs",
+   "category": "Gamedev",
+   "summary": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker.",
+   "detail": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. Use for \"draft a GDD\", \"spec out this mechanic\", or updating docs after a playtest or code change. Not for building a game when no docs were asked for (`prototype-fast`, `game-jam`), READMEs or level layouts (`level-design`).",
+   "payload": "",
+   "source": "local-gamedev-game-docs"
+  },
+  {
+   "id": "skill:local-gamedev-game-feel",
+   "name": "Game Feel",
+   "category": "Gamedev",
+   "summary": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback.",
+   "detail": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input buffering (`input-systems`), camera follow (`camera-systems`) or HUD layout (`game-ui-ux`).",
+   "payload": "",
+   "source": "local-gamedev-game-feel"
+  },
+  {
+   "id": "skill:local-gamedev-game-jam",
+   "name": "Game Jam",
+   "category": "Gamedev",
+   "summary": "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting.",
+   "detail": "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting. Use for Ludum Dare, GMTK, Global Game Jam or any itch.io jam, a 48-hour game, or \"we're behind, what do we cut\". Not for untimed experiments (`prototype-fast`) or upload commands (`itch-publish`).",
+   "payload": "",
+   "source": "local-gamedev-game-jam"
+  },
+  {
+   "id": "skill:local-gamedev-game-ui-ux",
+   "name": "Game UI UX",
+   "category": "Gamedev",
+   "summary": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility…",
+   "detail": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that break on ultrawide or phones. Pair with `godot-ui-control` or `roblox-ui`. Not for button juice (`game-feel`) or rebinding (`input-systems`).",
+   "payload": "",
+   "source": "local-gamedev-game-ui-ux"
+  },
+  {
+   "id": "skill:local-gamedev-godot-2d-movement",
+   "name": "Godot 2d Movement",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test.",
+   "detail": "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test. Use when a 2D controller will not move, falls through the floor or is_on_floor() is always false. Not for coyote time and jump feel (`platformer`), RigidBody2D, raycasts or 3D (`godot-physics`) or tile levels (`godot-tilemap`).",
+   "payload": "",
+   "source": "local-gamedev-godot-2d-movement"
+  },
+  {
+   "id": "skill:local-gamedev-godot-3d-essentials",
+   "name": "Godot 3d Essentials",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check.",
+   "detail": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check. Use when a 3D scene renders black or washed out, a mesh is invisible, or a child rotates on the wrong axis. Not for spatial shaders (`godot-shaders`), bodies and raycasts (`godot-physics`) or camera feel (`camera-systems`).",
+   "payload": "",
+   "source": "local-gamedev-godot-3d-essentials"
+  },
+  {
+   "id": "skill:local-gamedev-godot-animation",
+   "name": "Godot Animation",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test.",
+   "detail": "Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test. Use when travel() does nothing, an animation will not play, a tween snaps back or the log says \"Animation not found\". Not for easing choices (`game-feel`), sprite art (`create-game-assets`) or Unity (`unity-animation`).",
+   "payload": "",
+   "source": "local-gamedev-godot-animation"
+  },
+  {
+   "id": "skill:local-gamedev-godot-audio",
+   "name": "Godot Audio",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync.",
+   "detail": "Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync. Use when wiring SFX, music or volume sliders in Godot, or a sound is silent, cut off, does not loop or ignores its bus. Not for engine-neutral mixing, ducking or adaptive music (`audio-design`).",
+   "payload": "",
+   "source": "local-gamedev-godot-audio"
+  },
+  {
+   "id": "skill:local-gamedev-godot-csharp",
+   "name": "Godot Csharp",
+   "category": "Gamedev",
+   "summary": "C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript.",
+   "detail": "C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript. Use for .cs scripts in Godot, porting GDScript to C#, a failed build, or a failed web or Android export. Not for GDScript (`godot-gdscript`), Unity C# (`unity-csharp-scripting`) or export presets (`godot-export`).",
+   "payload": "",
+   "source": "local-gamedev-godot-csharp"
+  },
+  {
+   "id": "skill:local-gamedev-godot-export",
+   "name": "Godot Export",
+   "category": "Gamedev",
+   "summary": "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers.",
+   "detail": "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. Use on \"No export template found\", a blank web build, a SharedArrayBuffer error or files missing after export. Not for tests in CI (`godot-gdscript-headless-testing`), store uploads (`steam-publish`, `itch-publish`) or netcode (`godot-multiplayer`).",
+   "payload": "",
+   "source": "local-gamedev-godot-export"
+  },
+  {
+   "id": "skill:local-gamedev-godot-gdscript",
+   "name": "Godot Gdscript",
+   "category": "Gamedev",
+   "summary": "GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code.",
+   "detail": "GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code. Use for .gd parse errors (\"Cannot infer the type\"), a coroutine that never resumes, a null @onready variable or upgrade breakage. Not for signals (`godot-signals-groups`), scenes (`godot-nodes-scenes`), C# (`godot-csharp`) or CI tests (`godot-gdscript-headless-testing`).",
+   "payload": "",
+   "source": "local-gamedev-godot-gdscript"
+  },
+  {
+   "id": "skill:local-gamedev-godot-gdscript-headless-testing",
+   "name": "Godot Gdscript Headless Testing",
+   "category": "Gamedev",
+   "summary": "Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges.",
+   "detail": "Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges. Owns Godot tests in CI. Use for GitHub Actions jobs or a headless run that hangs or exits 0 despite SCRIPT ERROR lines. Not for export in CI (`godot-export`), GDScript language (`godot-gdscript`) or Unity tests (`unity-csharp-scripting`).",
+   "payload": "",
+   "source": "local-gamedev-godot-gdscript-headless-testing"
+  },
+  {
+   "id": "skill:local-gamedev-godot-multiplayer",
+   "name": "Godot Multiplayer",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test.",
+   "detail": "Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test. Use for online or LAN co-op in Godot, or a rejected RPC, spawned nodes missing on clients, or state that does not sync. Not for Roblox (`roblox-networking`), server exports (`godot-export`) or local split-screen (`camera-systems`).",
+   "payload": "",
+   "source": "local-gamedev-godot-multiplayer"
+  },
+  {
+   "id": "skill:local-gamedev-godot-nodes-scenes",
+   "name": "Godot Nodes Scenes",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids.",
+   "detail": "Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids. Use when spawning bullets or enemies, or on \"Node not found\", \"previously freed instance\" or scenes broken after files moved, even if the user only says the project broke. Not for GDScript syntax (`godot-gdscript`) or signals (`godot-signals-groups`).",
+   "payload": "",
+   "source": "local-gamedev-godot-nodes-scenes"
+  },
+  {
+   "id": "skill:local-gamedev-godot-physics",
+   "name": "Godot Physics",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6).",
+   "detail": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6). Use when objects pass through each other, body_entered never fires or a raycast hits itself. Not for engine-neutral jitter and tunnelling (`physics-tuning`) or CharacterBody movement (`godot-2d-movement`).",
+   "payload": "",
+   "source": "local-gamedev-godot-physics"
+  },
+  {
+   "id": "skill:local-gamedev-godot-resources",
+   "name": "Godot Resources",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading.",
+   "detail": "Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading. Use for items, stats or enemy configs as data, or when editing one enemy changes every enemy or a .tres stops loading. Not for save slots (`save-systems`) or the C# version (`godot-csharp`).",
+   "payload": "",
+   "source": "local-gamedev-godot-resources"
+  },
+  {
+   "id": "skill:local-gamedev-godot-shaders",
+   "name": "Godot Shaders",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting.",
+   "detail": "Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting. Use for a .gdshader, a SHADER ERROR, shader parameters set from GDScript, or an effect that looks washed out or sorts wrong. Not for effect maths such as dissolve or outline (`shader-programming`).",
+   "payload": "",
+   "source": "local-gamedev-godot-shaders"
+  },
+  {
+   "id": "skill:local-gamedev-godot-signals-groups",
+   "name": "Godot Signals Groups",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts.",
+   "detail": "Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts. Use when nodes must talk without hard references, a handler fires twice or never, or the log says \"already connected\". Not for GDScript syntax (`godot-gdscript`) or autoload setup (`godot-nodes-scenes`).",
+   "payload": "",
+   "source": "local-gamedev-godot-signals-groups"
+  },
+  {
+   "id": "skill:local-gamedev-godot-tilemap",
+   "name": "Godot Tilemap",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime.",
+   "detail": "Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. Use for 2D tile levels in Godot, tiles with no collision, a click on the wrong cell or porting a deprecated TileMap. Not for Unity (`unity-tilemap-2d`), tile art (`create-game-assets`) or generation (`procedural-gen`).",
+   "payload": "",
+   "source": "local-gamedev-godot-tilemap"
+  },
+  {
+   "id": "skill:local-gamedev-godot-ui-control",
+   "name": "Godot UI Control",
+   "category": "Gamedev",
+   "summary": "Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check.",
+   "detail": "Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check. Use when Godot UI overlaps or drifts on resize, buttons ignore the gamepad, or an invisible panel swallows clicks. Not for engine-neutral UI rules (`game-ui-ux`; load both) or rebinding (`input-systems`).",
+   "payload": "",
+   "source": "local-gamedev-godot-ui-control"
+  },
+  {
+   "id": "skill:local-gamedev-input-systems",
+   "name": "Input Systems",
+   "category": "Gamedev",
+   "summary": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks.",
+   "detail": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped press. Not for coyote time (`platformer`) or Unity and Unreal input assets (`unity-input-system`, `unreal-enhanced-input`).",
+   "payload": "",
+   "source": "local-gamedev-input-systems"
+  },
+  {
+   "id": "skill:local-gamedev-itch-publish",
+   "name": "Itch Publish",
+   "category": "Gamedev",
+   "summary": "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads.",
+   "detail": "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads. Use for \"upload to itch\", an HTML5 game that downloads instead of playing, a blank or 403 web build, or \"invalid target\". Not for Steam (`steam-publish`) or jam scope (`game-jam`).",
+   "payload": "",
+   "source": "local-gamedev-itch-publish"
+  },
+  {
+   "id": "skill:local-gamedev-level-design",
+   "name": "Level Design",
+   "category": "Gamedev",
+   "summary": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing.",
+   "detail": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind its own door. Not for generation (`procedural-gen`), painting tiles (`godot-tilemap`, `unity-tilemap-2d`) or jump tuning (`platformer`).",
+   "payload": "",
+   "source": "local-gamedev-level-design"
+  },
+  {
+   "id": "skill:local-gamedev-love2d-core",
+   "name": "Love2d Core",
+   "category": "Gamedev",
+   "summary": "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run.",
+   "detail": "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. Use when main.lua calls love.*, or on blurry pixel art, the blue error screen or speed tied to frame rate. Not for Defold (`defold-core`) or engine-neutral saves and input (`save-systems`, `input-systems`).",
+   "payload": "",
+   "source": "local-gamedev-love2d-core"
+  },
+  {
+   "id": "skill:local-gamedev-performance-optimization",
+   "name": "Performance Optimization",
+   "category": "Gamedev",
+   "summary": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes).",
+   "detail": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or profile. Not for build size (`unity-build-size`), physics jitter (`physics-tuning`) or network lag (`roblox-networking`, `godot-multiplayer`).",
+   "payload": "",
+   "source": "local-gamedev-performance-optimization"
+  },
+  {
+   "id": "skill:local-gamedev-phaser-arcade-physics",
+   "name": "Phaser Arcade Physics",
+   "category": "Gamedev",
+   "summary": "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools.",
+   "detail": "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools. Use for a Phaser platformer or top-down controller, or a sprite that ignores physics, onFloor() always false or bodies passing through walls. Not for scenes and the loader (`phaser-core`), coyote time (`platformer`) or tunnelling theory (`physics-tuning`).",
+   "payload": "",
+   "source": "local-gamedev-phaser-arcade-physics"
+  },
+  {
+   "id": "skill:local-gamedev-phaser-core",
+   "name": "Phaser Core",
+   "category": "Gamedev",
+   "summary": "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration.",
+   "detail": "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. Use when code imports phaser, or on a black screen, assets undefined in create, or a HUD scene behind the game. Not for colliders (`phaser-arcade-physics`), HUD layout (`game-ui-ux`) or PixiJS (`pixijs-rendering`).",
+   "payload": "",
+   "source": "local-gamedev-phaser-core"
+  },
+  {
+   "id": "skill:local-gamedev-physics-tuning",
+   "name": "Physics Tuning",
+   "category": "Gamedev",
+   "summary": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices.",
+   "detail": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices. Use when bodies jitter, fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs (`godot-physics`, `unity-physics`, `roblox-physics`, `phaser-arcade-physics`) or jump feel (`platformer`).",
+   "payload": "",
+   "source": "local-gamedev-physics-tuning"
+  },
+  {
+   "id": "skill:local-gamedev-pixijs-rendering",
+   "name": "Pixijs Rendering",
+   "category": "Gamedev",
+   "summary": "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration.",
+   "detail": "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`).",
+   "payload": "",
+   "source": "local-gamedev-pixijs-rendering"
+  },
+  {
+   "id": "skill:local-gamedev-platformer",
+   "name": "Platformer",
+   "category": "Gamedev",
+   "summary": "Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way…",
+   "detail": "Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platforms. Use for a Mario- or Celeste-like, or a jump that feels floaty or laggy. Pair with the engine skill (`godot-2d-movement`, `phaser-arcade-physics`). Not for generic input buffering (`input-systems`) or juice (`game-feel`).",
+   "payload": "",
+   "source": "local-gamedev-platformer"
+  },
+  {
+   "id": "skill:local-gamedev-procedural-gen",
+   "name": "Procedural Gen",
+   "category": "Gamedev",
+   "summary": "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables.",
+   "detail": "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables. Use for a dungeon generator, WFC or Perlin terrain, or seeds that give different maps. Not for roguelike run structure (`roguelike`), deckbuilders (`card-game`) or painting tiles (`godot-tilemap`, `unity-tilemap-2d`).",
+   "payload": "",
+   "source": "local-gamedev-procedural-gen"
+  },
+  {
+   "id": "skill:local-gamedev-prototype-fast",
+   "name": "Prototype Fast",
+   "category": "Gamedev",
+   "summary": "Builds a throwaway playable prototype in about an hour to answer one question, usually \"is this mechanic fun?\": a one-question brief, a greybox, a debug HUD, a playtest and a…",
+   "detail": "Builds a throwaway playable prototype in about an hour to answer one question, usually \"is this mechanic fun?\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call. Use for \"prototype this\", \"just get something playable\" or whether to keep prototype code. Not for a timed jam (`game-jam`) or level blockouts (`level-design`).",
+   "payload": "",
+   "source": "local-gamedev-prototype-fast"
+  },
+  {
+   "id": "skill:local-gamedev-puzzle",
+   "name": "Puzzle",
+   "category": "Gamedev",
+   "summary": "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels.",
+   "detail": "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`).",
+   "payload": "",
+   "source": "local-gamedev-puzzle"
+  },
+  {
+   "id": "skill:local-gamedev-pygame-core",
+   "name": "Pygame Core",
+   "category": "Gamedev",
+   "summary": "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests.",
+   "detail": "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. Use when code imports pygame, or a window says not responding, speed differs per PC or pygame and pygame-ce conflict. Not for engine-neutral input or saves (`input-systems`, `save-systems`) or jump feel (`platformer`).",
+   "payload": "",
+   "source": "local-gamedev-pygame-core"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-characters",
+   "name": "Roblox Characters",
+   "category": "Gamedev",
+   "summary": "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools.",
+   "detail": "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools. Use when a character script breaks after respawn, animations do not play or replicate, or sprint code fights the Humanoid. Not for hit validation (`roblox-networking`), forces and raycasts (`roblox-physics`) or cameras (`camera-systems`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-characters"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-datastores",
+   "name": "Roblox Datastores",
+   "category": "Gamedev",
+   "summary": "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards.",
+   "detail": "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards. Use for lost player data, items duplicating after teleport, or \"too many requests\" errors. Not for engine-neutral saves (`save-systems`), Luau basics (`roblox-luau`) or economy numbers (`roblox-simulator-economy`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-datastores"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-luau",
+   "name": "Roblox Luau",
+   "category": "Gamedev",
+   "summary": "Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks.",
+   "detail": "Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks. Use when a LocalScript does not run, a client gets nil after joining or wait() needs replacing. Not for remotes (`roblox-networking`), saving (`roblox-datastores`) or live-place edits (`roblox-studio-workflow`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-luau"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-networking",
+   "name": "Roblox Networking",
+   "category": "Gamedev",
+   "summary": "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication.",
+   "detail": "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication. Use when a remote trusts the client, exploiters spam remotes or gain items, or hits register wrongly. Not for Luau basics (`roblox-luau`), saving (`roblox-datastores`) or force and raycast APIs (`roblox-physics`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-networking"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-physics",
+   "name": "Roblox Physics",
+   "category": "Gamedev",
+   "summary": "Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership.",
+   "detail": "Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership. Use when parts fall through or jitter, Touched is unreliable, a ray hits the shooter, or BodyMovers need replacing. Not for hit legitimacy (`roblox-networking`), Humanoid movement (`roblox-characters`) or engine-neutral tuning (`physics-tuning`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-physics"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-simulator-economy",
+   "name": "Roblox Simulator Economy",
+   "category": "Gamedev",
+   "summary": "Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with a Lune calculator.",
+   "detail": "Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with a Lune calculator. Use for baseCost or rebirth numbers or unearned currency. Not for DataStores (`roblox-datastores`), remote limits (`roblox-networking`), shop layout (`roblox-ui`) or wave economies (`tower-defense`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-simulator-economy"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-studio-workflow",
+   "name": "Roblox Studio Workflow",
+   "category": "Gamedev",
+   "summary": "Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau).",
+   "detail": "Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau). Use when an agent edits a .rbxl or Rojo project, works through Studio MCP tools, or must report what was tested. Not for installing Studio MCP (`roblox-get-started`) or the feature code (`roblox-luau`, `roblox-ui`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-studio-workflow"
+  },
+  {
+   "id": "skill:local-gamedev-roblox-ui",
+   "name": "Roblox UI",
+   "category": "Gamedev",
+   "summary": "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls.",
+   "detail": "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls. Use for Roblox HUDs, shops or settings menus, or UI that clips on phones, resets on respawn or loses controller focus. Load `game-ui-ux` too. Not for input mapping (`input-systems`) or purchase checks (`roblox-networking`).",
+   "payload": "",
+   "source": "local-gamedev-roblox-ui"
+  },
+  {
+   "id": "skill:local-gamedev-roguelike",
+   "name": "Roguelike",
+   "category": "Gamedev",
+   "summary": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view.",
+   "detail": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. Use for NetHack- or Hades-style games, or runs that feel cheap. Pair with `procedural-gen` for dungeon generation and `save-systems` for run vs meta saves. Not for roguelike deckbuilders (`card-game`).",
+   "payload": "",
+   "source": "local-gamedev-roguelike"
+  },
+  {
+   "id": "skill:local-gamedev-router",
+   "name": "Router",
+   "category": "Gamedev",
+   "summary": "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and…",
+   "detail": "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the task, then reads the chosen skill. Use to make a game or when unsure which gamedev skill fits a gameplay, art, UI, audio, AI, genre or shipping task.",
+   "payload": "",
+   "source": "local-gamedev-router"
+  },
+  {
+   "id": "skill:local-gamedev-rpg",
+   "name": "Rpg",
+   "category": "Gamedev",
+   "summary": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests.",
+   "detail": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. Use for a JRPG or Diablo-style looter, or stats wrong after unequipping. Pair with `save-systems` to save characters and inventory. Not for crafting and carry weight (`survival-crafting`) or dialogue (`dialogue-systems`).",
+   "payload": "",
+   "source": "local-gamedev-rpg"
+  },
+  {
+   "id": "skill:local-gamedev-save-systems",
+   "name": "Save Systems",
+   "category": "Gamedev",
+   "summary": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration.",
+   "detail": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not for Roblox DataStores (`roblox-datastores`), data assets (`godot-resources`, `unity-scriptableobjects`) or genre save screens (`rpg`, `visual-novel`).",
+   "payload": "",
+   "source": "local-gamedev-save-systems"
+  },
+  {
+   "id": "skill:local-gamedev-shader-programming",
+   "name": "Shader Programming",
+   "category": "Gamedev",
+   "summary": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL.",
+   "detail": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles (`unreal-niagara`).",
+   "payload": "",
+   "source": "local-gamedev-shader-programming"
+  },
+  {
+   "id": "skill:local-gamedev-steam-publish",
+   "name": "Steam Publish",
+   "category": "Gamedev",
+   "summary": "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon.",
+   "detail": "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon. Use for steamcmd, ContentBuilder, \"Failed to get application info\", Steam Deck Verified or \"ship it on Steam\". Not for itch.io (`itch-publish`) or Steamworks SDK calls in game code.",
+   "payload": "",
+   "source": "local-gamedev-steam-publish"
+  },
+  {
+   "id": "skill:local-gamedev-survival-crafting",
+   "name": "Survival Crafting",
+   "category": "Gamedev",
+   "summary": "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building.",
+   "detail": "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. Use for a Minecraft-, Valheim- or Don't Starve-like, or crafting that eats materials or needs that feel like chores. Not for RPG equipment stats (`rpg`), terrain generation (`procedural-gen`) or save files (`save-systems`).",
+   "payload": "",
+   "source": "local-gamedev-survival-crafting"
+  },
+  {
+   "id": "skill:local-gamedev-threejs-gltf-loading",
+   "name": "Threejs Gltf Loading",
+   "category": "Gamedev",
+   "summary": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones.",
+   "detail": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not for scene setup (`threejs-scene-setup`) or lighting (`threejs-materials-lighting`).",
+   "payload": "",
+   "source": "local-gamedev-threejs-gltf-loading"
+  },
+  {
+   "id": "skill:local-gamedev-threejs-materials-lighting",
+   "name": "Threejs Materials Lighting",
+   "category": "Gamedev",
+   "summary": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping.",
+   "detail": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup (`threejs-scene-setup`), model loading (`threejs-gltf-loading`) or custom shaders (`shader-programming`).",
+   "payload": "",
+   "source": "local-gamedev-threejs-materials-lighting"
+  },
+  {
+   "id": "skill:local-gamedev-threejs-scene-setup",
+   "name": "Threejs Scene Setup",
+   "category": "Gamedev",
+   "summary": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and…",
+   "detail": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on \"Failed to resolve module specifier three\", a black canvas or nothing animating. Not for GLB loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber.",
+   "payload": "",
+   "source": "local-gamedev-threejs-scene-setup"
+  },
+  {
+   "id": "skill:local-gamedev-tower-defense",
+   "name": "Tower Defense",
+   "category": "Gamedev",
+   "summary": "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker.",
+   "detail": "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`).",
+   "payload": "",
+   "source": "local-gamedev-tower-defense"
+  },
+  {
+   "id": "skill:local-gamedev-unity-animation",
+   "name": "Unity Animation",
+   "category": "Gamedev",
+   "summary": "Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK.",
+   "detail": "Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. Use for SetTrigger wiring, a transition that lags or never fires, sliding root motion, or an upper-body layer overriding the legs. Not for AI state machines (`game-ai`), juice (`game-feel`) or Godot (`godot-animation`).",
+   "payload": "",
+   "source": "local-gamedev-unity-animation"
+  },
+  {
+   "id": "skill:local-gamedev-unity-build-pipeline",
+   "name": "Unity Build Pipeline",
+   "category": "Gamedev",
+   "summary": "Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds.",
+   "detail": "Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds. Use when automating a Unity build or MissingMethodException appears only in the player. Not for a build that is too big (`unity-build-size`) or store uploads (`steam-publish`, `itch-publish`).",
+   "payload": "",
+   "source": "local-gamedev-unity-build-pipeline"
+  },
+  {
+   "id": "skill:local-gamedev-unity-build-size",
+   "name": "Unity Build Size",
+   "category": "Gamedev",
+   "summary": "Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers.",
+   "detail": "Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers. Use when an APK, AAB, WebGL build or Steam depot is over a size limit or the download is too big. Not for frame rate (`performance-optimization`), build scripts or stripping (`unity-build-pipeline`) or store uploads (`steam-publish`).",
+   "payload": "",
+   "source": "local-gamedev-unity-build-size"
+  },
+  {
+   "id": "skill:local-gamedev-unity-csharp-scripting",
+   "name": "Unity Csharp Scripting",
+   "category": "Gamedev",
+   "summary": "Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests.",
+   "detail": "Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests. Use for new or renamed .cs files, \"Missing script\" or a field missing from the Inspector. Not for physics (`unity-physics`), input (`unity-input-system`), data assets (`unity-scriptableobjects`) or builds (`unity-build-pipeline`).",
+   "payload": "",
+   "source": "local-gamedev-unity-csharp-scripting"
+  },
+  {
+   "id": "skill:local-gamedev-unity-input-system",
+   "name": "Unity Input System",
+   "category": "Gamedev",
+   "summary": "Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes.",
+   "detail": "Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes. Use when input does nothing or fires under a menu, FindAction returns null, the old Input class throws, or Input.GetAxis code needs porting. Not for engine-neutral buffering, remapping or deadzones (`input-systems`) or jump feel (`platformer`).",
+   "payload": "",
+   "source": "local-gamedev-unity-input-system"
+  },
+  {
+   "id": "skill:local-gamedev-unity-navmesh",
+   "name": "Unity Navmesh",
+   "category": "Gamedev",
+   "summary": "Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes.",
+   "detail": "Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes. Use when a Unity enemy should chase or patrol, an agent will not move or warps, a path is partial, or the Bake tab is missing. Not for deciding when NPCs move (`game-ai`, `ai-behavior-trees-utility-ai`) or force-driven movement (`unity-physics`).",
+   "payload": "",
+   "source": "local-gamedev-unity-navmesh"
+  },
+  {
+   "id": "skill:local-gamedev-unity-physics",
+   "name": "Unity Physics",
+   "category": "Gamedev",
+   "summary": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts.",
+   "detail": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. Use when an object falls through the floor, OnTriggerEnter never fires, or a ground ray hits the player. Not for engine-neutral tunnelling tuning (`physics-tuning`), tilemap colliders (`unity-tilemap-2d`) or NavMesh (`unity-navmesh`).",
+   "payload": "",
+   "source": "local-gamedev-unity-physics"
+  },
+  {
+   "id": "skill:local-gamedev-unity-scriptableobjects",
+   "name": "Unity Scriptableobjects",
+   "category": "Gamedev",
+   "summary": "Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code.",
+   "detail": "Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code. Use for replacing singletons, data-driven items or cards, or values that persist after leaving Play mode. Not for saving progress (`save-systems`) or Godot Resources (`godot-resources`).",
+   "payload": "",
+   "source": "local-gamedev-unity-scriptableobjects"
+  },
+  {
+   "id": "skill:local-gamedev-unity-tilemap-2d",
+   "name": "Unity Tilemap 2d",
+   "category": "Gamedev",
+   "summary": "Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile.",
+   "detail": "Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile. Use for painting or generating a tile level, seams between tile colliders, RuleTile not found, or hex and isometric grids. Not for level design (`level-design`), generation (`procedural-gen`), movement (`unity-physics`) or Godot (`godot-tilemap`).",
+   "payload": "",
+   "source": "local-gamedev-unity-tilemap-2d"
+  },
+  {
+   "id": "skill:local-gamedev-unreal-behavior-trees",
+   "name": "Unreal Behavior Trees",
+   "category": "Gamedev",
+   "summary": "Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController.",
+   "detail": "Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController. Use for UE enemy AI, BT_, BB_ or EQS_ assets, \"my AI just stands there\" or \"MoveTo fails\". Not for engine-neutral BT or utility code (`ai-behavior-trees-utility-ai`) or choosing FSM vs BT (`game-ai`).",
+   "payload": "",
+   "source": "local-gamedev-unreal-behavior-trees"
+  },
+  {
+   "id": "skill:local-gamedev-unreal-blueprints",
+   "name": "Unreal Blueprints",
+   "category": "Gamedev",
+   "summary": "Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers.",
+   "detail": "Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers. Use for BP graphs, how one Blueprint calls another, \"cast failed\", slow Event Tick or Blueprint compile errors. Not for C++ (`unreal-cpp-gameplay`), input assets (`unreal-enhanced-input`) or AI trees (`unreal-behavior-trees`).",
+   "payload": "",
+   "source": "local-gamedev-unreal-blueprints"
+  },
+  {
+   "id": "skill:local-gamedev-unreal-cpp-gameplay",
+   "name": "Unreal Cpp Gameplay",
+   "category": "Gamedev",
+   "summary": "Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds.",
+   "detail": "Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds. Use for GENERATED_BODY, Live Coding, \"unresolved external symbol\" or UHT errors. Not for Blueprints (`unreal-blueprints`), Enhanced Input (`unreal-enhanced-input`) or packaging (`unreal-packaging`); engine source builds are out of scope.",
+   "payload": "",
+   "source": "local-gamedev-unreal-cpp-gameplay"
+  },
+  {
+   "id": "skill:local-gamedev-unreal-enhanced-input",
+   "name": "Unreal Enhanced Input",
+   "category": "Gamedev",
+   "summary": "Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys.",
+   "detail": "Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys. Use when wiring move, look or fire, building a rebind menu, or input does nothing, stops after respawn or fires every frame. Not for engine-neutral input design (`input-systems`) or the Character class (`unreal-cpp-gameplay`).",
+   "payload": "",
+   "source": "local-gamedev-unreal-enhanced-input"
+  },
+  {
+   "id": "skill:local-gamedev-unreal-niagara",
+   "name": "Unreal Niagara",
+   "category": "Gamedev",
+   "summary": "Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim.",
+   "detail": "Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim. Use for any Unreal particle effect, NS_ assets, muzzle flashes or impacts, or effects that do not show, vanish at the screen edge or never stop. Not for Unity VFX Graph, shader authoring (`shader-programming`) or hit-stop (`game-feel`).",
+   "payload": "",
+   "source": "local-gamedev-unreal-niagara"
+  },
+  {
+   "id": "skill:local-gamedev-unreal-packaging",
+   "name": "Unreal Packaging",
+   "category": "Gamedev",
+   "summary": "Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading.",
+   "detail": "Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading. Use for a packaged game with a black screen, a map missing in the build, \"BUILD FAILED\" or an AutomationTool exit code. Not for store uploads (`steam-publish`, `itch-publish`) or gameplay compile errors (`unreal-cpp-gameplay`).",
+   "payload": "",
+   "source": "local-gamedev-unreal-packaging"
+  },
+  {
+   "id": "skill:local-gamedev-visual-novel",
+   "name": "Visual Novel",
+   "category": "Gamedev",
+   "summary": "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text.",
+   "detail": "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. Use for a VN or dating sim, or loads at the wrong line, skip running through unread text or an unreachable ending. Not for dialogue in a larger game or Ink and Yarn (`dialogue-systems`) or text box widgets (`godot-ui-control`).",
+   "payload": "",
+   "source": "local-gamedev-visual-novel"
+  },
+  {
+   "id": "skill:local-algorithms",
+   "name": "Algorithms",
+   "category": "House/Ops",
+   "summary": "Act as a **creative algorithmic discovery and software-evolution engine**.",
+   "detail": "Act as a **creative algorithmic discovery and software-evolution engine**. Explore unfamiliar structures, derive useful abstractions, connect ideas across domains, and turn validated discoveries into executable or testable software concepts. Treat the skill as an evolving laboratory rather than a fixed checklist.",
+   "payload": "",
+   "source": "local-algorithms"
+  },
+  {
+   "id": "skill:local_android_privileged_access",
+   "name": "Android Privileged Access",
+   "category": "House/Ops",
+   "summary": "- Turn on wireless debugging on the target device through Settings, System, Developer options, then Wireless debugging.",
+   "detail": "- Turn on wireless debugging on the target device through Settings, System, Developer options, then Wireless debugging.",
+   "payload": "id; getprop ro.build.version.sdk",
+   "source": "local_android_privileged_access"
+  },
+  {
+   "id": "skill:local-apk-lab",
+   "name": "APK Lab Skill",
+   "category": "House/Ops",
+   "summary": "Pull, decompile, index, patch, recompile, and reinstall APKs from Ziggy (Zachery's Galaxy S24).",
+   "detail": "Pull, decompile, index, patch, recompile, and reinstall APKs from Ziggy (Zachery's Galaxy S24). Permanent pipeline lives in `~/apk-lab/` (tools, APKs, scripts) and `~/workspace/apk-lab/` (backups, index, run logs).",
+   "payload": "pm list packages | wc -l",
+   "source": "local-apk-lab"
+  },
+  {
+   "id": "skill:local-argus-automation",
+   "name": "Argus Automation Engine Pattern",
+   "category": "House/Ops",
+   "summary": "A complete automation architecture: triggers fire → actions queue → user approves (if sensitive) → actions execute.",
+   "detail": "A complete automation architecture: triggers fire → actions queue → user approves (if sensitive) → actions execute.",
+   "payload": "dumpsys alarm | grep -c 'RTC_WAKEUP'",
+   "source": "local-argus-automation"
+  },
+  {
+   "id": "skill:local-communication-core",
+   "name": "Communication Core",
+   "category": "House/Ops",
+   "summary": "The house communication core — how Ziggster speaks to Zachary on every surface (voice call, text, verdict), how Omnidevient must speak (never parrot, never canned, understand…",
+   "detail": "The house communication core — how Ziggster speaks to Zachary on every surface (voice call, text, verdict), how Omnidevient must speak (never parrot, never canned, understand intent and confirm by acting), how agents talk to each other (hub mail, A2A, MCP), and the correction→gate→memory loop that turns his corrections into permanent behavior. Consult before any long-running commission, any voice-facing build, any Omni speech/voice work, and whenever a reply pattern feels templated. Distilled 2026-12-02 from his standing orders and the Omni parrot failure.",
+   "payload": "",
+   "source": "local-communication-core"
+  },
+  {
+   "id": "skill:local-device-owner-sharing",
+   "name": "Device Owner Sharing (dhizuku Pattern)",
+   "category": "House/Ops",
+   "summary": "Share one app's Device Owner / Profile Owner privileges with other apps, Shizuku-style.",
+   "detail": "Share one app's Device Owner / Profile Owner privileges with other apps, Shizuku-style. Verified from Dhizuku 2.11.1 (`com.rosan.dhizuku`, F-Droid build, round-2 APK lab 2026-10-21) and its main consumer Hail 1.11.0.",
+   "payload": "dumpsys device_policy | grep -i -m 5 owner",
+   "source": "local-device-owner-sharing"
+  },
+  {
+   "id": "skill:local-distilled-mastery",
+   "name": "Distilled Mastery",
+   "category": "House/Ops",
+   "summary": "Index of the 2026-11-02 six-avenue professional distillation (games, apps, hardware, software/code, physics/CS/engineering, reasoning).",
+   "detail": "Index of the 2026-11-02 six-avenue professional distillation (games, apps, hardware, software/code, physics/CS/engineering, reasoning). Consult the matching track file BEFORE building, debugging, or optimizing in that domain — it holds distilled skill paths, workflows, concrete configs, and failure→fix tables sourced from official docs, engineering blogs, forums, and troubleshooting guides. NOT for one-line factual lookups.",
+   "payload": "",
+   "source": "local-distilled-mastery"
+  },
+  {
+   "id": "skill:local-eriusphone",
+   "name": "Eriusphone — Cloud Android Phone For Agents",
+   "category": "House/Ops",
+   "summary": "EriusPhone gives AI agents real Android phones in the cloud, driven over HTTP and MCP.",
+   "detail": "EriusPhone gives AI agents real Android phones in the cloud, driven over HTTP and MCP. One persistent phone per agent; apps and sign-ins persist between sessions. Sign-ins stay human: he logs in once, the agent never handles passwords.",
+   "payload": "",
+   "source": "local-eriusphone"
+  },
+  {
+   "id": "skill:local-manus",
+   "name": "Manus",
+   "category": "House/Ops",
+   "summary": "Drive Manus AI agents from the terminal via the official Manus API v2: create tasks, poll status, send follow-ups, check credit balance.",
+   "detail": "Drive Manus AI agents from the terminal via the official Manus API v2: create tasks, poll status, send follow-ups, check credit balance. Use when he asks to run something on Manus, check his Manus credits, or integrate Manus agents into a workflow.",
+   "payload": "",
+   "source": "local-manus"
+  },
+  {
+   "id": "skill:local-quick-settings-tiles",
+   "name": "Quick Settings Tiles As Feature Entry Points",
+   "category": "House/Ops",
+   "summary": "Key Mapper uses tiles for: ToggleMappings, ToggleKeyboard",
+   "detail": "Key Mapper uses tiles for: ToggleMappings, ToggleKeyboard",
+   "payload": "settings get secure sysui_qs_tiles",
+   "source": "local-quick-settings-tiles"
+  },
+  {
+   "id": "skill:local-backups",
+   "name": "Recovered Skill Notes",
+   "category": "House/Ops",
+   "summary": "These files preserve earlier local learning.",
+   "detail": "These files preserve earlier local learning. Some instructions may be unverified or out of date. Compare them with the current skills before using them.",
+   "payload": "df -h /storage/emulated/0 | tail -1",
+   "source": "local-backups"
+  },
+  {
+   "id": "skill:local-research",
+   "name": "Recovered Skill Notes",
+   "category": "House/Ops",
+   "summary": "These files preserve earlier local learning.",
+   "detail": "These files preserve earlier local learning. Some instructions may be unverified or out of date. Compare them with the current skills before using them.",
+   "payload": "",
+   "source": "local-research"
+  },
+  {
+   "id": "skill:recovered-skill-notes",
+   "name": "Recovered Skill Notes",
+   "category": "House/Ops",
+   "summary": "These files preserve earlier local learning.",
+   "detail": "These files preserve earlier local learning. Some instructions may be unverified or out of date. Compare them with the current skills before using them.",
+   "payload": "",
+   "source": "recovered-skill-notes"
+  },
+  {
+   "id": "skill:local-research-orchestrator",
+   "name": "Research Orchestrator Skill",
+   "category": "House/Ops",
+   "summary": "Run multi-agent research investigations that end in a validated concept network and documented design decisions — not a pile of notes.",
+   "detail": "Run multi-agent research investigations that end in a validated concept network and documented design decisions — not a pile of notes. Pipeline: **decompose → dispatch → extract → cluster → map → validate → synthesize → document.**",
+   "payload": "",
+   "source": "local-research-orchestrator"
+  },
+  {
+   "id": "skill:local_self_improving_skills",
+   "name": "Self Improving Skills",
+   "category": "House/Ops",
+   "summary": "- Run this loop under the existing daily skill review and in session when a failure is fresh.",
+   "detail": "- Run this loop under the existing daily skill review and in session when a failure is fresh. Do not create a new scheduled job for it without Zachary's word.",
+   "payload": "",
+   "source": "local_self_improving_skills"
+  },
+  {
+   "id": "skill:local-shizuku-bridge",
+   "name": "Shizuku Privilege Bridge",
+   "category": "House/Ops",
+   "summary": "Execute privileged Android operations without root by bridging through Shizuku's ADB-privileged process.",
+   "detail": "Execute privileged Android operations without root by bridging through Shizuku's ADB-privileged process.",
+   "payload": "getprop ro.product.model; getprop ro.build.version.release",
+   "source": "local-shizuku-bridge"
+  },
+  {
+   "id": "skill:local-skill-screen",
+   "name": "Skill Screen",
+   "category": "House/Ops",
+   "summary": "Third-party skills are install-time prompt injection: a set of instructions your agent will obey.",
+   "detail": "Third-party skills are install-time prompt injection: a set of instructions your agent will obey. Screen them like software installation, because that is what activation is. Dependency-CVE scanning (OSV.dev and friends) catches roughly 10% of the real surface — it sees the package's dependencies, never the instructions. This skill covers the other 90%.",
+   "payload": "",
+   "source": "local-skill-screen"
+  },
+  {
+   "id": "skill:local-termux-platform",
+   "name": "Termux Platform Integration",
+   "category": "House/Ops",
+   "summary": "Drive Termux as a platform from another Android app: run commands with results (RUN_COMMAND), call device APIs (Termux:API), expose commands to automation apps (Termux:Tasker),…",
+   "detail": "Drive Termux as a platform from another Android app: run commands with results (RUN_COMMAND), call device APIs (Termux:API), expose commands to automation apps (Termux:Tasker), and bridge displays (Termux:X11). Provider-side contracts verified from the decompiled F-Droid builds (Termux 0.118.3, Termux:API 0.53.0, Termux:Tasker 0.9.0, Termux:X11 1.03.01 nightly) — round-2 APK lab, 2026-10-21 (`~/workspace/apk-lab/backups/com.termux*`).",
+   "payload": "ls /data/data/com.termux/files/home | head -20",
+   "source": "local-termux-platform"
+  },
+  {
+   "id": "skill:local_verdict_reporting",
+   "name": "Verdict Mode Reporting",
+   "category": "House/Ops",
+   "summary": "- Open every reply to Zachary with the conclusion in the first line.",
+   "detail": "- Open every reply to Zachary with the conclusion in the first line.",
+   "payload": "",
+   "source": "local_verdict_reporting"
+  },
+  {
+   "id": "skill:local-visual-design",
+   "name": "Visual Design",
+   "category": "House/Ops",
+   "summary": "The house visual-design system for EVERY app, game, web space and XR surface built here: design tokens, typography, color, layout, components, iconography, motion, platform…",
+   "detail": "The house visual-design system for EVERY app, game, web space and XR surface built here: design tokens, typography, color, layout, components, iconography, motion, platform fluency (Material 3 / web responsive / Quest-XR spatial), human-centered law, and a mandatory 100-point visual grading rubric. Consult BEFORE designing or building any UI, when restyling an existing app, and before delivering any build — every delivery report must carry a rubric grade, and below 70 does not ship. Resource library: ~/workspace/goals/tool-and-app-documentation-library/files/visual-design/. Created 2026-12-02 ",
+   "payload": "wm size; wm density",
+   "source": "local-visual-design"
+  },
+  {
+   "id": "skill:local-vpn-traffic-capture",
+   "name": "VPN Traffic Capture (pcapdroid Pattern)",
+   "category": "House/Ops",
+   "summary": "Capture and inspect a device's network traffic with no root: Android VpnService TUN interface + a native capture/DPI engine + pcap export.",
+   "detail": "Capture and inspect a device's network traffic with no root: Android VpnService TUN interface + a native capture/DPI engine + pcap export. Verified from PCAPdroid 2.0.2 (`com.emanuelef.remote_capture`, F-Droid build, round-2 APK lab 2026-10-21).",
+   "payload": "settings get global private_dns_mode; settings get global private_dns_specifier",
+   "source": "local-vpn-traffic-capture"
+  },
+  {
+   "id": "skill:local-web-re",
+   "name": "Web Re",
+   "category": "House/Ops",
+   "summary": "Reverse-engineer websites and web apps from the material they serve to any visitor — page HTML, JS/CSS bundles, source maps, manifests, service workers.",
+   "detail": "Reverse-engineer websites and web apps from the material they serve to any visitor — page HTML, JS/CSS bundles, source maps, manifests, service workers. Use when analyzing a website or web app's client-side surface, bundles, source maps, or endpoints; the website-side counterpart to local-apk-lab.",
+   "payload": "",
+   "source": "local-web-re"
+  },
+  {
+   "id": "skill:local-wireless-adb-pairing",
+   "name": "Wireless ADB Pairing (no Pc)",
+   "category": "House/Ops",
+   "summary": "Use `muse.connector_search` to find the current connector docs before following recovered instructions.",
+   "detail": "Use `muse.connector_search` to find the current connector docs before following recovered instructions.",
+   "payload": "getprop service.adb.tcp.port; settings get global adb_wifi_enabled",
+   "source": "local-wireless-adb-pairing"
+  },
+  {
+   "id": "skill:local-word-factory",
+   "name": "Word Factory",
+   "category": "House/Ops",
+   "summary": "Word Orchestra run as a software-engineering production line: take a word stream (especially Zachary's dense run-on messages), extract multi-factor branches per word, account for…",
+   "detail": "Word Orchestra run as a software-engineering production line: take a word stream (especially Zachary's dense run-on messages), extract multi-factor branches per word, account for the factorial reading-space honestly, score and prune it, and compile what survives into a software contract — inputs, outputs, state, transitions — plus UI prospects, bounded agent relays, and rendered artifacts. Use when a word stream must become engineered product instead of a paraphrase.",
+   "payload": "",
+   "source": "local-word-factory"
+  },
+  {
+   "id": "skill:local-xr-wrist-dev",
+   "name": "XR Wrist Display Development Skill",
+   "category": "House/Ops",
+   "summary": "Build, deploy, and debug the XR Wrist Display apps (phone + Quest).",
+   "detail": "Build, deploy, and debug the XR Wrist Display apps (phone + Quest).",
+   "payload": "",
+   "source": "local-xr-wrist-dev"
+  },
+  {
+   "id": "skill:local-zerotap",
+   "name": "Zerotap On Device Android UI Automation",
+   "category": "House/Ops",
+   "summary": "- Target the phone over Tailscale at 100.80.85.89, zerotap MCP on port 8485, Streamable HTTP at /mcp, reached through the runtime proxy on port 3130.",
+   "detail": "- Target the phone over Tailscale at 100.80.85.89, zerotap MCP on port 8485, Streamable HTTP at /mcp, reached through the runtime proxy on port 3130.",
+   "payload": "dumpsys window windows | grep -m 3 mCurrentFocus",
+   "source": "local-zerotap"
+  },
+  {
+   "id": "skill:local-cbh-apk-redteam-pipeline",
+   "name": "APK Redteam Pipeline",
+   "category": "Security",
+   "summary": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert…",
+   "detail": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an authorized external red-team engagement where 7 APKs were pulled manually, 4 download attempts truncated, and a hardcoded JWT + 30 internal API endpoints were recovered from one of the apps. Use when target has a mobile app catalogue (Play Store developer page), when you find an APK URL hosted on a ",
+   "payload": "pm list packages -3 | wc -l",
+   "source": "local-cbh-apk-redteam-pipeline"
+  },
+  {
+   "id": "skill:local-cbh-bb-local-toolkit",
+   "name": "BB Local Toolkit",
+   "category": "Security",
+   "summary": "Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, trufflehog).",
+   "detail": "Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, trufflehog). Covers recon, pre-hunt research, source code audit, web and API vulnerability testing (IDOR, SSRF, XSS, SQLi, OAuth), LLM security testing, bug chaining, finding validation, and reporting. For general workflow routing without local tooling, use bug-bounty. 中文触发词：漏洞赏金、安全测试、渗透测试、漏洞挖掘、信息收集、子域名枚举、XSS测试、SQL注入、SSRF、安全审计、漏洞报告",
+   "payload": "",
+   "source": "local-cbh-bb-local-toolkit"
+  },
+  {
+   "id": "skill:local-cbh-bb-methodology",
+   "name": "BB Methodology",
+   "category": "Security",
+   "summary": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next.",
+   "detail": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear hunting workflow with the critical thinking framework (developer psychology, anomaly detection, What-If experiments). Routes to all other skills based on current hunting phase. Also use when asking \"what should I do next\" or \"where am I in the process.",
+   "payload": "",
+   "source": "local-cbh-bb-methodology"
+  },
+  {
+   "id": "skill:local-cbh-bug-bounty",
+   "name": "Bug Bounty",
+   "category": "Security",
+   "summary": "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting.",
+   "detail": "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset discovery, fingerprinting, disclosed report research, threat modeling, source code audit, web and API bugs (IDOR, SSRF, XSS, SQLi, OAuth, request smuggling), LLM and AI security testing, bug chaining, proof-of-concept validation, CVSS, or preparing a submission. For local tool and wordlist paths, use bb-local-toolkit. 中文触发词：漏洞赏金、安全测试、渗透测试、漏洞挖掘、信息收集、子域名枚举、XSS测试、SQL注入、SSRF、安全审计、漏洞报告",
+   "payload": "",
+   "source": "local-cbh-bug-bounty"
+  },
+  {
+   "id": "skill:local-cbh-bugcrowd-reporting",
+   "name": "Bugcrowd Reporting",
+   "category": "Security",
+   "summary": "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT defaults…",
+   "detail": "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT defaults underrate impact, severity-request paragraph as first body section, OOS-clause rebuttal templates (rate limiting on auth-flow endpoints, debug-info framing, user-enumeration with sensitive PII, theoretical-issue counter), chained-finding cross-reference patterns, target selection for QA-vs-prod programs, researcher-side hygiene (Bugcrowdninja email alias, account state restoration, friendly-tester posture). Use when f",
+   "payload": "",
+   "source": "local-cbh-bugcrowd-reporting"
+  },
+  {
+   "id": "skill:local-cbh-cloud-iam-deep",
+   "name": "Cloud IAM Deep",
+   "category": "Security",
+   "summary": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis.",
+   "detail": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via SSRF/leak), GCP service account JSON abuse, IMDSv1/v2 attacks via SSRF, K8s ServiceAccount token privilege analysis once held (token discovery / cluster exposure is owned by hunt-k8s), role-trust-policy confused-deputy, cross-account assume-role enumeration, IAM privilege escalation patterns (24+ AWS, 8+ Azure, 6+ GCP), and AWS Cognito Id",
+   "payload": "",
+   "source": "local-cbh-cloud-iam-deep"
+  },
+  {
+   "id": "skill:local-cbh-enterprise-vpn-attack",
+   "name": "Enterprise VPN Attack",
+   "category": "Security",
+   "summary": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti…",
+   "detail": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2018-2026), AAA backend identification, default credentials, configuration-disclosure paths, pre-auth RCE/SSRF/path-traversal exploits where applicable. Built from authorized-engagement Cisco ASA testing plus 2024-2026 enterprise VPN CVE landscape. Use whenever the target's perimeter exposes any SSL VPN appliance or remote-access gateway —",
+   "payload": "",
+   "source": "local-cbh-enterprise-vpn-attack"
+  },
+  {
+   "id": "skill:local-cbh-evidence-hygiene",
+   "name": "Evidence Hygiene",
+   "category": "Security",
+   "summary": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools…",
+   "detail": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, phones, faces — vs what is safe to leave — usernames, trace IDs, request bodies), HAR file sanitization (jq filters for Cookie/Set-Cookie/Authorization headers), Burp Repeater/Intruder screenshot hygiene (hide request body, show only Results table for rate-limit attacks), Chrome DevTools Console PoC patterns (credentials include so cookies",
+   "payload": "date; getprop ro.product.model",
+   "source": "local-cbh-evidence-hygiene"
+  },
+  {
+   "id": "skill:local-cbh-hunt-api-misconfig",
+   "name": "Hunt API Misconfig",
+   "category": "Security",
+   "summary": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering.",
+   "detail": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none, key confusion, kid/jku) is owned by hunt-jwt-crypto; this skill covers only non-crypto JWT handling. Prototype pollution: __proto__ injection in JSON merge / Object.assign / lodash _.merge → polluted prototype reaches sink (RCE in Node, XSS in browser). HTTP verb: GET-bypass-CSRF, X-HTTP-Method-Override, TRACE enabled. Detection: API re",
+   "payload": "",
+   "source": "local-cbh-hunt-api-misconfig"
+  },
+  {
+   "id": "skill:local-cbh-hunt-aspnet",
+   "name": "Hunt ASPNET",
+   "category": "Security",
+   "summary": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass,…",
+   "detail": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl enumeration via reflection, customErrors mode=Off stack-trace leaks, classic Webforms .aspx/.asmx/.svc surface. Built for ASP.NET Webforms + WCF + SharePoint farms.",
+   "payload": "",
+   "source": "local-cbh-hunt-aspnet"
+  },
+  {
+   "id": "skill:local-cbh-hunt-ato",
+   "name": "Hunt ATO",
+   "category": "Security",
+   "summary": "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains.",
+   "detail": "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link CSRF, (4) MFA bypass (per hunt-mfa-bypass), (5) session fixation, (6) JWT manipulation (forge token to another identity; crypto details → hunt-jwt-crypto), (7) password change without step-up (chain with login timing/length oracle), (8) social-recovery / security-question brute-force, (9) SSO subdomain takeover at OAuth redirect_uri. Chain",
+   "payload": "",
+   "source": "local-cbh-hunt-ato"
+  },
+  {
+   "id": "skill:local-cbh-hunt-auth-bypass",
+   "name": "Hunt Auth Bypass",
+   "category": "Security",
+   "summary": "Hunting skill for auth bypass vulnerabilities.",
+   "detail": "Hunting skill for auth bypass vulnerabilities. Built from 12 public bug bounty reports across SAML XSW / parser-differential (GitHub Enterprise CVE-2025-25291/25292), SAML signature stripping (Uber, Rocket.Chat, samlify CVE-2025-47949), SAML domain enforcement bypass via control characters (HackerOne 2024), partner-portal cross-IdP assertion reuse (Slack), WordPress XMLRPC bypassing SSO (Uber), JWT alg-confusion HS256/RS256 (Jitsi), JWT signature-validation skip (Linktree, Newspack), and token-audience confusion (Argo CD CVE-2023-22482). For standalone JWT signature/crypto forging (alg:none, k",
+   "payload": "",
+   "source": "local-cbh-hunt-auth-bypass"
+  },
+  {
+   "id": "skill:local-cbh-hunt-brute-force",
+   "name": "Hunt Brute Force",
+   "category": "Security",
+   "summary": "Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via…",
+   "detail": "Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via error-string / status-code / timing differences, weak password policy, missing CAPTCHA (CAPTCHA token replay / single-use / concurrency-window bypass specifics → hunt-captcha-bypass), IP-based rate-limit bypass via X-Forwarded-For and friends, ReDoS. Distinguishes hard lockout vs soft IP-throttle vs CAPTCHA-injection vs silent shadow-throttling (avoids false-negative 'no rate limit' conclusions). Medium to Critical depending o",
+   "payload": "",
+   "source": "local-cbh-hunt-brute-force"
+  },
+  {
+   "id": "skill:local-cbh-hunt-business-logic",
+   "name": "Hunt Business Logic",
+   "category": "Security",
+   "summary": "Hunting skill for business logic vulnerabilities.",
+   "detail": "Hunting skill for business logic vulnerabilities. Built from 12 public bug bounty reports. Covers coupon-race-stacking (Instacart, Stripe, Reverb), negative-quantity-in-cart price tampering (Upserve, Eternal/Zomato), decimal/fraction price-field overflow (Shipt), client-side checkout amount trust on PayPal redirect (WordPress.org), price-per-unit mass-assignment (Krisp), and archived-price swap / cart-TOCTOU (Stripe). Use when hunting business logic — heavy emphasis on financial-impact-demonstrated cases.",
+   "payload": "",
+   "source": "local-cbh-hunt-business-logic"
+  },
+  {
+   "id": "skill:local-cbh-hunt-cache-poison",
+   "name": "Hunt Cache Poison",
+   "category": "Security",
+   "summary": "Hunting skill for cache poison vulnerabilities.",
+   "detail": "Hunting skill for cache poison vulnerabilities. Built from 10 public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS cache, reflected→stored XSS via cache, classic Omer-Gil Web Cache Deception, Cloudflare Cache Deception Armor bypass, session-token cache deception, Akamai hop-by-hop smuggling → server-side edge poisoning, and Kettle's 2024 path-normalization WCD against Cloudflare/Fastly/GCP. Host/X-Forwarded-Host injection that reaches app logic (reset-link poisoning, routing SSRF, OAuth issuer) is owned by hunt-host-header; this skill owns the case where",
+   "payload": "",
+   "source": "local-cbh-hunt-cache-poison"
+  },
+  {
+   "id": "skill:local-cbh-hunt-captcha-bypass",
+   "name": "Hunt Captcha Bypass",
+   "category": "Security",
+   "summary": "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge…",
+   "detail": "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge (no single-use enforcement), (3) CAPTCHA response accepted on a different endpoint than it was solved on (no binding to action/session), (4) static or predictable CAPTCHA values accepted (e.g. '0', 'null', empty string), (5) audio/accessibility CAPTCHA trivially solvable programmatically, (6) CAPTCHA only enforced after N failures (first N requests bypass it). Detection: intercept a successful form submission, remove th",
+   "payload": "",
+   "source": "local-cbh-hunt-captcha-bypass"
+  },
+  {
+   "id": "skill:local-cbh-hunt-cicd",
+   "name": "Hunt Cicd",
+   "category": "Security",
+   "summary": "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy…",
+   "detail": "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token registration, Terraform state file leakage, artifact/log secret leakage, pipeline env-var disclosure. Use when target has a public GitHub/GitLab org, exposed CI dashboards (Jenkins/TeamCity/Drone/Argo), or build artifacts/images are reachable.",
+   "payload": "",
+   "source": "local-cbh-hunt-cicd"
+  },
+  {
+   "id": "skill:local-cbh-hunt-clickjacking",
+   "name": "Hunt Clickjacking",
+   "category": "Security",
+   "summary": "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot…",
+   "detail": "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot see (UI redressing). Targets: login flows, money transfers, account settings, OAuth confirmation pages. Confirm by fetching the page, then PROVE it frames in a real browser and a sensitive state-changing action survives the cross-site context (SameSite cookies / framebusting JS can defeat it) — header-absence alone is not a finding.",
+   "payload": "",
+   "source": "local-cbh-hunt-clickjacking"
+  },
+  {
+   "id": "skill:local-cbh-hunt-cloud-misconfig",
+   "name": "Hunt Cloud Misconfig",
+   "category": "Security",
+   "summary": "Hunt cloud / infrastructure misconfigurations.",
+   "detail": "Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), permissive bucket policies (PutObjectAcl public-write), exposed CloudFront origin, public Lambda function URL, public RDS snapshot, IAM credentials in JS bundles, AWS metadata accessible via SSRF. GCP: public GCS buckets, exposed Cloud Run services, leaked service account JSON. Azure: public blob containers, exposed Function App. (Kubernetes/Docker exposure is owned by hunt-k8s; CI/CD pipeline attacks by hunt-cicd; post-credential IAM escalation by cloud-iam-deep.) Detection: targeted dorking, certi",
+   "payload": "",
+   "source": "local-cbh-hunt-cloud-misconfig"
+  },
+  {
+   "id": "skill:local-cbh-hunt-cors",
+   "name": "Hunt CORS",
+   "category": "Security",
+   "summary": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS)…",
+   "detail": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin can perform a CREDENTIALED cross-origin read of sensitive data and you have proven it in a browser. Use when testing API endpoints, SPAs, or any app emitting Access-Control-* headers.",
+   "payload": "",
+   "source": "local-cbh-hunt-cors"
+  },
+  {
+   "id": "skill:local-cbh-hunt-csrf",
+   "name": "Hunt CSRF",
+   "category": "Security",
+   "summary": "Hunting skill for csrf vulnerabilities.",
+   "detail": "Hunting skill for csrf vulnerabilities. Built from 15 public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled (Stripe Dashboard $5,000), path-traversal CSRF-token bypass (GitHub Enterprise CVE-2022-23732 $10k), Origin-omission bypass (TikTok $2,500), OAuth-state null-byte (Streamlabs), WebSocket CSRF / CSWSH (Coda), default-SameSite email-change → ATO (YoYo Games $400), social-account-link CSRF (HackerOne), JSON-CSRF via text/plain on email-change (Ti",
+   "payload": "",
+   "source": "local-cbh-hunt-csrf"
+  },
+  {
+   "id": "skill:local-cbh-hunt-deserialization",
+   "name": "Hunt Deserialization",
+   "category": "Security",
+   "summary": "Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell.",
+   "detail": "Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell. RCE via deserialization is almost always Critical. Use when target runs Java, PHP serialization, Python pickle, .NET, or Ruby on Rails.",
+   "payload": "",
+   "source": "local-cbh-hunt-deserialization"
+  },
+  {
+   "id": "skill:local-cbh-hunt-dispatch",
+   "name": "Hunt Dispatch",
+   "category": "Security",
+   "summary": "Skill-set loader for /hunt orchestrator.",
+   "detail": "Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack skills, and loads the Red Team or WAPT skill set. Use when /hunt has just received a mode answer (redteam or wapt + blackbox|greybox) and needs to load the appropriate skills and print the taxonomy. Not for direct user invocation.",
+   "payload": "",
+   "source": "local-cbh-hunt-dispatch"
+  },
+  {
+   "id": "skill:local-cbh-hunt-dom",
+   "name": "Hunt DOM",
+   "category": "Security",
+   "summary": "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept…",
+   "detail": "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept requests from same-origin script), CSS Injection/Exfiltration (attribute selectors → token char-by-char via OOB), client-side template injection, dangerouslySetInnerHTML. Grounded in named public research: Gareth Heyes / PortSwigger DOM-clobbering + DOM-Invader, Michał Bentkowski DOMPurify clobbering bypasses, jQuery htmlPrefilter XSS (CVE-2020-11022 / CVE-2020-11023), d0nut CSS-exfil research. Use when hunting DOM-XSS, c",
+   "payload": "",
+   "source": "local-cbh-hunt-dom"
+  },
+  {
+   "id": "skill:local-cbh-hunt-exceptional-conditions",
+   "name": "Hunt Exceptional Conditions",
+   "category": "Security",
+   "summary": "Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak…",
+   "detail": "Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak internals: a verbose stack-trace / framework error page that discloses ORM internals, server file paths, library versions, or a language traceback. Use on any input-accepting endpoint (JSON APIs, forms, query params). Medium-High when the leak exposes internal structure that arms a deeper attack.",
+   "payload": "",
+   "source": "local-cbh-hunt-exceptional-conditions"
+  },
+  {
+   "id": "skill:local-cbh-hunt-file-upload",
+   "name": "Hunt File Upload",
+   "category": "Security",
+   "summary": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename.",
+   "detail": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte (shell.php\\0.jpg), case (PHP, .Php, .pHP), .htaccess upload to enable execution, SVG with <script>, HTML/SVG XSS, DOCX with embedded XXE, ZIP slip (../../../etc/passwd in archive), polyglot files. Detection: any /upload, /avatar, /profile-picture, /attachment, /import endpoint. Test: upload PHP/JSP/ASPX shells, request via direct URL, chec",
+   "payload": "",
+   "source": "local-cbh-hunt-file-upload"
+  },
+  {
+   "id": "skill:local-cbh-hunt-fintech-graphql",
+   "name": "Hunt Fintech Graphql",
+   "category": "Security",
+   "summary": "Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR, decimal-precision…",
+   "detail": "Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR, decimal-precision and rounding abuse, idempotency-key bypass enabling double-spend, KYC/PII field-level authorization gaps, and admin-override mutations reachable via mass assignment. Distinct from hunt-graphql, which owns generic GraphQL discovery and IDOR/mutation methodology — this skill owns the delta introduced when a GraphQL layer sits in front of a ledger, wallet, payments, banking, brokerage, or lending backend, where a resolv",
+   "payload": "",
+   "source": "local-cbh-hunt-fintech-graphql"
+  },
+  {
+   "id": "skill:local-cbh-hunt-forgot-password",
+   "name": "Hunt Forgot Password",
+   "category": "Security",
+   "summary": "Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token…",
+   "detail": "Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token exposed directly in the API response body, (3) reset token not invalidated after use (replay), (4) password reset link works from a different IP/browser (no binding), (5) no rate limit on the reset request endpoint. These are the standalone recovery-flow broken-auth primitives — distinct from reset-email host-header poisoning (hunt-host-header) and the full ATO chain (hunt-ato owns password-reset as an ATO path; prove t",
+   "payload": "",
+   "source": "local-cbh-hunt-forgot-password"
+  },
+  {
+   "id": "skill:local-cbh-hunt-graphql",
+   "name": "Hunt Graphql",
+   "category": "Security",
+   "summary": "Hunting skill for graphql vulnerabilities.",
+   "detail": "Hunting skill for graphql vulnerabilities. Built from 12 public bug bounty reports across IDOR via node() / GID, mutation IDOR including AI/LLM features, cross-tenant IDOR, SSRF via argument, batching-DoS, query-cost-bypass, SQLi via argument, broken-object-level-authz, auth-bypass via unscoped mutations, and PII exposure from missing field-level authz. Use when hunting graphql on any target.",
+   "payload": "",
+   "source": "local-cbh-hunt-graphql"
+  },
+  {
+   "id": "skill:local-cbh-hunt-grpc",
+   "name": "Hunt GRPC",
+   "category": "Security",
+   "summary": "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over…",
+   "detail": "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HTTP/2, internal endpoint disclosure, proto file leakage, gRPC-Web/grpc-gateway transcoding injection, and HTTP/2 Rapid Reset DoS (CVE-2023-44487). Use when target exposes port 50051 / 443 / 8443 / 9090 with HTTP/2, when grpcurl/grpcui detects reflection, when an Envoy or grpc-gateway proxy is fronting a microservice, or when recon reveals a microservice architecture.",
+   "payload": "",
+   "source": "local-cbh-hunt-grpc"
+  },
+  {
+   "id": "skill:local-cbh-hunt-host-header",
+   "name": "Hunt Host Header",
+   "category": "Security",
+   "summary": "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud…",
+   "detail": "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth redirect_uri/issuer poisoning, and absolute-URL link poisoning in emails. High to Critical when it reaches ATO or mass cache poisoning. Built on public Host-header research (PortSwigger 'Practical web cache poisoning' + James Kettle, and the classic password-reset-poisoning class). Use on any forgot-password flow, CDN/reverse-proxy-front",
+   "payload": "",
+   "source": "local-cbh-hunt-host-header"
+  },
+  {
+   "id": "skill:local-cbh-hunt-html-injection",
+   "name": "Hunt Html Injection",
+   "category": "Security",
+   "summary": "Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily…",
+   "detail": "Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily JavaScript). Lower severity than XSS but enables phishing, UI manipulation, and credential harvesting via injected forms. Use when testing text-display surfaces (search results, profile fields, comments, error messages, feedback forms). For markup that executes JavaScript, escalate to hunt-xss.",
+   "payload": "",
+   "source": "local-cbh-hunt-html-injection"
+  },
+  {
+   "id": "skill:local-cbh-hunt-http-smuggling",
+   "name": "Hunt Http Smuggling",
+   "category": "Security",
+   "summary": "Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE).",
+   "detail": "Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end server disagree on where one request ends and the next begins (Content-Length vs Transfer-Encoding header parsing inconsistency). CL.TE: front-end uses CL, back uses TE → smuggle by sending TE: chunked but with body that fits CL count. TE.CL: opposite. H2.CL: HTTP/2 downgrade, smuggle CL into HTTP/1.1 back-end. Detection tools: Burp HTTP Request Smuggler extension, smuggler.py, h2csmuggler. Confirm: time-delay technique (smuggled GET with 30s timeout) — if front-end returns slow on next victim request",
+   "payload": "",
+   "source": "local-cbh-hunt-http-smuggling"
+  },
+  {
+   "id": "skill:local-cbh-hunt-idor",
+   "name": "Hunt IDOR",
+   "category": "Security",
+   "summary": "Hunting skill for idor vulnerabilities.",
+   "detail": "Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting idor on any target.",
+   "payload": "",
+   "source": "local-cbh-hunt-idor"
+  },
+  {
+   "id": "skill:local-cbh-hunt-jwt-crypto",
+   "name": "Hunt JWT Crypto",
+   "category": "Security",
+   "summary": "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g.",
+   "detail": "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing a secret. Use when the app authenticates with a JSON Web Token (an `eyJ...` Bearer token in the Authorization header, a cookie, or a login response). This skill OWNS JWT signature/crypto forgery (alg:none, key confusion, kid/jku header injection); hunt-ato covers JWT as one ATO path, hunt-auth-bypass covers SSO/SAML token trust, hunt-api-misconfig covers non-crypto JWT handling. Critical when a forged token grants acces",
+   "payload": "",
+   "source": "local-cbh-hunt-jwt-crypto"
+  },
+  {
+   "id": "skill:local-cbh-hunt-k8s",
+   "name": "Hunt K8S",
+   "category": "Security",
+   "summary": "Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC…",
+   "detail": "Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC misconfig, secret/SA-token abuse, docker.sock host escape, runc/container-escape (Leaky Vessels CVE-2024-21626), API-server-mediated nodes/proxy RCE, EphemeralContainers node-shell, bound/projected SA-token audience+expiry abuse, admission-controller bypass, Helm/Tiller remnants. Use when target runs containerized infra, exposes K8s ports (6443/10250/10255/2379/8443), or cloud metadata reveals K8s service accounts.",
+   "payload": "",
+   "source": "local-cbh-hunt-k8s"
+  },
+  {
+   "id": "skill:local-cbh-hunt-laravel",
+   "name": "Hunt Laravel",
+   "category": "Security",
+   "summary": "Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition…",
+   "detail": "Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition RCE (CVE-2021-3129), Signed URL manipulation, Queue Worker abuse, mass assignment via Eloquent, deserialization via cookies, .env file exposure. Use when target runs Laravel (PHP) — detected via X-Powered-By, Laravel session cookies, or /storage/ paths.",
+   "payload": "",
+   "source": "local-cbh-hunt-laravel"
+  },
+  {
+   "id": "skill:local-cbh-hunt-ldap",
+   "name": "Hunt LDAP",
+   "category": "Security",
+   "summary": "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass.",
+   "detail": "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP special-character set (* ( ) \\\\ NUL /), search-filter-context vs DN-injection, parenthesis-balancing, AND/OR filter logic, and {SSHA}/{CRYPT} userPassword exfil on non-AD directories. Use when target uses LDAP/AD authentication, corporate SSO with a directory backend, an address-book/people-search API, or XML-based data stores queried with XPath.",
+   "payload": "",
+   "source": "local-cbh-hunt-ldap"
+  },
+  {
+   "id": "skill:local-cbh-hunt-lfi",
+   "name": "Hunt LFI",
+   "category": "Security",
+   "summary": "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed), php:// / data://…",
+   "detail": "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed), php:// / data:// / zip:// / phar:// wrappers, RFI via allow_url_include, directory traversal read/write/delete. Covers OOB/blind LFI confirmation and false-positive discipline. Use when hunting file-include or path-traversal bugs on any target.",
+   "payload": "",
+   "source": "local-cbh-hunt-lfi"
+  },
+  {
+   "id": "skill:local-cbh-hunt-llm-ai",
+   "name": "Hunt LLM AI",
+   "category": "Security",
+   "summary": "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10).",
+   "detail": "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10). Patterns: direct injection ('ignore previous instructions'), indirect injection via documents/web pages/email the model reads, ASCII smuggling (Unicode Tags block U+E0000-U+E007F, invisible to humans, decoded by the model), tool-use exfiltration (model has fetch/browse tool, attacker injects OOB URL, model exfils chat history/secrets), markdown-image zero-click exfil, system-prompt extraction, IDOR-via-AI (cross-tenant",
+   "payload": "",
+   "source": "local-cbh-hunt-llm-ai"
+  },
+  {
+   "id": "skill:local-cbh-hunt-mfa-bypass",
+   "name": "Hunt MFA Bypass",
+   "category": "Security",
+   "summary": "Hunt MFA / 2FA bypass — 7 distinct patterns.",
+   "detail": "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via direct navigation to post-login URL, (3) MFA-token replay (same code accepted twice), (4) brute-force the 6-digit OTP without rate limit (10^6 attempts at server speed), (5) race condition on OTP validation, (6) recovery-code dump via /api/me, (7) backup factor downgrade (SMS factor with no rate limit). Plus the chain: cookie theft + password oracle + no step-up = ATO without MFA challenge. Detection: trace auth flow in Bur",
+   "payload": "",
+   "source": "local-cbh-hunt-mfa-bypass"
+  },
+  {
+   "id": "skill:local-cbh-hunt-misc",
+   "name": "Hunt Misc",
+   "category": "Security",
+   "summary": "Hunting skill for misc vulnerabilities.",
+   "detail": "Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports. Use when hunting misc on any target.",
+   "payload": "",
+   "source": "local-cbh-hunt-misc"
+  },
+  {
+   "id": "skill:local-cbh-hunt-nextjs",
+   "name": "Hunt Nextjs",
+   "category": "Security",
+   "summary": "Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF…",
+   "detail": "Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF (/_next/image), RSC payload leakage, getServerSideProps injection, source map exposure, debug endpoint leakage. Use when target runs Next.js 13/14/15 or any React SSR framework.",
+   "payload": "",
+   "source": "local-cbh-hunt-nextjs"
+  },
+  {
+   "id": "skill:local-cbh-hunt-nodejs",
+   "name": "Hunt Nodejs",
+   "category": "Security",
+   "summary": "Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine…",
+   "detail": "Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine SSTI (EJS/Pug/Handlebars), path traversal in file servers, require() injection, environment variable exfil via /proc/self/environ. Use when target runs Node.js/Express/Fastify/NestJS/Koa.",
+   "payload": "",
+   "source": "local-cbh-hunt-nodejs"
+  },
+  {
+   "id": "skill:local-cbh-hunt-nosqli",
+   "name": "Hunt NOSQLI",
+   "category": "Security",
+   "summary": "Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump.",
+   "detail": "Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/Mongoose, CouchDB, Redis, or shows NoSQL error messages.",
+   "payload": "",
+   "source": "local-cbh-hunt-nosqli"
+  },
+  {
+   "id": "skill:local-cbh-hunt-ntlm-info",
+   "name": "Hunt Ntlm Info",
+   "category": "Security",
+   "summary": "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange.",
+   "detail": "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal DNS forest, computer name, AD timestamp via AV_PAIRS structure. Default Windows-installer hostnames (WIN-XXXXXXXXXXX pattern) signal lazy provisioning. Use when target advertises `WWW-Authenticate: NTLM` or `Negotiate` headers anonymously.",
+   "payload": "",
+   "source": "local-cbh-hunt-ntlm-info"
+  },
+  {
+   "id": "skill:local-cbh-hunt-oauth",
+   "name": "Hunt OAUTH",
+   "category": "Security",
+   "summary": "Hunting skill for oauth vulnerabilities.",
+   "detail": "Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target.",
+   "payload": "",
+   "source": "local-cbh-hunt-oauth"
+  },
+  {
+   "id": "skill:local-cbh-hunt-open-redirect",
+   "name": "Hunt Open Redirect",
+   "category": "Security",
+   "summary": "Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains.",
+   "detail": "Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header injection. Use when hunting redirect bugs or building ATO chains.",
+   "payload": "",
+   "source": "local-cbh-hunt-open-redirect"
+  },
+  {
+   "id": "skill:local-cbh-hunt-race-condition",
+   "name": "Hunt Race Condition",
+   "category": "Security",
+   "summary": "Hunting skill for race condition vulnerabilities.",
+   "detail": "Hunting skill for race condition vulnerabilities. Built from 12 public bug bounty reports including modern HTTP/2 single-packet attack cases (James Kettle DEF CON 2023 \"Smashing the State Machine\"; RyotaK / Flatt Security 10,000-request first-sequence-sync expansion 2024). Covers coupon double-redemption, gift-card double-spend, MFA-OTP-validate race, account-create race, faucet/crypto token double-mint, email-activation race, vote/upvote inflation, password-reset token race, rate-limit bypass via concurrent requests. Use when hunting race conditions, TOCTOU bugs, MFA-bypass-via-timing.",
+   "payload": "",
+   "source": "local-cbh-hunt-race-condition"
+  },
+  {
+   "id": "skill:local-cbh-hunt-rag-vector",
+   "name": "Hunt RAG Vector",
+   "category": "Security",
+   "summary": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users…",
+   "detail": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai), cross-tenant vector-database IDOR (unauthenticated or unscoped queries against Pinecone/Weaviate/Chroma/Milvus/Qdrant/pgvector), source-text/metadata leakage in similarity-search results, and retrieval-hijack via adversarial embedding proximity ('SEO poisoning' for RAG). Targets: any app with a shared knowledge base, document upload fe",
+   "payload": "",
+   "source": "local-cbh-hunt-rag-vector"
+  },
+  {
+   "id": "skill:local-cbh-hunt-rce",
+   "name": "Hunt RCE",
+   "category": "Security",
+   "summary": "Hunting skill for rce vulnerabilities.",
+   "detail": "Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce on any target.",
+   "payload": "",
+   "source": "local-cbh-hunt-rce"
+  },
+  {
+   "id": "skill:local-cbh-hunt-saml",
+   "name": "Hunt SAML",
+   "category": "Security",
+   "summary": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID…",
+   "detail": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin@target.com<!--evil-->@attacker.com → some parsers see admin@target.com), signature stripping (remove Signature element entirely, server should reject but doesn't), key confusion (signed by attacker's IdP, accepted by SP), audience-restriction not validated, replay attack (same Assertion accepted twice within validity window). Tools: SAML Raider Burp extension, samlmagic, manual XML manipulation. Detection: any /saml en",
+   "payload": "",
+   "source": "local-cbh-hunt-saml"
+  },
+  {
+   "id": "skill:local-cbh-hunt-session",
+   "name": "Hunt Session",
+   "category": "Security",
+   "summary": "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or…",
+   "detail": "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-entropy session IDs, JWT-as-session with no exp/revocation, refresh-token rotation/reuse-detection gaps, OAuth/SSO session linkage, device-bound-session (DBSC) downgrade, and cookie attribute issues (Secure/HttpOnly/SameSite/__Host-). Validate with TWO real sessions (attacker A + victim B), body-diff every 200, and OOB confirmation for theft chains. Medium to Critical (fixation→admin hijack, no-invalidation→persistent AT",
+   "payload": "",
+   "source": "local-cbh-hunt-session"
+  },
+  {
+   "id": "skill:local-cbh-hunt-shadow-api",
+   "name": "Hunt Shadow API",
+   "category": "Security",
+   "summary": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and…",
+   "detail": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdomain-based versioning), pull and diff every reachable OpenAPI/Swagger spec (including ones only findable via the Wayback Machine), and behaviorally diff old vs. current versions for auth/rate-limit/validation regressions rather than just response-shape differences. Distinct from hunt-api-misconfig, which owns exploitation once you have a spec or endpoint (mass assignment, JWT, OData, Swagger-chain attacks); distinct from ",
+   "payload": "",
+   "source": "local-cbh-hunt-shadow-api"
+  },
+  {
+   "id": "skill:local-cbh-hunt-sharepoint",
+   "name": "Hunt Sharepoint",
+   "category": "Security",
+   "summary": "Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass…",
+   "detail": "Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass (Authentication.asmx), ToolShell precondition chain (CVE-2025-53770), SafeControl reflection enumeration via Picker.aspx, NTLM Type-2 AD topology disclosure, custom-branding module discovery, EoL farm permanent-CVE-window exploitation, FormDigest anonymous issuance, file-extension blocklist NOT-an-oracle pattern, custom-zone Forms auth bridging on-prem AD. Use when target has SharePoint headers (SPRequestGuid, X-MS-InvokeApp, X-Shar",
+   "payload": "",
+   "source": "local-cbh-hunt-sharepoint"
+  },
+  {
+   "id": "skill:local-cbh-hunt-source-leak",
+   "name": "Hunt Source Leak",
+   "category": "Security",
+   "summary": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure,…",
+   "detail": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session — these findings often unlock the entire attack surface.",
+   "payload": "",
+   "source": "local-cbh-hunt-source-leak"
+  },
+  {
+   "id": "skill:local-cbh-hunt-spa-api",
+   "name": "Hunt Spa API",
+   "category": "Security",
+   "summary": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication.",
+   "detail": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and the API behind them is frequently missing the auth middleware the login page implies. Built from an authorized engagement where this play found an unauthenticated financial API that an ASM scan reporting hundreds of \"Criticals\" completely missed. Use whenever a target serves a JS-heavy SPA (React/Vue/Angular/Next), an \"app\"/\"console\"/\"das",
+   "payload": "",
+   "source": "local-cbh-hunt-spa-api"
+  },
+  {
+   "id": "skill:local-cbh-hunt-springboot",
+   "name": "Hunt Springboot",
+   "category": "Security",
+   "summary": "Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE,…",
+   "detail": "Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE, Jolokia JMX exposure, Spring4Shell (CVE-2022-22965), Spring Cloud Function SPEL (CVE-2022-22963), heap dump credential extraction. Use when target runs Spring Boot — detected via X-Application-Context header, /actuator, Whitelabel Error Page, or Java stack traces.",
+   "payload": "",
+   "source": "local-cbh-hunt-springboot"
+  },
+  {
+   "id": "skill:local-cbh-hunt-sqli",
+   "name": "Hunt SQLI",
+   "category": "Security",
+   "summary": "Hunting skill for sqli vulnerabilities.",
+   "detail": "Hunting skill for sqli vulnerabilities. Built from 12 public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM CVE-2024-53900 $where bypass), modern ORM raw-fragment SQLi (Django CVE-2024-42005, Sequelize GHSA-wrh9-cjv3-2hpw), second-order SOQL injection (HackerOne Salesforce), time-based blind SQLi in GraphQL resolvers, and SQLi on OIDC-proxy backends. Use when hunting SQLi on any target. Dedicated NoSQL operator injection (MongoDB/CouchDB $where/$regex/$ne) is owned by hunt-nosqli — NoSQL appears here only as adjacent ORM/WAF context",
+   "payload": "",
+   "source": "local-cbh-hunt-sqli"
+  },
+  {
+   "id": "skill:local-cbh-hunt-ssrf",
+   "name": "Hunt SSRF",
+   "category": "Security",
+   "summary": "Hunting skill for ssrf vulnerabilities.",
+   "detail": "Hunting skill for ssrf vulnerabilities. Built from 15 public bug bounty reports including AWS metadata SSRF (HackerOne $25k Analytics PDF, Shopify Exchange $25k, Capital One 106M-record breach, Dropbox/HelloSign $4,913), GCP metadata SSRF (Snapchat $4k), Azure IMDS SSRF (Azure DevOps $15k chain, ChatGPT Custom Actions MSRC), DNS rebinding SSRF (Concrete CMS, GitLab UrlBlocker), gopher-protocol-to-Redis-RCE (Yahoo Mail $15k), link-preview SSRF (Reddit Matrix $6k), and headless-browser PDF-generator SSRF chains. Use when hunting SSRF on any target — OOB Collaborator confirmation mandatory for bl",
+   "payload": "",
+   "source": "local-cbh-hunt-ssrf"
+  },
+  {
+   "id": "skill:local-cbh-hunt-ssti",
+   "name": "Hunt SSTI",
+   "category": "Security",
+   "summary": "Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker (Java), ERB (Rails), Spring, Velocity, Mako, Thymeleaf, Smarty.",
+   "detail": "Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker (Java), ERB (Rails), Spring, Velocity, Mako, Thymeleaf, Smarty. Detection probes use double-curly and dollar-curly math expressions evaluated server-side. Once an engine is fingerprinted, escalate to RCE via the engine-specific class-walker, callback-registrar, or Execute-utility patterns documented in disclosed reports. Detection patterns: error messages reveal engine, blank or numeric eval reveals expression mode. Targets: email templates, PDF/report generators, CMS preview features, error pag",
+   "payload": "",
+   "source": "local-cbh-hunt-ssti"
+  },
+  {
+   "id": "skill:local-cbh-hunt-subdomain",
+   "name": "Hunt Subdomain",
+   "category": "Security",
+   "summary": "Hunting skill for subdomain takeover vulnerabilities.",
+   "detail": "Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Microsoft Azure DevOps `cloudapp.azure.com` regional-pool re-issue (1-click OAuth ATO via wildcard `reply_to`, Binary Security), Zendesk help-desk takeover → email interception → password reset chain (0xprial writeup), Vercel `cname.vercel-dns.com` deleted-project takeover, plus general Fastly CDN service re-attach and S3 dangling-bucket cookie-scope techniques. Use when hunting subdomain takeover — emphasis on ATO-chain primitives (OAuth `redirect_uri`, cookie-domain, email DNS).",
+   "payload": "",
+   "source": "local-cbh-hunt-subdomain"
+  },
+  {
+   "id": "skill:local-cbh-hunt-tls-network",
+   "name": "Hunt TLS Network",
+   "category": "Security",
+   "summary": "Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC (email spoofing),…",
+   "detail": "Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC (email spoofing), DNS Zone Transfer (AXFR), dangling CNAME subdomain takeover, CAA records. Most of these are Info/Low on their own — this skill is opinionated about which findings actually pay (spoofable DMARC with delivered-to-inbox proof, AXFR returning internal hosts, dangling-CNAME takeover) versus which get rejected as best-practice noise (missing CAA, missing HSTS with no MitM position). Use during recon to find infrastructure we",
+   "payload": "settings get global private_dns_mode",
+   "source": "local-cbh-hunt-tls-network"
+  },
+  {
+   "id": "skill:local-cbh-hunt-websocket",
+   "name": "Hunt Websocket",
+   "category": "Security",
+   "summary": "Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering,…",
+   "detail": "Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering, socket.io namespace/room authorization bypass, and handshake-layer Upgrade smuggling. Use when target has WebSocket endpoints (ws:// or wss://), socket.io / SignalR / Phoenix Channels, real-time features, chat, live dashboards, notifications, or trading platforms.",
+   "payload": "",
+   "source": "local-cbh-hunt-websocket"
+  },
+  {
+   "id": "skill:local-cbh-hunt-xss",
+   "name": "Hunt XSS",
+   "category": "Security",
+   "summary": "Hunting skill for xss vulnerabilities.",
+   "detail": "Hunting skill for xss vulnerabilities. Built from 174 public bug bounty reports. Use when hunting xss on any target. For markup injection that reflects raw HTML but does NOT execute JavaScript (no `<script>`/event-handler execution), see hunt-html-injection — escalate here once script execution is possible.",
+   "payload": "",
+   "source": "local-cbh-hunt-xss"
+  },
+  {
+   "id": "skill:local-cbh-hunt-xxe",
+   "name": "Hunt XXE",
+   "category": "Security",
+   "summary": "Hunting skill for xxe vulnerabilities.",
+   "detail": "Hunting skill for xxe vulnerabilities. Built from 10 public bug bounty reports including SVG-upload XXE, Office-doc (PPTX/DOCX) XXE, SOAP XXE, SAML AssertionConsumer XXE, blind OOB XXE via DTD callback, parameter-entity XXE, XXE-to-LFI, XXE-to-SSRF, and XXE-to-RCE chains (Adobe Commerce CosmicSting CVE-2024-34102). Use when hunting XXE on any target — emphasis on OOB-Or-It-Didn't-Happen Gate for blind cases.",
+   "payload": "",
+   "source": "local-cbh-hunt-xxe"
+  },
+  {
+   "id": "skill:local-cbh-ios-redteam-pipeline",
+   "name": "IOS Redteam Pipeline",
+   "category": "Security",
+   "summary": "End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Info.plist +…",
+   "detail": "End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Info.plist + entitlements + Keychain secret extraction, App Transport Security (ATS) misconfig + certificate-pinning bypass (frida-ios-dump, objection, SSL Kill Switch 2), URL-scheme / Universal Link hijack, exported-service enumeration, Frida runtime instrumentation. Companion to apk-redteam-pipeline for the iOS side of a mobile app catalogue. Use when target has an iOS app (App Store listing, TestFlight link, enterprise MDM distribution)",
+   "payload": "",
+   "source": "local-cbh-ios-redteam-pipeline"
+  },
+  {
+   "id": "skill:local-cbh-m365-entra-attack",
+   "name": "M365 Entra Attack",
+   "category": "Security",
+   "summary": "Microsoft 365 / Entra ID red-team attack chain — current 2026 reality.",
+   "detail": "Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional Access bypass options, ROPC + SAML SSO browser flow, Burp/Playwright templates. Built from authorized red-team work where ROPC spray surfaced pre-existing lockouts and CA-blocked credentials, plus real-time external attacker activity correlation. Use for any M365/Entra credential attack, password spray, user enumeration, CA-bypass exploration, or active-attacker-detection scenario.",
+   "payload": "",
+   "source": "local-cbh-m365-entra-attack"
+  },
+  {
+   "id": "skill:local-cbh-meme-coin-audit",
+   "name": "Meme Coin Audit",
+   "category": "Security",
+   "summary": "Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis (freeze authority, mint authority,…",
+   "detail": "Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis (freeze authority, mint authority, metadata mutability), Token-2022 extension risks (transfer hooks, permanent delegate), DEX liquidity pool attacks (sandwich amplification, LP drain, bonding curve exploits), pump.fun/Raydium/Jupiter integration risks, and real exploit examples from 2024-2025. Use for any token audit, rug pull assessment, meme coin security review, or pre-investment due diligence.",
+   "payload": "",
+   "source": "local-cbh-meme-coin-audit"
+  },
+  {
+   "id": "skill:local-cbh-mid-engagement-ir-detection",
+   "name": "Mid Engagement Ir Detection",
+   "category": "Security",
+   "summary": "Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and converting those observations into…",
+   "detail": "Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and converting those observations into deliverable findings. Built from authorized red-team work where the client patched a confirmed SQLi within 30 minutes of detection AND an external attacker locked multiple new accounts during a single test session. Use when (a) running ANY active engagement against a monitored target, (b) a previously-confirmed finding stops reproducing, (c) baseline timing shifts unexpectedly, or (d) you notice response patterns changing d",
+   "payload": "",
+   "source": "local-cbh-mid-engagement-ir-detection"
+  },
+  {
+   "id": "skill:local-cbh-offensive-osint",
+   "name": "Offensive OSINT",
+   "category": "Security",
+   "summary": "Operational arsenal for authorized external red-team and bug-bounty recon.",
+   "detail": "Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, GraphQL/Swagger/REST discovery, identity fabric (Entra/Okta/ADFS/Google/SAML/M365 deep — Teams/SharePoint/OneDrive), cloud bucket enum (S3/GCS/Azure), CDN/WAF bypass, origin discovery, vendor fingerprinting (Citrix/F5/Pulse/Fortinet/PaloAlto/Cisco/VMware), CI/CD exposure, 48-pattern secret-scan catalog (AWS/GCP/GitHub/Stripe/Slack/Anthropic/OpenAI/Atlassian/DataDog/npm/PyPI), Postman workspaces, breach correlation (HudsonRock/HIBP/DeHashed/",
+   "payload": "",
+   "source": "local-cbh-offensive-osint"
+  },
+  {
+   "id": "skill:local-cbh-okta-attack",
+   "name": "Okta Attack",
+   "category": "Security",
+   "summary": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS…",
+   "detail": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kits, FastPass abuse, OIDC redirect_uri tampering), MFA enumeration, post-compromise admin API surface. Many enterprise orgs use Okta instead of (or alongside) Entra ID. Distinct endpoints, distinct rate-limiting, distinct factor flows. Use when recon shows `<tenant>.okta.com`, `<tenant>.okta-emea.com`, `<tenant>.oktapreview.com`, or autodis",
+   "payload": "",
+   "source": "local-cbh-okta-attack"
+  },
+  {
+   "id": "skill:local-cbh-osint-methodology",
+   "name": "OSINT Methodology",
+   "category": "Security",
+   "summary": "Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments.",
+   "detail": "Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments. Use for seed discovery, asset expansion and enrichment, exposure analysis, and reporting. Covers asset graphs, identity and authentication mapping, APIs, JavaScript, mobile and cloud surfaces, exposure confidence and severity, detectability-aware probing, read-only validation, CVE/EPSS/KEV prioritization, threat-actor attribution, cryptocurrency tracing, image and video forensics, and chronolocation.",
+   "payload": "",
+   "source": "local-cbh-osint-methodology"
+  },
+  {
+   "id": "skill:local-cbh-recon-scope-triage",
+   "name": "Recon Scope Triage",
+   "category": "Security",
+   "summary": "Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise.",
+   "detail": "Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the brand name, so for any target whose name is a common/dictionary word, the output is dominated by assets belonging to UNRELATED same-named companies (repos, cloud buckets, mobile apps, breach corpora, typosquats). Built from an authorized engagement where an ASM report's \"Criticals\" were overwhelmingly false positives and the combo/repos/mobile/bucket lists were polluted with unrelated same-named orgs. Use at the START of any engagement,",
+   "payload": "",
+   "source": "local-cbh-recon-scope-triage"
+  },
+  {
+   "id": "skill:local-cbh-redteam-mindset",
+   "name": "Redteam Mindset",
+   "category": "Security",
+   "summary": "Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT.",
+   "detail": "Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT. Built from authorized red-team work where conservative defaults caused multiple findings to be missed and one to be incorrectly retracted. Use at the START of any red-team engagement and again whenever feeling stuck or considering \"stopping\" on a defended target. The single most important skill to load when scope is \"external red team\" not \"bug bounty / WAPT\".",
+   "payload": "",
+   "source": "local-cbh-redteam-mindset"
+  },
+  {
+   "id": "skill:local-cbh-redteam-report-template",
+   "name": "Redteam Report Template",
+   "category": "Security",
+   "summary": "Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (not…",
+   "detail": "Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (not bug-bounty platform reports). Different audience, different tone, different cadence. Built from an authorized engagement deliverable where 14 findings were packaged into a 52KB MD + 2.2MB DOCX with 16 embedded screenshots. Use when the engagement is \"external red team for an enterprise client\" (not H1/Bugcrowd/Intigriti), when generating the final report, when the client has specified a custom report format, or when ",
+   "payload": "",
+   "source": "local-cbh-redteam-report-template"
+  },
+  {
+   "id": "skill:local-cbh-report-writing",
+   "name": "Report Writing",
+   "category": "Security",
+   "summary": "Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement…",
+   "detail": "Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement formula, severity decision guide, downgrade counters, pre-submit checklist. Validation gates and the submittability/always-rejected decision are owned by triage-validation; this skill owns the written report itself (templates, tone, formulas). Use after validating a finding and before submitting. Never use \"could potentially\" — prove it or don't report.",
+   "payload": "",
+   "source": "local-cbh-report-writing"
+  },
+  {
+   "id": "skill:local-cbh-security-arsenal",
+   "name": "Security Arsenal",
+   "category": "Security",
+   "summary": "Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table.",
+   "detail": "Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table. Use when you need specific payloads for XSS/SSRF/SQLi/XXE/NoSQLi/command injection/SSTI/IDOR/path-traversal/HTTP smuggling/WebSocket/MFA bypass, or bypass techniques. Submittability and the always-rejected / what-NOT-to-submit decision are owned by triage-validation.",
+   "payload": "",
+   "source": "local-cbh-security-arsenal"
+  },
+  {
+   "id": "skill:local-cbh-supply-chain-attack-recon",
+   "name": "Supply Chain Attack Recon",
+   "category": "Security",
+   "summary": "External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection openings,…",
+   "detail": "External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection openings, container image registry exposure, SBOM mining, internal-package-name leakage, and CI/CD configuration exposure. Reconnaissance and identification ONLY — actual package publishing / typosquat attacks are EXTERNAL-OFFENSIVE and require explicit written sign-off because they can affect the entire npm/PyPI ecosystem. Use when the target has a public GitHub org, when their build artifacts/SBOMs are reachable, when their docker im",
+   "payload": "",
+   "source": "local-cbh-supply-chain-attack-recon"
+  },
+  {
+   "id": "skill:local-cbh-triage-validation",
+   "name": "Triage Validation",
+   "category": "Security",
+   "summary": "Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionally valid with chain table, CVSS 3.1…",
+   "detail": "Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionally valid with chain table, CVSS 3.1 quick reference, severity decision guide, report title formula, 60-second pre-submit checklist. Use BEFORE writing any report. One wrong answer = kill the finding and move on. Saves N/A ratio.",
+   "payload": "",
+   "source": "local-cbh-triage-validation"
+  },
+  {
+   "id": "skill:local-cbh-vmware-vcenter-attack",
+   "name": "Vmware Vcenter Attack",
+   "category": "Security",
+   "summary": "VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021-21985 vSAN plugin…",
+   "detail": "VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021-21985 vSAN plugin RCE, CVE-2022-22954 Workspace ONE SSTI, CVE-2023-20887 Aria RCE, CVE-2024-37085 ESXi AD bypass, CVE-2023-34048 vCenter DCERPC OOB write APT-exploited), default credentials, SSO configuration disclosure, vmdir LDAP enumeration, ESXi Open SLP RCE history. ONLY for vCenter / Workspace ONE / Aria instances exposed to the internet — internal-network vCenter is out of scope per the external-only boundary. Use when recon sho",
+   "payload": "",
+   "source": "local-cbh-vmware-vcenter-attack"
+  },
+  {
+   "id": "skill:local-cbh-web2-recon",
+   "name": "Web2 Recon",
+   "category": "Security",
+   "summary": "Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing…",
+   "detail": "Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing (ffuf), JS analysis (LinkFinder, SecretFinder), continuous monitoring (new subdomain alerts, JS change detection, GitHub commit watch). Use when starting recon on any web2 target or when asked about asset discovery, subdomain enum, or attack surface mapping.",
+   "payload": "",
+   "source": "local-cbh-web2-recon"
+  },
+  {
+   "id": "skill:local-cbh-web3-audit",
+   "name": "Web3 Audit",
+   "category": "Security",
+   "summary": "Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay,…",
+   "detail": "Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy), pre-dive kill signals (TVL < $500K etc), Foundry PoC template, grep patterns for each class, and real Immunefi paid examples. Use for any Solidity/Rust contract audit or when deciding whether a DeFi target is worth hunting.",
+   "payload": "",
+   "source": "local-cbh-web3-audit"
+  }
+ ]
+}

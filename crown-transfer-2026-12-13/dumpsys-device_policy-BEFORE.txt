@@ -1,0 +1,1122 @@
+Current Device Policy Manager state:
+  Immutable state:
+    mHasFeature=true
+    mIsWatch=false
+    mIsAutomotive=false
+    mHasTelephonyFeature=true
+    mSafetyChecker=null
+  Device Owner: 
+    admin=ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}
+    package=com.zachery.omnidevient
+    isOrganizationOwnedDevice=true
+    User ID: 0
+  
+  
+  
+  Enabled Device Admins (User 0, provisioningState: 3):
+    com.samsung.android.kgclient/.agent.KGDeviceAdminReceiver:
+      uid=10092
+      testOnlyAdmin=false
+      policies:
+        wipe-data
+        reset-password
+        limit-password
+        watch-login
+        force-lock
+        expire-password
+        encrypted-storage
+        disable-camera
+      passwordQuality=0x0
+      minimumPasswordLength=0
+      passwordHistoryLength=0
+      minimumPasswordUpperCase=0
+      minimumPasswordLowerCase=0
+      minimumPasswordLetters=1
+      minimumPasswordNumeric=1
+      minimumPasswordSymbols=1
+      minimumPasswordNonLetter=0
+      maximumTimeToUnlock=0
+      strongAuthUnlockTimeout=0
+      maximumFailedPasswordsForWipe=0
+      specifiesGlobalProxy=false
+      passwordExpirationTimeout=0
+      passwordExpirationDate=0
+      encryptionRequested=false
+      disableCallerId=false
+      disableContactsSearch=false
+      disableBluetoothContactSharing=true
+      forceEphemeralUsers=false
+      isNetworkLoggingEnabled=false
+      disabledKeyguardFeatures=0
+      crossProfileWidgetProviders=null
+      organizationColor=-16746133
+      defaultEnabledRestrictionsAlreadySet={}
+      managedProfileCallerIdPolicy:
+      managedProfileContactsPolicy:
+      credentialManagerPolicy:
+      isParent=false
+      mCrossProfileCalendarPackages=[]
+      mCrossProfilePackages=[]
+      mSuspendPersonalApps=false
+      mProfileMaximumTimeOffMillis=0
+      mProfileOffDeadline=0
+      mAlwaysOnVpnPackage=null
+      mAlwaysOnVpnLockdown=false
+      mCommonCriteriaMode=false
+      mPasswordComplexity=0
+      mNearbyNotificationStreamingPolicy=3
+      mNearbyAppStreamingPolicy=3
+      mAdminCanGrantSensorsPermissions=false
+      mWifiMinimumSecurityLevel=0
+      mPreferentialNetworkServiceConfigs:
+        networkId=0
+        isEnabled=false
+        allowFallbackToDefaultConnection=true
+        blockNonMatchingNetworks=false
+        includedUids=[]
+        excludedUids=[]
+      mtePolicy=0
+      accountTypesWithManagementDisabled={}
+      mDialerPackage=null
+      mSmsPackage=null
+      mProvisioningContext=null
+      DeviceAdminInfo:
+        mVisible: true
+        mUsesPolicies: 479
+        mSupportsTransferOwnership: false
+        mHeadlessDeviceOwnerMode: 0
+        Receiver:
+          name=com.samsung.android.kgclient.agent.KGDeviceAdminReceiver
+          packageName=com.samsung.android.kgclient
+          labelRes=0x7f11004e nonLocalizedLabel=null icon=0x0 banner=0x0
+          enabled=true exported=false directBootAware=false
+          description=2131820621
+          permission=android.permission.BIND_DEVICE_ADMIN
+          taskAffinity=com.samsung.android.kgclient targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+          launchMode=LAUNCH_MULTIPLE flags=0x10000 privateFlags=0x0 theme=0x0
+          lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+          resizeMode=RESIZE_MODE_RESIZEABLE
+          knownActivityEmbeddingCerts={}
+          requireContentUriPermissionFromCaller=CONTENT_URI_PERMISSION_NONE
+          ApplicationInfo:
+            name=com.samsung.android.kgclient.app.KGApplication
+            packageName=com.samsung.android.kgclient
+            labelRes=0x7f11001f nonLocalizedLabel=null icon=0x7f0e0000 banner=0x0
+            className=com.samsung.android.kgclient.app.KGApplication
+            processName=com.samsung.android.kgclient
+            taskAffinity=com.samsung.android.kgclient
+            uid=10092 flags=0x20c83e05 privateFlags=0x8c100908 theme=0x7f12000a
+            requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+            sourceDir=/system/priv-app/KnoxGuard/KnoxGuard.apk
+            resourceDirs=[/product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk]
+            overlayPaths=[/product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk]
+            seinfo=platform:privapp:targetSdkVersion=37:partition=system
+            seinfoUser=:complete
+            dataDir=/data/user/0/com.samsung.android.kgclient
+            deviceProtectedDataDir=/data/user_de/0/com.samsung.android.kgclient
+            credentialProtectedDataDir=/data/user/0/com.samsung.android.kgclient
+            enabled=true minSdkVersion=30 targetSdkVersion=37 versionCode=327800000 targetSandboxVersion=1
+            supportsRtl=true
+            fullBackupContent=true
+            crossProfile=false
+            HiddenApiEnforcementPolicy=0
+            usesNonSdkApi=false
+            allowsPlaybackCapture=true
+            nativeHeapZeroInitialized=0
+            enableOnBackInvokedCallback=true
+            allowCrossUidActivitySwitchFromBelow=true
+            mPageSizeAppCompatFlags=0
+            isAppLockSupported=false
+            isAppLockEnabled=false
+            createTimestamp=15454
+      eas it policies:
+        simplePasswordEnabled=true
+        allowStorageCard=true
+        allowWifi=true
+        allowTextMessaging=true
+        allowPOPIMAPEmail=true
+        allowBrowser=true
+        allowInternetSharing=true
+        allowBluetoothMode=2
+        allowDesktopSync=true
+        allowIrDA=true
+        requireStorageCardEncryption=false
+    com.zachery.omnidevient/.admin.OmniAdminReceiver:
+      uid=10632
+      testOnlyAdmin=false
+      policies:
+        watch-login
+        force-lock
+        encrypted-storage
+        disable-camera
+      passwordQuality=0x0
+      minimumPasswordLength=0
+      passwordHistoryLength=0
+      minimumPasswordUpperCase=0
+      minimumPasswordLowerCase=0
+      minimumPasswordLetters=1
+      minimumPasswordNumeric=1
+      minimumPasswordSymbols=1
+      minimumPasswordNonLetter=0
+      maximumTimeToUnlock=0
+      strongAuthUnlockTimeout=0
+      maximumFailedPasswordsForWipe=0
+      specifiesGlobalProxy=false
+      passwordExpirationTimeout=0
+      passwordExpirationDate=0
+      encryptionRequested=false
+      disableCallerId=false
+      disableContactsSearch=false
+      disableBluetoothContactSharing=true
+      forceEphemeralUsers=false
+      isNetworkLoggingEnabled=false
+      disabledKeyguardFeatures=0
+      crossProfileWidgetProviders=null
+      organizationColor=-16746133
+      defaultEnabledRestrictionsAlreadySet={}
+      managedProfileCallerIdPolicy:
+      managedProfileContactsPolicy:
+      credentialManagerPolicy:
+      isParent=false
+      mCrossProfileCalendarPackages=[]
+      mCrossProfilePackages=[]
+      mSuspendPersonalApps=false
+      mProfileMaximumTimeOffMillis=0
+      mProfileOffDeadline=0
+      mAlwaysOnVpnPackage=null
+      mAlwaysOnVpnLockdown=false
+      mCommonCriteriaMode=false
+      mPasswordComplexity=0
+      mNearbyNotificationStreamingPolicy=3
+      mNearbyAppStreamingPolicy=3
+      mAdminCanGrantSensorsPermissions=false
+      mWifiMinimumSecurityLevel=0
+      mPreferentialNetworkServiceConfigs:
+        networkId=0
+        isEnabled=false
+        allowFallbackToDefaultConnection=true
+        blockNonMatchingNetworks=false
+        includedUids=[]
+        excludedUids=[]
+      mtePolicy=0
+      accountTypesWithManagementDisabled={}
+      mDialerPackage=null
+      mSmsPackage=null
+      mProvisioningContext=null
+      DeviceAdminInfo:
+        mVisible: true
+        mUsesPolicies: 394
+        mSupportsTransferOwnership: true
+        mHeadlessDeviceOwnerMode: 0
+        Receiver:
+          name=com.zachery.omnidevient.admin.OmniAdminReceiver
+          packageName=com.zachery.omnidevient
+          enabled=true exported=true directBootAware=false
+          permission=android.permission.BIND_DEVICE_ADMIN
+          taskAffinity=com.zachery.omnidevient targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+          launchMode=LAUNCH_MULTIPLE flags=0x10000 privateFlags=0x0 theme=0x0
+          lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+          resizeMode=RESIZE_MODE_RESIZEABLE
+          knownActivityEmbeddingCerts={}
+          requireContentUriPermissionFromCaller=CONTENT_URI_PERMISSION_NONE
+          ApplicationInfo:
+            packageName=com.zachery.omnidevient
+            labelRes=0x7f070000 nonLocalizedLabel=null icon=0x7f040002 banner=0x0
+            processName=com.zachery.omnidevient
+            taskAffinity=com.zachery.omnidevient
+            uid=10632 flags=0x30883e44 privateFlags=0x8c001000 theme=0x103022e
+            requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+            sourceDir=/data/app/~~GKxKU3qAcctjaRFxXZ0JiA==/com.zachery.omnidevient-nhYcK1D_KaGA2zdwPZOwtQ==/base.apk
+            resourceDirs=[/product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk]
+            overlayPaths=[/product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk]
+            seinfo=default:targetSdkVersion=34
+            seinfoUser=:complete
+            dataDir=/data/user/0/com.zachery.omnidevient
+            deviceProtectedDataDir=/data/user_de/0/com.zachery.omnidevient
+            credentialProtectedDataDir=/data/user/0/com.zachery.omnidevient
+            enabled=true minSdkVersion=29 targetSdkVersion=34 versionCode=270 targetSandboxVersion=1
+            supportsRtl=false
+            fullBackupContent=true
+            crossProfile=false
+            HiddenApiEnforcementPolicy=2
+            usesNonSdkApi=false
+            allowsPlaybackCapture=true
+            nativeHeapZeroInitialized=0
+            enableOnBackInvokedCallback=false
+            allowCrossUidActivitySwitchFromBelow=true
+            mPageSizeAppCompatFlags=0
+            isAppLockSupported=false
+            isAppLockEnabled=false
+            createTimestamp=15455
+      eas it policies:
+        simplePasswordEnabled=true
+        allowStorageCard=true
+        allowWifi=true
+        allowTextMessaging=true
+        allowPOPIMAPEmail=true
+        allowBrowser=true
+        allowInternetSharing=true
+        allowBluetoothMode=2
+        allowDesktopSync=true
+        allowIrDA=true
+        requireStorageCardEncryption=false
+  
+    mPasswordOwner=-1
+    mPasswordTokenHandle=0
+    mAppsSuspended=false
+    mUserSetupComplete=true
+    mAffiliationIds={}
+    mNewUserDisclaimer=null
+    mLastResetPasswordByAdmin=-1
+    mFailedPasswordAttempts=0
+    mFailedPasswordAttemptsFromGateKeeper=0
+  
+  
+  Constants:
+    DAS_DIED_SERVICE_RECONNECT_BACKOFF_SEC: 3600
+    DAS_DIED_SERVICE_RECONNECT_BACKOFF_INCREASE: 2.0
+    DAS_DIED_SERVICE_RECONNECT_MAX_BACKOFF_SEC: 86400
+    DAS_DIED_SERVICE_STABLE_CONNECTION_THRESHOLD_SEC: 120
+  
+  Stats:
+    LockGuard.guard(): count=388873, total=658.7ms, avg=0.002ms, max calls/s=6522 max dur/s=17.1ms max time=8.5ms
+  
+  Local Policies: 
+    User 0:
+      PackagePermissionPolicyKey{mIdentifier= permissionGrant; mPackageName= com.zachery.ziggyassist; mPermissionName= android.permission.CALL_PHONE}
+        Per-admin Policy:
+          EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+            IntegerPolicyValue { mValue= 1 }
+        Resolved Policy (MostRestrictive):
+          IntegerPolicyValue { mValue= 1 }
+      
+      PackagePermissionPolicyKey{mIdentifier= permissionGrant; mPackageName= com.zachery.ziggyassist; mPermissionName= android.permission.SEND_SMS}
+        Per-admin Policy:
+          EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+            IntegerPolicyValue { mValue= 1 }
+        Resolved Policy (MostRestrictive):
+          IntegerPolicyValue { mValue= 1 }
+      
+      PackagePermissionPolicyKey{mIdentifier= permissionGrant; mPackageName= com.zachery.ziggyassist; mPermissionName= android.permission.POST_NOTIFICATIONS}
+        Per-admin Policy:
+          EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+            IntegerPolicyValue { mValue= 1 }
+        Resolved Policy (MostRestrictive):
+          IntegerPolicyValue { mValue= 1 }
+      
+      UserRestrictionPolicyKey userRestriction_no_factory_reset
+        Per-admin Policy:
+          null
+        Resolved Policy (MostRestrictive):
+          null
+      
+      PackagePermissionPolicyKey{mIdentifier= permissionGrant; mPackageName= com.zachery.ziggyassist; mPermissionName= android.permission.CAMERA}
+        Per-admin Policy:
+          EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+            IntegerPolicyValue { mValue= 1 }
+        Resolved Policy (MostRestrictive):
+          IntegerPolicyValue { mValue= 1 }
+      
+      PackagePermissionPolicyKey{mIdentifier= permissionGrant; mPackageName= com.zachery.ziggyassist; mPermissionName= android.permission.RECORD_AUDIO}
+        Per-admin Policy:
+          EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+            IntegerPolicyValue { mValue= 1 }
+        Resolved Policy (MostRestrictive):
+          IntegerPolicyValue { mValue= 1 }
+      
+      UserRestrictionPolicyKey userRestriction_no_install_unknown_sources
+        Per-admin Policy:
+          null
+        Resolved Policy (MostRestrictive):
+          null
+      
+      PackagePermissionPolicyKey{mIdentifier= permissionGrant; mPackageName= com.zachery.ziggyassist; mPermissionName= android.permission.READ_CONTACTS}
+        Per-admin Policy:
+          EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+            IntegerPolicyValue { mValue= 1 }
+        Resolved Policy (MostRestrictive):
+          IntegerPolicyValue { mValue= 1 }
+      
+  
+  Global Policies: 
+    UserRestrictionPolicyKey userRestriction_no_factory_reset
+      Per-admin Policy:
+        null
+      Resolved Policy (MostRestrictive):
+        null
+    
+    DefaultPolicyKey semSetAllowBluetoothMode
+      Per-admin Policy:
+        EnforcingAdmin { mPackageName= com.samsung.android.kgclient, mComponentName= ComponentInfo{com.samsung.android.kgclient/com.samsung.android.kgclient.agent.KGDeviceAdminReceiver}, mAuthorities= [device_admin], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null }
+          IntegerPolicyValue { mValue= 2 }
+      Resolved Policy (MostRecent):
+        IntegerPolicyValue { mValue= 2 }
+    
+    UserRestrictionPolicyKey userRestriction_no_install_unknown_sources
+      Per-admin Policy:
+        null
+      Resolved Policy (MostRestrictive):
+        null
+    
+  
+  Default admin policy size limit: -1
+  Current admin policy size limit: -1
+  Admin Policies size: 
+  User 0:
+    Admin : EnforcingAdmin { mPackageName= com.samsung.android.kgclient, mComponentName= ComponentInfo{com.samsung.android.kgclient/com.samsung.android.kgclient.agent.KGDeviceAdminReceiver}, mAuthorities= [device_admin], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null } : 84
+    Admin : EnforcingAdmin { mPackageName= com.zachery.omnidevient, mComponentName= ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}, mAuthorities= [enterprise], mUserId= 0, mIsRoleAuthority= false, mSystemEntity = null } : 504
+
+Encryption Status: per-user
+Logout user: -10000
+
+no pending user created callback tokens
+
+Device policy cache:
+  Screen capture disallowed users: []
+  Password quality: {0=0}
+  Permission policy: {0=1}
+  Content protection policy: {}
+  Admin can grant sensors permission: false
+  Shortcuts overrides: {}
+
+Device state cache:
+  Device provisioned: true
+  Device Owner Type: 0
+  Has PO:
+
+PersonalAppsSuspensionHelper
+  critical packages: 1 app
+    0: com.google.android.apps.wellbeing
+  launcher packages: 2 apps
+    0: com.sec.android.app.launcher
+    1: com.android.settings
+  accessibility services: 4 apps
+    0: io.github.supermonster003.autojs6.plugin.three.adapt.a11y
+    1: org.autojs.autojs6
+    2: af.shizuku.plus.api
+    3: com.zachery.omnidevient
+  input method packages: 7 apps
+    0: lu.knaff.alain.son_of_hacker
+    1: com.samsung.android.honeyboard
+    2: com.piotv.keytab
+    3: com.google.android.inputmethod.latin
+    4: com.rosan.ruto
+    5: com.google.android.tts
+    6: com.voicecursor.android.type
+  SMS package: com.google.android.apps.messaging
+  Settings package: com.android.settings
+  Packages subject to suspension: 235 apps
+    0: com.google.android.apps.subscriptions.red
+    1: com.google.android.youtube
+    2: com.google.android.apps.labs.language.tailwind
+    3: com.tailscale.ipn
+    4: com.google.android.googlequicksearchbox
+    5: com.samsung.android.calendar
+    6: com.hamondev.shevery
+    7: io.github.supermonster003.autojs6.plugin.threestoneai
+    8: com.google.android.apps.docs.editors.docs
+    9: io.github.supermonster003.autojs6.plugin.three.paper.pdf
+    10: com.termux.api
+    11: com.termux.gui
+    12: com.termux.x11
+    13: side.quest.mobile
+    14: io.github.supermonster003.autojs6.plugin.imgui
+    15: me.timschneeberger.shizustore
+    16: com.rosan.dhizuku
+    17: com.miniclip.eightballpool
+    18: com.google.android.apps.paidtasks
+    19: io.github.supermonster003.autojs6.plugin.batch.rename
+    20: com.onefinance.one
+    21: com.samsung.systemui.lockstar
+    22: com.zachery.xrwrist.phone
+    23: io.github.supermonster003.autojs6.plugin.three.setup.installer
+    24: io.github.supermonster003.autojs6.plugin.yolo.ncnn
+    25: com.google.android.apps.docs.editors.sheets
+    26: dev.imranr.obtainium
+    27: io.github.supermonster003.autojs6.plugin.java.libraries
+    28: com.pkyul13.gamepadmouse
+    29: com.google.android.apps.authenticator2
+    30: ru.zdevs.zarchiver
+    31: io.github.supermonster003.autojs6.plugin.fileinspector
+    32: com.lonelycatgames.Xplore
+    33: com.paypal.android.p2pmobile
+    34: me.zhanghai.android.files
+    35: com.samsung.android.app.edgetouch
+    36: com.sec.android.app.voicenote
+    37: app.universal.revanced.manager
+    38: com.utopiafar.xclean
+    39: com.termux.boot
+    40: com.samsung.android.soundassistant
+    41: com.vcast.mediamanager
+    42: com.anydesk.adcontrol.ad1
+    43: com.tplink.tether
+    44: com.github.android
+    45: io.github.n2ray.xdesk.x11
+    46: com.zachery.nexus.controlplane
+    47: io.github.supermonster003.autojs6.plugin.paddleocr.v4.mobile
+    48: moe.shizuku.privileged.api
+    49: com.samsung.android.game.gamehome
+    50: com.walmart.android
+    51: io.github.supermonster003.autojs6.plugin.offlinedocs
+    52: com.zachery.ziggyassist
+    53: com.papaya.solitairecash
+    54: eu.darken.sdmse
+    55: com.samsung.android.app.galaxyregistry
+    56: io.github.supermonster003.autojs6.plugin.kotlin.runtime
+    57: com.microsoft.skydrive
+    58: net.dinglisch.android.taskerm
+    59: tech.butterfly.app
+    60: io.github.supermonster003.autojs6.plugin.three.block.compose
+    61: com.samsung.android.app.watchmanager
+    62: com.samsung.vvm
+    63: io.github.supermonster003.autojs6.plugin.audioplayer
+    64: io.github.order52.tinykit
+    65: com.google.android.apps.credentialmanager
+    66: com.termux.styling
+    67: io.github.supermonster003.autojs6.plugin.three.amber.player
+    68: com.microsoft.launcher
+    69: com.samsung.android.messaging
+    70: com.onedebit.chime
+    71: io.github.supermonster003.autojs6.plugin.quickjs.runtime
+    72: io.github.supermonster003.autojs6.plugin.mlkitocr
+    73: com.samsung.android.app.find
+    74: com.samsung.android.app.tips
+    75: com.samsung.SMT.lang_en_us_g02
+    76: com.samsung.SMT.lang_en_us_l04
+    77: com.samsung.SMT.lang_en_us_l05
+    78: com.github.catfriend1.syncthingandroid
+    79: app.devthings
+    80: com.samsung.android.ptts.enus
+    81: io.github.supermonster003.autojs6.plugin.three.prism.camera
+    82: com.samsung.android.qstuner
+    83: com.bloatware.bingblop
+    84: com.google.android.gm
+    85: io.github.supermonster003.autojs6.plugin.imagequant
+    86: com.zachery.questcommander
+    87: com.orion.store
+    88: com.google.android.apps.tachyon
+    89: com.microsoft.emmx
+    90: io.github.supermonster003.autojs6.plugin.bun.runtime
+    91: com.samsung.android.multistar
+    92: io.github.supermonster003.autojs6.plugin.apkinspector
+    93: io.github.supermonster003.autojs6.plugin.python.runtime
+    94: dev.stephenkingston.ntfsreader
+    95: io.github.supermonster003.autojs6.plugin.three.macaw.speech
+    96: com.microsoft.office.outlook
+    97: com.nexusos.home
+    98: ru.tech.imageresizershrinker
+    99: io.github.supermonster003.autojs6.plugin.three.stamp.mail
+    100: com.sec.android.gallery3d
+    101: org.autojs.plugin.apkbuilder.template
+    102: com.winlator
+    103: com.samsung.android.nmt.apps.t2t.languagepack.enesus
+    104: com.squareup.cash
+    105: com.iiordanov.freebVNC
+    106: com.google.android.aicore
+    107: com.samsung.android.app.goodcatch
+    108: io.github.supermonster003.autojs6.plugin.htmlpreviewer
+    109: io.github.supermonster003.autojs6.plugin.rapidocr.ppocrv3
+    110: io.github.supermonster003.autojs6.plugin.rapidocr.ppocrv6
+    111: io.github.supermonster003.autojs6.plugin.mediainfo
+    112: io.github.supermonster003.autojs6.plugin.three.tally.sheet
+    113: com.zachery.apklabmobile
+    114: eu.sisik.hackendebug
+    115: com.goodmooddroid.gestures
+    116: com.samsung.android.app.sketchbook
+    117: com.samsung.android.app.contacts
+    118: com.samsung.systemui.notilus
+    119: com.samsung.android.app.reminder
+    120: app.morphe.android.youtube
+    121: org.woheller69.ttsengine
+    122: com.samsung.android.app.homestar
+    123: com.samsung.android.app.networkstoragemanager
+    124: com.google.android.apps.bard
+    125: com.google.android.apps.docs
+    126: com.google.android.apps.maps
+    127: com.butterchicken.spatialphonexr
+    128: com.oculus.twilight
+    129: com.microsoft.rdc.androidx
+    130: com.sec.android.app.clockpackage
+    131: host.exp.exponent
+    132: com.google.android.contactkeys
+    133: com.android.chrome
+    134: com.ventoid.app
+    135: com.coderGtm.yantra.pro
+    136: io.github.supermonster003.autojs6.plugin.three.maple.image
+    137: app.revanced.android.gms
+    138: com.samsung.android.goodlock
+    139: com.google.android.apps.walletnfcrel
+    140: com.circlek.gmap.na
+    141: org.chromium.webapk.aa6dfb28e12dd11bc_v2
+    142: org.torproject.torbrowser
+    143: com.vzw.ecid
+    144: in.sunilpaulmathew.ashell
+    145: io.github.supermonster003.autojs6.plugin.typescript
+    146: com.google.android.videos
+    147: com.concreit.fund_mobile_app
+    148: com.facebook.viewpoints
+    149: io.github.supermonster003.autojs6.plugin.nodejs
+    150: cn.trinea.android.developertools
+    151: com.samsung.android.aremojieditor
+    152: io.github.supermonster003.autojs6.plugin.opencv
+    153: com.sec.android.app.myfiles
+    154: io.github.supermonster003.autojs6.plugin.pinyin
+    155: net.comeandsee.thechosen
+    156: com.onepassword.android
+    157: com.netflix.mediaclient
+    158: com.google.android.apps.photos
+    159: com.samsung.android.app.routineplus
+    160: io.github.supermonster003.autojs6.plugin.bundled.libraries
+    161: com.spotify.music
+    162: com.wispr.flowapp
+    163: io.github.supermonster003.autojs6.plugin.paddleocr.v6.small
+    164: com.sec.android.app.sbrowser
+    165: io.github.supermonster003.autojs6.plugin.three.hanzi.cc
+    166: com.samsung.android.displayassistant
+    167: io.github.supermonster003.autojs6.plugin.markdownpreviewer
+    168: com.microsoft.office.officehubrow
+    169: app.buddy.assistant
+    170: io.github.supermonster003.autojs6.plugin.java.runtime
+    171: io.github.supermonster003.autojs6.plugin.three.stove.agent
+    172: com.google.android.apps.labs.whisk
+    173: io.github.supermonster003.autojs6.plugin.lua.runtime
+    174: com.sec.android.app.vepreload
+    175: com.daryan.tessera
+    176: com.facebook.aura
+    177: com.facebook.lite
+    178: com.facebook.orca
+    179: com.samsung.android.oneconnect
+    180: org.chromium.webapk.a1c6a0902c8b2666b_v2
+    181: com.sec.android.app.popupcalculator
+    182: com.samsung.android.bixby.ondevice.enus
+    183: com.samsung.android.bixby.ondevice.esus
+    184: com.lenfi.libofdev
+    185: com.walmart.sparkdriver
+    186: io.github.supermonster003.autojs6.plugin.three.folio.epub
+    187: com.samsung.android.app.notes
+    188: io.github.supermonster003.autojs6.plugin.three.slate.studio
+    189: dev.jaimin.auraorbit
+    190: com.sec.android.mimage.avatarstickers
+    191: io.github.supermonster003.autojs6.plugin.r8compiler
+    192: io.github.supermonster003.autojs6.plugin.three.chime.alarm
+    193: com.clickworker.clickworkerapp
+    194: com.termux
+    195: com.carriez.flutter_hbb
+    196: io.github.supermonster003.autojs6.plugin.ace.editor
+    197: wtf.technodisaster.tldr
+    198: com.google.android.apps.pulse
+    199: com.sec.android.easyMover
+    200: com.networkscanner.app
+    201: com.google.android.apps.tasks
+    202: com.tom.rv2ide
+    203: com.google.android.safetycore
+    204: io.github.supermonster003.autojs6.plugin.mcp.server
+    205: com.dexadvanced.app
+    206: com.google.android.apps.chromecast.app
+    207: io.github.supermonster003.autojs6.plugin.mlkit.barcode
+    208: io.github.supermonster003.autojs6.plugin.three.stack.archive
+    209: io.github.supermonster003.autojs6.plugin.three.shell.terminal
+    210: io.github.supermonster003.autojs6.plugin.paddleocr.v3
+    211: io.github.supermonster003.autojs6.plugin.paddleocr.v5
+    212: com.zachery.mux
+    213: com.google.android.keep
+    214: io.github.supermonster003.autojs6.plugin.paddleocr.v3.paddlelite
+    215: io.github.supermonster003.autojs6.plugin.autojs4.runtime
+    216: app.morphe.manager
+    217: io.github.supermonster003.autojs6.plugin.three.color.picker
+    218: com.mindsets.lovify
+    219: com.samsung.systemui.navillera
+    220: com.google.android.apps.youtube.music
+    221: io.github.supermonster003.autojs6.plugin.dexcompiler
+    222: com.majician.app
+    223: notion.id
+    224: com.sec.android.app.camera
+    225: com.google.android.apps.adm
+    226: app.pwhs.universalinstaller
+    227: app.universal.patch.manager
+    228: io.github.supermonster003.autojs6.plugin.pinyin4j
+    229: com.androidharness.app
+    230: ai.meshy.app
+    231: com.eightybee.app
+    232: app.morphe.android.apps.youtube.music
+    233: com.mochixp.uvcmonitor
+    234: com.kilon.agentvscreen
+Subscription changed listener : null
+DPM global setting ALLOW_WORK_PROFILE_TELEPHONY_FOR_NON_DPM_ROLE_HOLDERS : null
+OverlayPackagesProvider
+  required_apps_managed_device: 20 apps
+    0: com.samsung.android.app.galaxyfinder
+    1: com.samsung.android.themestore
+    2: com.samsung.android.knox.containercore
+    3: com.android.documentsui
+    4: com.android.providers.downloads
+    5: com.android.providers.downloads.ui
+    6: com.android.contacts
+    7: com.android.stk
+    8: com.android.webview
+    9: com.samsung.android.weather
+    10: com.android.cellbroadcastreceiver
+    11: com.android.dialer
+    12: com.sec.android.mimage.photoretouching
+    13: com.samsung.android.authfw
+    14: com.samsung.android.forest
+    15: com.samsung.android.appseparation
+    16: com.samsung.android.samsungpass
+    17: com.android.settings
+    18: com.android.systemui
+    19: com.sec.android.app.camera
+  required_apps_managed_user: 9 apps
+    0: com.android.documentsui
+    1: com.android.providers.downloads
+    2: com.android.providers.downloads.ui
+    3: com.android.contacts
+    4: com.android.stk
+    5: com.android.webview
+    6: com.android.dialer
+    7: com.android.settings
+    8: com.android.systemui
+  required_apps_managed_profile: 11 apps
+    0: com.android.documentsui
+    1: com.android.providers.downloads
+    2: com.android.providers.downloads.ui
+    3: com.android.contacts
+    4: com.android.webview
+    5: com.sec.android.mimage.photoretouching
+    6: com.samsung.android.forest
+    7: com.samsung.android.samsungpass
+    8: com.android.settings
+    9: com.sec.keystringscreen
+    10: com.android.systemui
+  disallowed_apps_managed_device: empty
+  disallowed_apps_managed_user: empty
+  disallowed_apps_managed_device: empty
+  vendor_required_apps_managed_device: 27 apps
+    0: com.sec.android.app.setupwizardlegalprovider
+    1: com.google.android.googlequicksearchbox
+    2: com.sec.android.app.samsungapps
+    3: com.google.android.go.documentsui
+    4: com.salab.issuetracker
+    5: com.android.vending
+    6: com.google.android.apps.accessibility.voiceaccess
+    7: com.samsung.android.sm.devicesecurity
+    8: com.sec.android.app.SecSetupWizard
+    9: com.google.android.apps.searchlite
+    10: com.google.android.setupwizard
+    11: com.samsung.android.rampart
+    12: com.samsung.android.kgclient
+    13: com.android.stk2
+    14: com.samsung.android.app.contacts
+    15: com.android.cellbroadcastreceiver
+    16: com.google.android.gms
+    17: com.sec.android.app.myfiles
+    18: com.sec.android.app.launcher
+    19: com.google.android.documentsui
+    20: com.samsung.android.app.interpreter
+    21: com.samsung.android.dialer
+    22: com.samsung.android.lool
+    23: com.google.android.projection.gearhead
+    24: com.google.android.apps.assistant
+    25: com.sec.enterprise.knox.cloudmdm.smdms
+    26: com.google.android.cellbroadcastreceiver
+  vendor_required_apps_managed_user: 12 apps
+    0: com.google.android.googlequicksearchbox
+    1: com.sec.android.app.samsungapps
+    2: com.google.android.go.documentsui
+    3: com.android.vending
+    4: com.google.android.apps.accessibility.voiceaccess
+    5: com.samsung.android.app.contacts
+    6: com.google.android.gms
+    7: com.sec.android.app.myfiles
+    8: com.sec.android.app.launcher
+    9: com.google.android.documentsui
+    10: com.samsung.android.app.interpreter
+    11: com.samsung.android.dialer
+  vendor_required_apps_managed_profile: 24 apps
+    0: com.google.android.googlequicksearchbox
+    1: com.samsung.android.knox.containercore
+    2: com.samsung.android.knox.pushmanager
+    3: com.sec.android.app.samsungapps
+    4: com.google.android.go.documentsui
+    5: com.sec.enterprise.knox.attestation
+    6: com.android.vending
+    7: com.samsung.android.knox.attestation
+    8: com.google.android.apps.accessibility.voiceaccess
+    9: com.samsung.android.knox.containeragent
+    10: com.samsung.knox.keychain
+    11: com.google.android.apps.searchlite
+    12: com.google.android.permissioncontroller
+    13: com.samsung.android.app.contacts
+    14: com.android.server.telecom
+    15: com.google.android.gms
+    16: com.sec.android.app.myfiles
+    17: com.google.android.documentsui
+    18: com.samsung.android.app.interpreter
+    19: com.samsung.android.forest
+    20: com.samsung.android.providers.media
+    21: com.google.android.projection.gearhead
+    22: com.google.android.apps.assistant
+    23: com.android.phone
+  vendor_disallowed_apps_managed_user: 1 app
+    0: com.google.android.apps.healthdata
+  vendor_disallowed_apps_managed_device: 91 apps
+    0: com.sec.android.widgetapp.samsungapps
+    1: com.samsung.android.smartswitchassistant
+    2: com.samsung.android.app.notesx
+    3: com.samsung.android.app.storyalbumwidget
+    4: com.lguplus.pushagent
+    5: com.samsung.android.kidsinstaller
+    6: com.wildtangent.android
+    7: com.samsung.android.app.sbrowseredge
+    8: com.hancom.androidpc.appwidget
+    9: com.sec.android.widgetapp.SPlannerAppWidget
+    10: com.kt.olleh.storefront
+    11: com.skt.hps20client
+    12: com.dti.karbonn
+    13: com.sec.android.daemonapp
+    14: com.dti.amx
+    15: com.dti.aon
+    16: com.dti.att
+    17: com.lguplus.common
+    18: com.skt.tservice
+    19: de.axelspringer.yana.zeropage
+    20: com.lguplus.appstore
+    21: com.dti.tracfone
+    22: com.lguplus.downloader
+    23: com.ss.android.sdk.minusscreen.samsung
+    24: com.at.tg.rt
+    25: com.samsung.preloadapp
+    26: com.samsung.android.bixby.agent
+    27: com.dti.attmx
+    28: com.dti.globe
+    29: com.dti.intex
+    30: com.aura.oobe.att
+    31: com.sec.android.widgetapp.dualclockdigital
+    32: com.skp.tstore.startup
+    33: com.ampsvc.android
+    34: com.sec.android.app.videoplayer
+    35: com.samsung.android.game.gametools
+    36: com.samsung.android.app.simplesharing
+    37: com.dti.telefonica
+    38: com.tims.rt
+    39: com.samsung.android.weather
+    40: com.skt.skaf.Z0000TSEED
+    41: com.dti.bouygues
+    42: com.sec.android.widgetapp.locationwidget
+    43: com.applovin.array.apphub.samsung
+    44: com.samsung.discover
+    45: com.samsung.helphub
+    46: com.sec.android.app.sns3
+    47: flipboard.boxer.app
+    48: com.google.android.apps.photos
+    49: com.dti.cricket
+    50: com.dti.millicom
+    51: com.dti.gionee
+    52: com.samsung.android.mdx
+    53: com.samsung.android.voc
+    54: com.mobilesrepublic.sohu.launcher
+    55: com.samsung.android.bixby.wakeup
+    56: com.sec.android.app.kidshome
+    57: com.samsung.android.app.notes.addons
+    58: com.samsung.android.scloud
+    59: com.samsung.android.app.sharelive
+    60: com.aura.oobe.samsung.gl
+    61: com.samsung.android.visioncloudagent
+    62: com.samsung.android.app.spage
+    63: com.sec.android.mimage.avatarstickers
+    64: com.google.android.apps.healthdata
+    65: com.smg.rt
+    66: com.LogiaGroup.LogiaDeck
+    67: com.sec.android.easyMover
+    68: com.samsung.android.visionintelligence
+    69: com.dti.sliide
+    70: com.aura.oobe.samsung
+    71: com.lgt.arm
+    72: com.sec.android.widgetapp.galaxygifts
+    73: com.ktpns.pa
+    74: com.sec.android.widget.samsungapps
+    75: com.skt.skaf.OA00018282
+    76: com.samsung.android.app.omcagent
+    77: com.kt.om.ktpackageinstaller
+    78: com.dti.samsung
+    79: com.dish.wireless.installer
+    80: com.aura.jet.att
+    81: com.skt.skaf.A000Z00040
+    82: com.dti.itel
+    83: com.dti.uscc
+    84: com.dti.wiko
+    85: com.sec.android.app.magnifier
+    86: com.sec.android.widgetapp.webmanual
+    87: jp.co.yahoo.android.ymsetupcore
+    88: com.samsung.android.sconnect
+    89: com.samsung.android.coreapps
+    90: com.kt.serviceagent
+  vendor_disallowed_apps_managed_profile: 250 apps
+    0: com.sec.knox.securehandler
+    1: com.qualcomm.display
+    2: com.gd.mobicore.pa
+    3: com.sec.android.widgetapp.samsungapps
+    4: com.kddi.android.auinitialsetting
+    5: com.samsung.android.themestore
+    6: com.samsung.android.app.aodservice
+    7: com.sprint.ecid
+    8: com.microsoft.appmanager
+    9: com.samsung.svoice.sync
+    10: com.sec.android.app.bluetoothagent
+    11: com.verizon.mips.services
+    12: com.sec.android.widgetapp.ap.hero.kweather
+    13: com.samsung.android.app.social
+    14: com.samsung.android.spdclient
+    15: com.samsung.android.app.storyalbumwidget
+    16: com.samsung.android.app.withtv
+    17: com.qualcomm.telephony
+    18: com.nttdocomo.android.databackup
+    19: com.samsung.android.hmt.vrshell
+    20: com.sec.android.app.safetyassurance
+    21: com.lguplus.pushagent
+    22: com.nttdocomo.android.felicaremotelock
+    23: com.sec.vsimservice
+    24: com.wildtangent.android
+    25: com.sec.usbsettings
+    26: com.nttdocomo.android.iconcier
+    27: com.samsung.android.easysetup
+    28: com.sec.factory
+    29: com.samsung.knox.knoxtrustagent
+    30: com.qualcomm.svi
+    31: com.samsung.android.app.sbrowseredge
+    32: com.samsung.android.rubin.app
+    33: com.samsung.android.mdx.quickboard
+    34: com.hancom.androidpc.appwidget
+    35: com.sec.android.Kies
+    36: com.sec.android.app.easylauncher
+    37: com.samsung.knox.rcp.components
+    38: com.sec.android.app.factorykeystring
+    39: com.sec.android.emergencymode.service
+    40: com.sec.knox.cocktailprovider2
+    41: com.sec.knox.cocktailprovider3
+    42: tv.peel.app
+    43: com.sec.android.widgetapp.SPlannerAppWidget
+    44: com.kt.olleh.storefront
+    45: com.skt.hps20client
+    46: com.dti.karbonn
+    47: jp.co.optim.oru
+    48: com.sec.android.app.desktoplauncher
+    49: com.sec.android.daemonapp
+    50: com.dti.amx
+    51: com.dti.att
+    52: com.sec.android.app.musiccontroller
+    53: com.lguplus.common
+    54: com.sec.android.AutoPreconfig
+    55: com.samsung.android.SettingsReceiver
+    56: com.skt.tservice
+    57: jp.softbank.mb.nfclockap
+    58: de.axelspringer.yana.zeropage
+    59: com.lguplus.appstore
+    60: com.speedymovil.wire
+    61: sk.sitic.pp
+    62: com.samsung.android.communicationservice
+    63: com.sec.android.app.wlandebugtool
+    64: com.samsung.rcs
+    65: com.sec.android.fotaclient
+    66: com.dti.tracfone
+    67: com.samsung.android.aircommandmanager
+    68: com.lguplus.downloader
+    69: com.sec.knox.switchknoxII
+    70: com.samsung.android.bixby.service
+    71: com.android.stk
+    72: com.sec.knox.foldercontainer
+    73: com.ss.android.sdk.minusscreen.samsung
+    74: com.samsung.klmsagent
+    75: com.at.tg.rt
+    76: com.samsung.android.app.telephonyui
+    77: com.samsung.preloadapp
+    78: com.samsung.android.samsungpositioning
+    79: com.samsung.android.bixby.agent
+    80: com.dti.attmx
+    81: com.dti.globe
+    82: com.dti.intex
+    83: com.sec.bcservice
+    84: com.android.calendar
+    85: com.sec.modem.settings
+    86: com.sec.android.app.sysscope
+    87: com.sec.knox.containeragent
+    88: com.samsung.android.providers.context
+    89: com.sec.android.preloadinstaller
+    90: com.samsung.android.sdk.professionalaudio.utility.jammonitor
+    91: com.samsung.android.tadownloader
+    92: com.sec.android.widgetapp.ap.hero.cmaweather
+    93: com.sec.imsservice
+    94: com.samsung.felicalock
+    95: com.sec.android.pagebuddynotisvc
+    96: com.samsung.android.hmt.vrsvc
+    97: com.sec.knox.bluetooth
+    98: com.felicanetworks.mfm
+    99: com.android.dreams.basic
+    100: com.sec.android.widgetapp.ap.hero.accuweather
+    101: com.skp.tstore.startup
+    102: com.sec.android.omc
+    103: com.sec.android.widgetapp.at.hero.kweather
+    104: com.sec.esdk.elm
+    105: com.samsung.knox.kss
+    106: com.samsung.android.kgclient
+    107: com.samsung.knox.securefolder
+    108: com.ampsvc.android
+    109: com.sec.android.app.videoplayer
+    110: com.samsung.android.game.gametools
+    111: com.sec.android.service.sm
+    112: com.samsung.android.app.simplesharing
+    113: com.dti.telefonica
+    114: com.samsung.android.service.peoplestripe
+    115: com.samsung.android.da.daagent
+    116: com.samsung.android.smartcallprovider
+    117: com.skt.skaf.Z0000TSEED
+    118: com.samsung.android.personalpage.service
+    119: com.sec.android.widgetapp.at.hero.accuweather
+    120: com.sec.android.RilServiceModeApp
+    121: com.sec.dsm.system
+    122: com.samsung.android.keyguardmgsupdator
+    123: com.sec.enterprise.knox.myknoxsetupwizard
+    124: com.dti.bouygues
+    125: com.samsung.android.app.vrsetupwizardstub
+    126: com.sec.android.fido.uaf.client
+    127: com.sec.knox.cocktailprovider
+    128: com.samsung.android.ipsgeofence
+    129: com.samsung.android.themecenter
+    130: com.sec.android.widgetapp.locationwidget
+    131: com.sprint.ce.updater
+    132: com.sec.knox.bridge
+    133: com.sec.android.widgetapp.ap.hero.weathernewsjp
+    134: com.samsung.android.setupindiaservicestnc
+    135: com.samsung.android.allshare.service.fileshare
+    136: com.samsung.discover
+    137: jp.softbank.tether.entitlement
+    138: com.sec.android.app.launcher
+    139: com.samsung.helphub
+    140: com.sec.android.app.cmas
+    141: com.sec.android.app.sns3
+    142: flipboard.boxer.app
+    143: com.sec.knox.packageverifier
+    144: com.google.android.apps.photos
+    145: com.hancom.office.viewer
+    146: com.android.dreams.phototable
+    147: com.sec.android.service.health
+    148: com.sec.pcw.device
+    149: com.samsung.android.game.gos
+    150: com.att.android.attsmartwifi
+    151: com.sec.android.sidesync30
+    152: com.sec.android.widgetapp.at.hero.cmaweather
+    153: com.dti.cricket
+    154: com.fmm.dm
+    155: com.fmm.ds
+    156: com.cleanmaster.sdk
+    157: com.samsung.android.keyguardwallpaperupdator
+    158: com.dti.millicom
+    159: com.samsung.android.beaconmanager
+    160: com.sec.knox.shortcutsms
+    161: com.samsung.android.app.FileShareClient
+    162: com.samsung.japan.easysettingmanager
+    163: com.samsung.networkui
+    164: com.dti.gionee
+    165: com.kddi.selfcare.client
+    166: com.sec.android.soagent
+    167: com.sec.knox.containeragent2
+    168: com.samsung.android.fmm
+    169: com.samsung.android.lxd
+    170: com.samsung.android.svf
+    171: com.samsung.android.uds
+    172: com.samsung.android.voc
+    173: com.sec.android.fido.uaf.asm
+    174: com.sec.android.app.shealth
+    175: com.mobilesrepublic.sohu.launcher
+    176: com.sec.phone
+    177: com.pulitjp.fsolutionandroid.spackage
+    178: com.samsung.android.bixby.wakeup
+    179: com.sec.knox.knoxsetupwizardclient
+    180: com.samsung.android.samsungpass
+    181: com.sec.android.app.kidshome
+    182: com.yahoo.mobile.client.android.liveweather
+    183: com.samsung.android.scloud
+    184: com.samsung.android.app.sharelive
+    185: com.aura.oobe.samsung.gl
+    186: com.sec.app.RilErrorNotifier
+    187: com.samsung.android.visioncloudagent
+    188: com.samsung.android.tvplus
+    189: com.sec.android.sdhms
+    190: com.samsung.android.app.spage
+    191: com.sec.android.mimage.avatarstickers
+    192: com.google.android.apps.healthdata
+    193: com.smg.rt
+    194: com.samsung.android.knox.analytics.uploader
+    195: com.LogiaGroup.LogiaDeck
+    196: com.sec.android.emergencylauncher
+    197: com.sec.android.easyMover
+    198: com.samsung.android.bluelightfilter
+    199: com.samsung.android.bbc.bbcagent
+    200: com.samsung.android.visionintelligence
+    201: com.samsung.android.app.earphonetypec
+    202: co.sitic.pp
+    203: com.samsung.android.voicewakeup
+    204: com.dti.sliide
+    205: com.aura.oobe.samsung
+    206: com.samsung.android.svcagent
+    207: com.sec.android.app.firewall
+    208: com.samsung.android.app.FileShareServer
+    209: com.sec.fwservice
+    210: com.samsung.android.bbc.fileprovider
+    211: com.lgt.arm
+    212: com.samsung.android.networkdiagnostic
+    213: com.samsung.android.service.aircommand
+    214: com.enhance.gameservice
+    215: com.samsung.android.shortcutbackupservice
+    216: com.qualcomm.qti.services.secureui
+    217: com.sec.android.widgetapp.galaxygifts
+    218: com.ktpns.pa
+    219: com.samsung.nfcremotelock
+    220: com.sec.android.widget.samsungapps
+    221: com.skt.skaf.OA00018282
+    222: com.samsung.android.app.omcagent
+    223: com.felicanetworks.mfm.main
+    224: com.samsung.hs20settings
+    225: com.kt.om.ktpackageinstaller
+    226: com.samsung.android.weather.widget
+    227: com.wssyncmldm
+    228: com.sec.knox.switchknoxI
+    229: com.dti.samsung
+    230: com.samsung.android.samsungpassautofill
+    231: com.sec.android.app.personalization
+    232: com.skt.skaf.A000Z00040
+    233: com.sec.android.provider.emergencymode
+    234: com.sec.knox.switcher
+    235: com.dti.itel
+    236: com.dti.uscc
+    237: com.dti.wiko
+    238: com.sec.knox.store
+    239: com.sec.android.app.magnifier
+    240: com.sec.android.widgetapp.webmanual
+    241: com.samsung.sec.android.application.csc
+    242: jp.co.yahoo.android.ymsetupcore
+    243: com.samsung.android.sdm.config
+    244: com.sec.hiddenmenu
+    245: com.samsung.android.sconnect
+    246: com.samsung.android.coreapps
+    247: com.samsung.android.tapack.authfw
+    248: com.kt.serviceagent
+    249: com.samsung.android.video
+
+Other overlayable app resources
+  cross_profile_apps: 2 apps
+    0: com.samsung.android.honeyboard
+    1: com.samsung.android.calendar
+  vendor_cross_profile_apps: 3 apps
+    0: com.google.android.googlequicksearchbox
+    1: com.google.android.inputmethod.latin
+    2: com.google.android.projection.gearhead
+  config_packagesExemptFromSuspension: 1 app
+    0: com.google.android.apps.wellbeing
+  policy_exempt_apps: empty
+  vendor_policy_exempt_apps: empty
+  application_hidden_policy_exempt_apps: 4 apps
+    0: com.android.systemui
+    1: com.android.nfc
+    2: com.android.settings
+    3: com.android.providers.settings
+

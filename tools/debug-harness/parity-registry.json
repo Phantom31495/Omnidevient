@@ -1,0 +1,143 @@
+{
+ "entries": [
+  {
+   "error_classes": [
+    "PARITY_DIVERGENCE",
+    "SILENT_FAILURE"
+   ],
+   "function": "type-ahead search ranking (score bands, subsequence, keyword alias, deterministic ties) into Omni HOME",
+   "grade": "STAGED",
+   "id": "U-L1",
+   "rollback": "delete src/unify/UnifiedSearch.kt + test; HomeActivity still on RoleLogic.filterApps until adoption slice",
+   "smoke_step": "HOME face: type 2-3 chars, top hit matches Nexus verdict for same query; tap opens app",
+   "source": "Nexus OS Home logic/Search.kt",
+   "surface": "launcher",
+   "test_check": "exact title wins",
+   "test_file": "tests/UnifiedSearchTest.kt"
+  },
+  {
+   "error_classes": [
+    "PARITY_DIVERGENCE",
+    "ROLE_BREAKAGE"
+   ],
+   "function": "home app list filter, own-package exclusion",
+   "grade": "STAGED",
+   "id": "U-L2",
+   "rollback": "revert HomeActivity slice; HOME holder untouched (his tap)",
+   "smoke_step": "HOME declared; holder read live via ROLES probe, never assumed",
+   "source": "Omni roles/HomeActivity + RoleLogic.filterApps",
+   "surface": "launcher",
+   "test_check": "five roles declared",
+   "test_file": "tests/RoleLogicTest.kt"
+  },
+  {
+   "error_classes": [
+    "PARITY_DIVERGENCE",
+    "INPUT_LOSS",
+    "CRASH"
+   ],
+   "function": "gesture actions, command registry, widgets, badges into unified HOME",
+   "grade": "MISSING",
+   "id": "U-L3",
+   "rollback": "not landed; nothing to roll back",
+   "smoke_step": null,
+   "source": "Nexus Gestures/Commands/Widgets/Badges logic",
+   "surface": "launcher",
+   "test_check": null,
+   "test_file": null
+  },
+  {
+   "error_classes": [
+    "INPUT_LOSS",
+    "PARITY_DIVERGENCE",
+    "ROLE_BREAKAGE"
+   ],
+   "function": "shift-once/caps, letters/symbols/numeric layers, delete/enter/hide/switch effects",
+   "grade": "STAGED",
+   "id": "U-K1",
+   "rollback": "disable IME in Settings (his tap); prior keyboard resumes; no data stored to lose",
+   "smoke_step": "IME enabled by his tap; type in a field, commit/delete/enter land; switch-IME returns to prior keyboard",
+   "source": "Omni roles/OmniImeService + RoleLogic keyboard machine",
+   "surface": "keyboard",
+   "test_check": "accept suggestion replaces composing word",
+   "test_file": "tests/RoleLogicTest.kt"
+  },
+  {
+   "error_classes": [
+    "INPUT_LOSS",
+    "SILENT_FAILURE"
+   ],
+   "function": "3-word suggestion strip, auto-cap; password fields get no suggestions",
+   "grade": "STAGED",
+   "id": "U-K2",
+   "rollback": "prefs toggles suggestions/autocap off (ImeSettingsActivity)",
+   "smoke_step": "suggestion tap replaces composing word + space; password field shows no strip",
+   "source": "Omni RoleLogic completions + shouldAutoCap",
+   "surface": "keyboard",
+   "test_check": "completions prefix-match",
+   "test_file": "tests/RoleLogicTest.kt"
+  },
+  {
+   "error_classes": [
+    "PARITY_DIVERGENCE",
+    "INPUT_LOSS",
+    "ANR"
+   ],
+   "function": "absorb incumbent keyboard functions (layouts, long-press, clipboard, voice key) \u2014 inventory owed from study lane",
+   "grade": "MISSING",
+   "id": "U-K3",
+   "rollback": "not landed; incumbent IME remains default until parity proven + his tap",
+   "smoke_step": null,
+   "source": "AnySoftKeyboard (current IME holder, record 2026-12-15) + other installed keyboards",
+   "surface": "keyboard",
+   "test_check": null,
+   "test_file": null
+  },
+  {
+   "id": "AS-1",
+   "surface": "sense",
+   "function": "AppSense sense-all-apps: a11y+window+usage-stats structured on-device log, shortcut mining, one-tap pill replay, destructive word-gate",
+   "grade": "STAGED",
+   "error_classes": [
+    "SILENT_FAILURE",
+    "PARITY_DIVERGENCE"
+   ],
+   "source": "Omni a11y organ v2.10.0 + Sense macro replay (house)",
+   "test_file": "tests/AppSenseCoreTest.kt",
+   "test_check": "repeated sequence mined",
+   "smoke_step": "install build; use 2-3 apps, pill middle ring shows learned shortcut after 3 repeats; tap replays; usage-access tap enables usage feed",
+   "rollback": "delete src/appsense/ + tests/AppSenseCoreTest.kt; revert 1-line ingest in OmniAccessibilityService, middleRing learned block, PACKAGE_USAGE_STATS manifest entry; events.jsonl deletable in-app data"
+  },
+  {
+   "id": "TB-1",
+   "surface": "toolbox",
+   "function": "Private DNS organ: mode/hostname readback, 15-service catalog, hostname validation, ordered write plan (specifier before mode), chosen-vs-actual verify, DoT speed-test ranking (resolve once, up to 3 encrypted example.com probes, median)",
+   "grade": "STAGED",
+   "error_classes": [
+    "SILENT_FAILURE",
+    "PARITY_DIVERGENCE"
+   ],
+   "source": "ADB/Root Toolbox 7.22.1-Pro Extra Settings > Private DNS (rundown 2026-12-15)",
+   "test_file": "tests/PrivateDnsCoreTest.kt",
+   "test_check": "hostname plan writes specifier before mode",
+   "smoke_step": "install build; organ line matches Settings Private DNS state; apply Cloudflare -> readback verifies hostname mode one.one.one.one; apply Off -> readback Off; speed test ranks catalog with unreachable last; invalid custom host refused with zero writes",
+   "rollback": "delete src/toolbox/ + tests/PrivateDnsCoreTest.kt; revert run-tests lines, TB-1 registry entry, toolbox surface in parity_gate.py; no settings changed by staging, nothing to migrate"
+  },
+  {
+   "id": "TB-2",
+   "surface": "toolbox",
+   "function": "Extra Settings card organ on Private DNS core: animation scales (presets/validation/changed-only write plan/reset), Doze state + timing presets (Phone's own/Balanced/Aggressive constants merge, unknown keys preserved, delete-key restore) + test actions, governor clusters + chosen-vs-reported with uid-0 lock, power-profile chosen-vs-reported, summary chips, staged-dirty Apply gate",
+   "grade": "STAGED",
+   "error_classes": [
+    "SILENT_FAILURE",
+    "PARITY_DIVERGENCE"
+   ],
+   "source": "ADB/Root Toolbox 7.22.1-Pro Extra Settings (rundown 2026-12-15) + TOOLBOX-INSIDES-PLAN S2",
+   "test_file": "tests/ExtraSettingsCoreTest.kt",
+   "test_check": "governor chosen-vs-reported line (Toolbox honesty shape)",
+   "smoke_step": "install build (Zachary's word); chips match Toolbox Extra Settings entry; apply animations 0.5x -> readback 0.5/0.5/0.5 and Toolbox card agrees; reset 1x; apply Doze Balanced -> device_idle_constants readback + preset detected, Phone's own deletes key; force deep -> state readback IDLE, wake -> ACTIVE; choose performance governor -> locked uid-0 line + chosen-vs-reported walt, zero writes",
+   "rollback": "delete src/toolbox/ExtraSettingsCore.kt + src/toolbox/ExtraSettings.kt + tests/ExtraSettingsCoreTest.kt; revert run-tests lines + TB-2 registry entry; staging changed no phone setting, nothing to migrate"
+  }
+ ],
+ "law": "Function parity: EXACT = behaves the same, proven headless + device smoke. DESIGN_ONLY = looks like it, does not compute like it (a miss). MISSING = not absorbed. STAGED = coded + parity test green, device proof owed. No entry ships without a parity test (parity_gate.py enforces)."
+}
