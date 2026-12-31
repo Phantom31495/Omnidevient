@@ -1,0 +1,1552 @@
+{
+ "generatedAt": "2026-12-15T22:16:25-0600",
+ "source": "on-device probe JSONs only (binding adjustment 2026-11-30)",
+ "package": "com.zachery.omnidevient",
+ "versionCode": 2100,
+ "versionName": "2.10.0",
+ "lastUpdateTime": "2026-12-15 22:13:21",
+ "probes": {
+  "a11yEngine": {
+   "organ": "A11Y_ENGINE",
+   "bound": true,
+   "steps": [
+    {
+     "step": "launchOwnFace",
+     "ok": true,
+     "verified": true,
+     "detail": "am start exit=0"
+    },
+    {
+     "step": "fusedRead",
+     "ok": true,
+     "verified": true,
+     "detail": "elements=180 fg=com.zachery.omnidevient fusion=AGREE"
+    },
+    {
+     "step": "clickHandsDoor",
+     "ok": true,
+     "verified": true,
+     "detail": "clicked 'Hands \u2014 brain, tools and settings'; screen changed on re-read (verified); handsContentVisible=true"
+    },
+    {
+     "step": "clickBackToTalk",
+     "ok": true,
+     "verified": true,
+     "detail": "clicked exact 'Talk to Omni'; screen changed on re-read (verified)"
+    },
+    {
+     "step": "setText",
+     "ok": true,
+     "verified": true,
+     "detail": "text set (24 chars); re-read shows the value (verified)"
+    },
+    {
+     "step": "clearText",
+     "ok": true,
+     "verified": true,
+     "detail": "text set (0 chars); re-read shows 'Talk to Omni \u2014 ask, or tell it what to do' (unverified)"
+    }
+   ],
+   "allOk": true,
+   "allVerified": true
+  },
+  "systemManager": {
+   "organ": "SYSTEM_MANAGER",
+   "steps": [
+    {
+     "step": "appInventory",
+     "ok": true,
+     "detail": "userApps=225; self v2.9.1 (291)"
+    },
+    {
+     "step": "settingsCycle",
+     "ok": true,
+     "detail": "stay_on_while_plugged_in=15; settings global/stay_on_while_plugged_in: '15' -> put '15' -> settled readback '15'"
+    },
+    {
+     "step": "appOpCycle",
+     "ok": true,
+     "detail": "before='WAKE_LOCK: allow'; appops WAKE_LOCK:=allow on com.zachery.omnidevient; readback 'WAKE_LOCK: allow' parsed=allow"
+    },
+    {
+     "step": "permissionCycle",
+     "ok": true,
+     "detail": "on com.android.cts.priv.ctsshim (android.permission.POST_NOTIFICATIONS, was denied, restored denied): grant: pm grant android.permission.POST_NOTIFICATIONS on com.android.cts.priv.ctsshim; checkPermission readback granted=true (expected true) | revoke: pm revoke android.permission.POST_NOTIFICATIONS on com.android.cts.priv.ctsshim; checkPermission readback granted=false (expected false)"
+    },
+    {
+     "step": "intentControl",
+     "ok": true,
+     "detail": "am start com.zachery.omnidevient/.face.MainActivity; resumed activity readback: topResumedActivity=ActivityRecord{81222729 u0 com.zachery.omnidevient/.face.MainActivity t2316}; foregroundMatch=true"
+    },
+    {
+     "step": "accessibilityEnable",
+     "ok": true,
+     "detail": "own accessibility service listed (already=true) and BOUND (engine live)"
+    }
+   ],
+   "allOk": true,
+   "installStep": "attempting"
+  },
+  "fold": {
+   "organ": "FOLD_IN",
+   "parts": [
+    {
+     "module": "EventOutbox",
+     "ok": true,
+     "detail": "marker read back from events.jsonl; totalLines=2000"
+    },
+    {
+     "module": "VersionWatch",
+     "ok": true,
+     "detail": "packages=717; syntheticOk=true; stable=true"
+    },
+    {
+     "module": "SpeakBack",
+     "ok": true,
+     "detail": "utterance completed (onDone)"
+    }
+   ],
+   "allOk": true
+  },
+  "crown": {
+   "organ": "CROWN",
+   "status": {
+    "isAdminActive": true,
+    "isDeviceOwner": true,
+    "dumpsys": "Device Owner: \n    admin=ComponentInfo{com.zachery.omnidevient/com.zachery.omnidevient.admin.OmniAdminReceiver}\n    package=com.zachery.omnidevient\n--\n  Device Owner Type: 0\n  Has PO:"
+   },
+   "ownerBasics": {
+    "wasOwner": true,
+    "wasAdminActive": true,
+    "applied": true,
+    "screenCaptureDisabledSetTo": false,
+    "dumpsysNamesUs": true,
+    "detail": "owner setter accepted; dumpsys owner block names Omnidevient=true"
+   }
+  },
+  "e2": {
+   "organ": "E2",
+   "binderPresent": true,
+   "alive": true,
+   "serverPid": 28575,
+   "attachedGranted": true,
+   "serverUid": 2000,
+   "idExec": {
+    "ok": true,
+    "exit": 0,
+    "stdout": "uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0",
+    "stderr": ""
+   },
+   "settingsExec": {
+    "ok": true,
+    "exit": 0,
+    "stdout": "com.zachery.ziggyassist/com.zachery.ziggyassist.ScreenAwareService:me.hyunseob.droidpod/me.hyunseob.droidpod.PhoneAccessibilityService:com.pkyul13.gamepadmouse/com.pkyul13.gamepadmouse.MouseAccessibilityService:com.umutk.pulse/com.umutk.pulse.extras.cts.CircleToSearchAccessibilityService:com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService:org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher:af.shizuku.plus.api/af.shizuku.manager.automation.AICorePlusService:com.kilon.agentvscreen/com.kilon.agentvscreen.host.VScreenAccessibilityService:com.trevornk.ramblr/com.trevornk.ramblr.SystemControlsAccessibilityService:com.umutk.pulse.launcher/com.supernova.launcher.SupernovaAccessibilityService:pps.android.yoodoo/app.yoodoo.blocker.YoodooBlockerService:com.zachery.omnidevient/com.zachery.omnidevient.door.OmniAccessibilityService:com.carriez.flutter_hbb/com.carriez.flutter_hbb.InputService:io.github.supermonster003.autojs6.plugin.three.adapt.a11y/com.google.android.accessibility.selecttospeak.SelectToSpeakService:eu.darken.sdmse/eu.darken.sdmse.automation.core.AutomationService"
+   }
+  },
+  "dash": {
+   "rows": [
+    {
+     "id": "sys-probe-global",
+     "page": "System",
+     "label": "Global probe switch",
+     "before": "on",
+     "testValue": "on",
+     "applyOk": true,
+     "readback": "on",
+     "revertOk": true,
+     "afterRevert": "on",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "sys-probe-secure",
+     "page": "System",
+     "label": "Secure probe switch",
+     "before": "on",
+     "testValue": "on",
+     "applyOk": true,
+     "readback": "on",
+     "revertOk": true,
+     "afterRevert": "on",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "sys-device-name",
+     "page": "System",
+     "label": "Device name",
+     "before": "Ziggster",
+     "testValue": "Omnidevient",
+     "applyOk": true,
+     "readback": "Omnidevient",
+     "revertOk": true,
+     "afterRevert": "Ziggster",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "sys-screen-timeout",
+     "page": "System",
+     "label": "Screen-off timeout (milliseconds)",
+     "before": "120000",
+     "testValue": "600000",
+     "applyOk": true,
+     "readback": "600000",
+     "revertOk": true,
+     "afterRevert": "120000",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "disp-probe-system",
+     "page": "Display & windowing",
+     "label": "System probe switch",
+     "before": "on",
+     "testValue": "on",
+     "applyOk": true,
+     "readback": "on",
+     "revertOk": true,
+     "afterRevert": "on",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "disp-window-anim",
+     "page": "Display & windowing",
+     "label": "Window animation scale",
+     "before": "1",
+     "testValue": "0.5",
+     "applyOk": true,
+     "readback": "0.5",
+     "revertOk": true,
+     "afterRevert": "1",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "disp-transition-anim",
+     "page": "Display & windowing",
+     "label": "Transition animation scale",
+     "before": "1",
+     "testValue": "0.5",
+     "applyOk": true,
+     "readback": "0.5",
+     "revertOk": true,
+     "afterRevert": "1",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "disp-animator-scale",
+     "page": "Display & windowing",
+     "label": "Animator duration scale",
+     "before": "1",
+     "testValue": "0.5",
+     "applyOk": true,
+     "readback": "0.5",
+     "revertOk": true,
+     "afterRevert": "1",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "disp-font-scale",
+     "page": "Display & windowing",
+     "label": "Font scale",
+     "before": "0.85",
+     "testValue": "0.85",
+     "applyOk": true,
+     "readback": "0.85",
+     "revertOk": true,
+     "afterRevert": "0.85",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "dev-stay-awake",
+     "page": "Developer & ADB",
+     "label": "Stay awake while charging",
+     "before": "15",
+     "testValue": "3",
+     "applyOk": true,
+     "readback": "3",
+     "revertOk": true,
+     "afterRevert": "15",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "dev-show-touches",
+     "page": "Developer & ADB",
+     "label": "Show taps",
+     "before": "0",
+     "testValue": "1",
+     "applyOk": true,
+     "readback": "1",
+     "revertOk": true,
+     "afterRevert": "0",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "dev-adb-enabled",
+     "page": "Developer & ADB",
+     "label": "ADB enabled (read-only)",
+     "state": "READ_ONLY",
+     "readback": "1"
+    },
+    {
+     "id": "dev-dev-settings",
+     "page": "Developer & ADB",
+     "label": "Developer options enabled (read-only)",
+     "state": "READ_ONLY",
+     "readback": "1"
+    },
+    {
+     "id": "app-mockloc-op",
+     "page": "Per-app",
+     "label": "Own mock-location permission",
+     "before": "default",
+     "testValue": "ignore",
+     "applyOk": true,
+     "readback": "ignore",
+     "revertOk": true,
+     "afterRevert": "default",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "app-notif-op",
+     "page": "Per-app",
+     "label": "Own notifications permission (read-only)",
+     "state": "READ_ONLY",
+     "readback": "allow"
+    },
+    {
+     "id": "app-record-op",
+     "page": "Per-app",
+     "label": "Own record-audio permission (read-only)",
+     "state": "READ_ONLY",
+     "readback": "foreground"
+    },
+    {
+     "id": "hid-ime",
+     "page": "Hidden settings",
+     "label": "Default input method",
+     "state": "READ_ONLY",
+     "readback": "com.samsung.android.honeyboard/.service.HoneyBoardService"
+    },
+    {
+     "id": "hid-a11y-services",
+     "page": "Hidden settings",
+     "label": "Enabled accessibility services",
+     "state": "READ_ONLY",
+     "readback": "com.zachery.omnidevient/com.zachery.omnidevient.door.OmniAccessibilityService:af.shizuku.plus.api/af.shizuku.manager.automation.AICorePlusService:org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher:io.github.supermonster003.autojs6.plugin.three.adapt.a11y/com.google.android.accessibility.selecttospeak.SelectToSpeakService:me.hyunseob.droidpod/me.hyunseob.droidpod.PhoneAccessibilityService"
+    },
+    {
+     "id": "hid-notif-listeners",
+     "page": "Hidden settings",
+     "label": "Enabled notification listeners",
+     "state": "READ_ONLY",
+     "readback": "me.hyunseob.droidpod/me.hyunseob.droidpod.NotificationBridgeService:com.google.android.projection.gearhead/com.google.android.gearhead.notifications.SharedNotificationListenerManager$ListenerService:com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:org.autojs.autojs6/org.autojs.autojs.core.notification.NotificationListenerService:com.samsung.android.displayassistant/com.samsung.android.displayassistant.presentation.ui.screencurtain.NotificationService:com.microsoft.appmanager/com.microsoft.mmx.agents.PhoneNotificationsListenerService:com.samsung.systemui.notilus/com.samsung.systemui.notilus.service.NotificationListener:com.zachery.omnidevient/com.zachery.omnidevient.door.OmniNotificationListener:com.facebook.aura/com.facebook.aura.commands.notifications.NodeNotificationListenerService:com.zachery.ziggyassist/com.zachery.ziggyassist.SmartNotificationService"
+    },
+    {
+     "id": "exp-global-flag",
+     "page": "Experimental",
+     "label": "Experimental flag (global)",
+     "before": "on",
+     "testValue": "on",
+     "applyOk": true,
+     "readback": "on",
+     "revertOk": true,
+     "afterRevert": "on",
+     "state": "CYCLE_OK"
+    },
+    {
+     "id": "exp-secure-flag",
+     "page": "Experimental",
+     "label": "Experimental flag (secure)",
+     "before": "on",
+     "testValue": "on",
+     "applyOk": true,
+     "readback": "on",
+     "revertOk": true,
+     "afterRevert": "on",
+     "state": "CYCLE_OK"
+    }
+   ],
+   "allCyclesOk": true,
+   "rowCount": 21,
+   "writableCount": 14,
+   "pages": [
+    "System",
+    "Display & windowing",
+    "Developer & ADB",
+    "Per-app",
+    "Hidden settings",
+    "Experimental"
+   ]
+  },
+  "powers": {
+   "powers": [
+    {
+     "name": "Hub link \u2014 registration + presence home",
+     "state": "PROVEN",
+     "proof": "proof/DAY1-PROOF.md",
+     "note": "Node omnidevient live on the hub. (The mechanism beats quietly; the face no longer narrates it \u2014 Dream State F.)"
+    },
+    {
+     "name": "Layered face + guided onboarding",
+     "state": "PROVEN",
+     "proof": "proof/DAY1-PROOF.md",
+     "note": "Conversation / dashboard / tools on one surface."
+    },
+    {
+     "name": "Authority core \u2014 rung A/B operations with readback",
+     "state": "PROVEN",
+     "proof": "proof/DAY2-E3-PROOF.md",
+     "note": "Rung C honestly waits for the crown."
+    },
+    {
+     "name": "Own shell broker \u2014 shell power beside Shizuku+",
+     "state": "PROVEN",
+     "proof": "proof/DAY2-E2-PROOF.md",
+     "note": "Differential vs Shizuku+ passed byte-identical."
+    },
+    {
+     "name": "Broker self-start (libadb leg)",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/DAY2-E2-PROOF.md",
+     "note": "Fitted to the pairing boundary; first pairing is his platform-consent act (NO_ENDPOINT)."
+    },
+    {
+     "name": "Door channels D1\u2013D6 readiness + fitting",
+     "state": "PROVEN",
+     "proof": "proof/DAY2-D-PROOF.md",
+     "note": "D1/D5 live, D6 dispatch-ready; D3 declared-not-default, D4 waiting its engine \u2014 as the board states."
+    },
+    {
+     "name": "Voice gate \u2014 steady mic, no session strobe",
+     "state": "PROVEN",
+     "proof": "proof/FULL-RELEASE-VOICE60-PROOF.md",
+     "note": "Full-minute hold proven on the release build: samples continuous, mic held by the monitor alone; gate pattern first proven at proof/DAY2-VOICE-PROOF.md."
+    },
+    {
+     "name": "Response pipeline \u2014 compound to gate to proof log",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/DAY2-S-PROOF.md",
+     "note": "Pipes proven; mode weights NOT SET \u2014 they wait for his Q3 voice deep-dive."
+    },
+    {
+     "name": "H1 hands \u2014 own background display session",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-H1H2-PROOF.md",
+     "note": "Shell-created trusted display; apps launched in, frames and snapshots real."
+    },
+    {
+     "name": "H2 fused reading \u2014 pixels + OCR + structure",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-H1H2-PROOF.md",
+     "note": "GPU-black and empty-reader cases classified, never 'blank'; element leg blind on the hands display, recorded."
+    },
+    {
+     "name": "OCR tier \u2014 ML Kit text from pixels",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-OCR-FIX-PROOF.md",
+     "note": "22 pseudo-elements from a real frame; the packaging hole that killed it is gated shut."
+    },
+    {
+     "name": "H4 gesture compiler + verified own-display dispatch",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-H4-PROOF.md",
+     "note": "Chunked to the AOSP caps; dispatch verified by fused re-read content change."
+    },
+    {
+     "name": "H4 real-display dispatch (D1)",
+     "state": "UNPROVEN",
+     "proof": "proof/DAY3-H4-PROOF.md",
+     "note": "Fitted and callback-verified in code, but gated behind his word for the real screen (Q23) \u2014 never exercised."
+    },
+    {
+     "name": "H5 block routines \u2014 durable queue, dead-letter shelf, expiring exactly-once approval",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-H5-PROOF.md",
+     "note": "Idempotent enqueue, retry, shelf, and approval lifecycle proven on device."
+    },
+    {
+     "name": "F4 editor + builds in external Termux",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-F4-PROOF.md",
+     "note": "Sora face; RUN_COMMAND result on PendingIntent + file channels; a real javac build ran in his Termux."
+    },
+    {
+     "name": "F5 console behind the hidden gate",
+     "state": "PROVEN",
+     "proof": "proof/DAY3-F5-PROOF.md",
+     "note": "Full command registry behind 5 taps on the face title."
+    },
+    {
+     "name": "Master shutoff \u2014 one tap stops the being fully",
+     "state": "PROVEN",
+     "proof": "proof/FULL-RELEASE-SHUTOFF-PROOF.md",
+     "note": "Pressed live on the release build: engine stopped, process ended, keyboard untouched. The broker is a separate shell-side process no in-app button can kill \u2014 stated, not hidden."
+    },
+    {
+     "name": "F2 dashboard \u2014 tweak rows apply/readback/revert/validate",
+     "state": "PROVEN",
+     "proof": "proof/FULL-RELEASE-SKIN-PROOF.md",
+     "note": "Full registry (21 rows, 6 pages, 14 writable) cycled with device readbacks; net effect zero."
+    },
+    {
+     "name": "Skin \u2014 every button a smart command, every command an input",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/FULL-RELEASE-SKIN-PROOF.md",
+     "note": "Sweep oracle fixed for ALL-CAPS wrapped labels and re-run on the release build (result in FULL-RELEASE-REPORT.md); unexercisable buttons listed with reasons, never skipped silently."
+    },
+    {
+     "name": "Accessibility engine \u2014 find, act, verify by re-read (Dream State A)",
+     "state": "PROVEN",
+     "proof": "proof/DREAM-A11Y-PROOF.md",
+     "note": "Node actions + global actions on the live service; every act verified against a fresh snapshot; coordinate dispatch on the real display stays behind his Q23 word."
+    },
+    {
+     "name": "System manager \u2014 apps, permissions, settings, intents (Dream State C)",
+     "state": "PROVEN",
+     "proof": "proof/DREAM-SYSTEM-PROOF.md",
+     "note": "v2.1.0 fixed probe, all seven steps proven on device 2026-11-30: steps 1-6 in the probe JSON (permission cycle on a non-running package, state restored), step 7 (silent self-install) by external readback \u2014 lastUpdateTime after staging, version readback, healthy restart."
+    },
+    {
+     "name": "Cross-app hands \u2014 elements + inputs on every app's screen",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/DREAM-XAPP-PROOF.md",
+     "note": "v2.2.0: the engine's find/click/fill/scroll/global acts exposed on the system layer for the foreground app, node actions only (Q23 line held); the cross-app proof runs against Android Settings on this build \u2014 this row flips on its JSON."
+    },
+    {
+     "name": "Command catalogue \u2014 detailed commands via shell + CLI/API",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/DREAM-REGRESSION-PROOF.md",
+     "note": "v2.2.0: ten detailed commands on the commands layer (details, rung, readback shown before running), executing through the broker shell, intents, app APIs, and Termux RUN_COMMAND with apply \u2192 readback \u2192 verify."
+    },
+    {
+     "name": "Liquid-glass face \u2014 One UI 9",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/DREAM-REGRESSION-PROOF.md",
+     "note": "v2.8.0 (his feedback round): the whole face re-derived as One UI 9 liquid glass \u2014 aurora backdrop, glass sheets with specular rims and sheen, floating glass pills, the Sense radial and sheet in glass, every theme a glass palette from one token file. Framework drawables only; readable sizes and 56dp doors kept. Flips on the face screenshots."
+    },
+    {
+     "name": "Folded senses \u2014 event outbox, version watch, speak-back (Dream State D)",
+     "state": "PROVEN",
+     "proof": "proof/DREAM-FOLD-PROOF.md",
+     "note": "Ziggster Assist's outbox, version snapshots+diff, and TTS speak-back re-implemented natively and proven on device."
+    },
+    {
+     "name": "The crown \u2014 Device Owner (Dream State E)",
+     "state": "UNPROVEN",
+     "proof": "proof/DREAM-CROWN-PROOF.md",
+     "note": "Receiver fitted and declared; the handover verdict and its evidence live in DREAM-STATE-REPORT.md \u2014 this row flips only on dumpsys proof."
+    },
+    {
+     "name": "The Forge \u2014 personalization & toolkit editor (the tattoo, rebuilt)",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/FORGE-PROOF.md",
+     "note": "v2.3.0: the powers layer became an interactive editor forking the corpus toolkits (Majician settings catalog with custom values + validation, ShizuTools debloat/downgrade, Hail freeze at shell rung, App Manager per-app ops, SystemUI Tuner immersive/icon rows, TinyKit DNS/grayscale, aShell quick shell, LogFox log read; hide/audio-routing/backup held at their rungs with reasons on the face; '80bee' unidentified in the corpus, recorded). Flips on probe/forge.json."
+    },
+    {
+     "name": "Chain operations \u2014 100 multi-chain linked routines",
+     "state": "PROVEN WITH LIMITS",
+     "proof": "proof/CHAINS-PROOF.md",
+     "note": "v2.4.0: 100 chains in 10 families (voice, morning & evening, battery/load, app control, comms, device care, hub-linked, Quest-linked, focus/quiet, safety/watch), each linking >=2 organs with apply -> readback -> verify per step, parameters editable in the Forge, triggers manual/voice/time/interval/notification; 96 runnable, 4 held at their rungs with reasons (Quest direct ADB, Quest cast, app hiding, app-data backup). Flips on probe/chains.json."
+    }
+   ],
+   "count": 28,
+   "proven": 18,
+   "partial": 8,
+   "unproven": 2
+  },
+  "xapp": {
+   "organ": "CROSS_APP",
+   "steps": [
+    {
+     "step": "openSettings",
+     "ok": true,
+     "verified": true,
+     "detail": "foreground=com.android.settings elements=173 fusion=AGREE"
+    },
+    {
+     "step": "clickInSettings",
+     "ok": true,
+     "verified": true,
+     "detail": "target='Voice search': clicked 'Voice search'; screen changed on re-read (verified)"
+    },
+    {
+     "step": "backOut",
+     "ok": true,
+     "verified": false,
+     "detail": "foreground after back=com.android.settings.intelligence"
+    }
+   ],
+   "allOk": true
+  },
+  "resource": {
+   "organ": "RESOURCE_MANAGER",
+   "steps": [
+    {
+     "step": "readLoad",
+     "ok": true,
+     "detail": "battery=28 loadAvg=3.88 4.38 4.05 memAvailKb=2077216"
+    },
+    {
+     "step": "suspendCycle",
+     "ok": true,
+     "detail": "suspend: pm suspend com.android.cts.priv.ctsshim; suspended readback=true | unsuspend (restored): pm unsuspend com.android.cts.priv.ctsshim; suspended readback=false | note: pm disable is platform-refused for protected packages on this build (SecurityException, proven via rish) \u2014 suspend is the shell-reachable control"
+    },
+    {
+     "step": "trimCaches",
+     "ok": true,
+     "detail": "pm trim-caches exit=0; /data free 16417524kB -> 17458572kB (delta 1041048kB, readback)"
+    }
+   ],
+   "allOk": true
+  },
+  "voiceact": {
+   "organ": "VOICE_ACTIONS",
+   "steps": [
+    {
+     "step": "actCommand",
+     "ok": true,
+     "detail": "intent=battery mode=ACT result=AC powered: true\n  USB powered: false\n  status: 2\n  health: 2\n  level: 28\n  Capacity level: -1\n12-13 10:47:44.561  Sending ACTION_BATTERY_CH"
+    },
+    {
+     "step": "askFirstParks",
+     "ok": true,
+     "detail": "mode=ASK pendingAsk=Force-stop the app matching 'facebook'?"
+    },
+    {
+     "step": "askCancelDrops",
+     "ok": true,
+     "detail": "Dropped: Force-stop the app matching 'facebook'?. Nothing was done."
+    },
+    {
+     "step": "unknownHonest",
+     "ok": true,
+     "detail": "intent=brain result=My local brain is down: the local brain is not awake \u2014 its model server on this phone is not answering. It lives in Termux, which Android ma"
+    }
+   ],
+   "allOk": true
+  },
+  "call": {
+   "organ": "CALL",
+   "steps": [
+    {
+     "step": "commandTurn",
+     "ok": true,
+     "detail": "AC powered: true\n  USB powered: false\n  status: 2\n  health: 2\n  level: 28\n  Capacity level: -1\n12-13 10:47:44.561  Sending ACTION_BATTERY_CH"
+    },
+    {
+     "step": "conversationTurn",
+     "ok": true,
+     "detail": "My local brain is down: the local brain is not awake \u2014 its model server on this phone is not answering. It lives in Termux, which Android ma"
+    },
+    {
+     "step": "endpointingCheck",
+     "ok": true,
+     "detail": "complete command recognised as finished; fragment not"
+    }
+   ],
+   "allOk": true
+  },
+  "videoChat": {
+   "organ": "VIDEO_CHAT",
+   "cameraStartedFromActivity": true,
+   "framesSampled": 1,
+   "ocrState": "OCR_NO_TEXT",
+   "seen": "",
+   "storedFiles": 0
+  },
+  "health": {
+   "organ": "LANE_HEALTH",
+   "status": {
+    "brokerAttached": true,
+    "accessibilityBound": true,
+    "hubLink": "REGISTERING",
+    "hubLastResult": "registering",
+    "brokerSelfStart": "attached \u2014 broker server live; self-start leg: never probed (no pairing code needed while attached)",
+    "plain": "Down: hub link (REGISTERING) \u2014 recoverable from here via engine restart."
+   },
+   "allOk": true
+  },
+  "forge": {
+   "organ": "FORGE_EDITOR",
+   "steps": [
+    {
+     "step": "themeCycle",
+     "ok": true,
+     "detail": "theme Midnight -> set Paper -> readback Paper -> restored Midnight"
+    },
+    {
+     "step": "customValueCycle",
+     "ok": true,
+     "detail": "device_name 'Ziggster' -> ForgeProbe (readback 'ForgeProbe') -> restored 'Ziggster'"
+    },
+    {
+     "step": "fontScaleCycle",
+     "ok": true,
+     "detail": "font_scale 1.15 -> 0.9 (readback 0.9) -> restored 1.15"
+    },
+    {
+     "step": "validationRefuses",
+     "ok": true,
+     "detail": "REFUSED: 'banana' is not a valid decimal value for Font scale (0.7 \u2013 1.3) \u2014 nothing was written"
+    },
+    {
+     "step": "forceResizableCycle",
+     "ok": true,
+     "detail": "force_resizable 1 -> 1 (readback 1) -> restored 1"
+    },
+    {
+     "step": "appOpCycle",
+     "ok": true,
+     "detail": "WAKE_LOCK allow -> ignore (readback ignore) -> restored allow"
+    },
+    {
+     "step": "freezeCycle",
+     "ok": true,
+     "detail": "suspend: pm suspend com.android.cts.priv.ctsshim; suspended readback=true | unsuspend: pm unsuspend com.android.cts.priv.ctsshim; suspended readback=false"
+    },
+    {
+     "step": "debloatList",
+     "ok": true,
+     "detail": "system apps listed=492"
+    },
+    {
+     "step": "quickShell",
+     "ok": true,
+     "detail": "echo readback: forge-shell-ok"
+    },
+    {
+     "step": "logRead",
+     "ok": true,
+     "detail": "logcat tail lines read=8"
+    },
+    {
+     "step": "nightModeRead",
+     "ok": true,
+     "detail": "cmd uimode night readback: Night mode: yes"
+    },
+    {
+     "step": "screenOffArmed",
+     "ok": true,
+     "detail": "Omni admin active=true; lockNow is armed for his tap on the face \u2014 the probe does NOT fire it (it would lock his screen mid-proof); this step proves the precondition, not the act"
+    }
+   ],
+   "allOk": true
+  },
+  "chains": {
+   "organ": "CHAIN_OPERATIONS",
+   "rows": [
+    {
+     "step": "catalogIntegrity",
+     "ok": true,
+     "detail": "chains=100 families=10 perFamily=[10, 10, 10, 10, 10, 10, 10, 10, 10, 10] held=4"
+    },
+    {
+     "step": "chain:voice-battery-report",
+     "ok": true,
+     "detail": "family=1 status=OK approvedByProbe=false :: 'Battery report, spoken' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:voice-trim-and-report",
+     "ok": true,
+     "detail": "family=1 status=OK approvedByProbe=false :: 'Trim caches and report' ran end-to-end: 3 steps, every readback verified."
+    },
+    {
+     "step": "chain:morning-brief",
+     "ok": true,
+     "detail": "family=2 status=OK approvedByProbe=false :: 'Morning brief to the hub' ran end-to-end: 4 steps, every readback verified."
+    },
+    {
+     "step": "chain:evening-timeout-short",
+     "ok": true,
+     "detail": "family=2 status=OK approvedByProbe=false :: 'Evening: short screen timeout' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:load-trim-relief",
+     "ok": true,
+     "detail": "family=3 status=OK approvedByProbe=false :: 'Trim relief with before/after load' ran end-to-end: 3 steps, every readback verified."
+    },
+    {
+     "step": "chain:battery-display-check",
+     "ok": true,
+     "detail": "family=3 status=OK approvedByProbe=false :: 'Battery display check (spoof, verify, restore)' ran end-to-end: 4 steps, every readback verified."
+    },
+    {
+     "step": "chain:app-freeze-cycle",
+     "ok": true,
+     "detail": "family=4 status=OK approvedByProbe=false :: 'Freeze then unfreeze (cycle)' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:app-launch-and-read",
+     "ok": true,
+     "detail": "family=4 status=OK approvedByProbe=false :: 'Launch an app and read the foreground' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:app-debloat-disable-restore",
+     "ok": true,
+     "detail": "family=4 status=OK approvedByProbe=true :: 'Debloat disable, then restore' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:notif-count-report",
+     "ok": true,
+     "detail": "family=5 status=OK approvedByProbe=false :: 'Notification listener state report' ran end-to-end: 3 steps, every readback verified."
+    },
+    {
+     "step": "chain:hub-job-post-and-verify",
+     "ok": true,
+     "detail": "family=5 status=OK approvedByProbe=false :: 'Post a hub job and read the board back' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:care-lane-health",
+     "ok": true,
+     "detail": "family=6 status=OK approvedByProbe=false :: 'Lane health, learned' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:care-wm-check",
+     "ok": true,
+     "detail": "family=6 status=OK approvedByProbe=false :: 'Display size and load check' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:hub-state-post",
+     "ok": true,
+     "detail": "family=7 status=OK approvedByProbe=false :: 'Full state snapshot to the hub' ran end-to-end: 3 steps, every readback verified."
+    },
+    {
+     "step": "chain:hub-job-fetch-file",
+     "ok": true,
+     "detail": "family=7 status=OK approvedByProbe=false :: 'Fetch the board, file to outbox' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:quest-job-post-verify",
+     "ok": true,
+     "detail": "family=8 status=OK approvedByProbe=false :: 'Post a Quest job and read the board back' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:quest-state-relay",
+     "ok": true,
+     "detail": "family=8 status=OK approvedByProbe=false :: 'Phone state relayed for the Quest' ran end-to-end: 3 steps, every readback verified."
+    },
+    {
+     "step": "chain:focus-grayscale-on",
+     "ok": true,
+     "detail": "family=9 status=OK approvedByProbe=false :: 'Focus: grayscale on' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:focus-grayscale-off",
+     "ok": true,
+     "detail": "family=9 status=OK approvedByProbe=false :: 'Focus end: grayscale off' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:safety-lane-watch",
+     "ok": true,
+     "detail": "family=10 status=OK approvedByProbe=false :: 'Lane watch' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "chain:safety-outbox-watch",
+     "ok": true,
+     "detail": "family=10 status=OK approvedByProbe=false :: 'Outbox watch' ran end-to-end: 2 steps, every readback verified."
+    },
+    {
+     "step": "familiesCovered",
+     "ok": true,
+     "detail": "families with >=2 OK chains (app-control has 3): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+    },
+    {
+     "step": "postureAsk",
+     "ok": true,
+     "detail": "unapproved approval-chain run answered: ASK \u2014 ASK FIRST: 'Stop the heavy app' contains an ask-first action. It runs only from the Forge with the two-step confirm \u2014 nothing was changed."
+    },
+    {
+     "step": "postureHeld",
+     "ok": true,
+     "detail": "held chain answered: HELD \u2014 HELD AT RUNG: Omni holds no ADB lane to the Quest: Quest control runs from the VM (quest-adb.sh) or through the hub board (the relay chains above). No phone-sid"
+    }
+   ],
+   "catalogSize": 100,
+   "allOk": true
+  },
+  "sense": {
+   "organ": "SENSE_RADIAL",
+   "steps": [
+    {
+     "step": "overlayAttached",
+     "ok": true,
+     "detail": "TYPE_ACCESSIBILITY_OVERLAY window live on the accessibility service"
+    },
+    {
+     "step": "radialRings",
+     "ok": true,
+     "detail": "inner=4 senses; middle=8 usage-ordered shortcuts; outer=5 categories; intents=17; codeLibrary=309 entries (catalogue + 100 chains + snippets)"
+    },
+    {
+     "step": "firePerRing",
+     "ok": true,
+     "detail": "inner look: foreground=com.zachery.omnidevient elements=101 fusion=AGREE \u2014 View, navigation_bar_frame, navigation_bar_view, navigation_inflater, horizon | middle 'Settings app': launch intent fired for com.android.settings | outer libraries resolve: true"
+    },
+    {
+     "step": "macroEndToEnd",
+     "ok": true,
+     "detail": "saved=true readbackSteps=2 run: macro 'Sense probe macro' ran end-to-end: 2 steps\nstep 1 launch: ok \u2014 launch intent fired for com.zachery.omnidevient\nstep 2 wait: ok \u2014 waited"
+    },
+    {
+     "step": "scriptRun",
+     "ok": true,
+     "detail": "good: exit=0\nsense-script-ok | failing script honestly reported: exit=3\nsense-fail"
+    },
+    {
+     "step": "intentWithExtras",
+     "ok": true,
+     "detail": "fired android.intent.action.WEB_SEARCH extras={query=sense probe edited extra}; resumed: topResumedActivity=ActivityRecord{74787058 u0 android/com.android.internal.app.ResolverActivity t2324}"
+    },
+    {
+     "step": "codeLibraryRun",
+     "ok": true,
+     "detail": "'Uptime + load': 11:02:15 up 6 days, 19:41,  0 users,  load average: 9.24, 5.79, 4.54"
+    },
+    {
+     "step": "forgeConfigCycle",
+     "ok": true,
+     "detail": "size 56 -> 64 (readback) -> restored 56; opacity 0.92 -> 0.75 -> 0.92"
+    },
+    {
+     "step": "spotPersistence",
+     "ok": true,
+     "detail": "spot saved (123,456,left); fresh attach-time read: (123,456,left); original spot restored"
+    },
+    {
+     "step": "usageLearning",
+     "ok": true,
+     "detail": "fire counted on-device (0 -> 1); learned entries untouched (39); erase readback empty=true"
+    },
+    {
+     "step": "askFirstGate",
+     "ok": true,
+     "detail": "unapproved shell step parked: step 1 shell: STOP \u2014 ASK FIRST: shell step 'echo should-not-run' needs his confirm \u2014 macro parked, nothing further ran"
+    }
+   ],
+   "allOk": true
+  },
+  "brain": {
+   "organ": "BRAIN",
+   "steps": [
+    {
+     "step": "runtime",
+     "ok": true,
+     "detail": "pref=ollama active=ollama llamaUp=false ollamaModels=0"
+    },
+    {
+     "step": "serverUp",
+     "ok": false,
+     "detail": "On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "answerCheck",
+     "ok": false,
+     "detail": "not run \u2014 both runtimes down (see serverUp)"
+    },
+    {
+     "step": "plannerRoutesToBrain",
+     "ok": false,
+     "detail": "not run \u2014 server down"
+    }
+   ],
+   "allOk": false
+  },
+  "convo": {
+   "organ": "CONVO",
+   "steps": [
+    {
+     "step": "identityTurn",
+     "ok": false,
+     "detail": "not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "naturalQuestion",
+     "ok": false,
+     "detail": "not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "followUpUsesHistory",
+     "ok": false,
+     "detail": "not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "midThoughtPause",
+     "ok": false,
+     "detail": "not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "commandMidConversation",
+     "ok": true,
+     "detail": "AC powered: true\n  USB powered: false\n  status: 2\n  health: 2\n  level: 28\n  Capacity level: -1\n12-13 10:47:44.561  Sending ACTION_BATTERY_CHANGED: level:27, status:3, health:2, rem"
+    },
+    {
+     "step": "conversationResumes",
+     "ok": false,
+     "detail": "not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "deepQuestion",
+     "ok": false,
+     "detail": "not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 the model server may be asleep."
+    },
+    {
+     "step": "bargeInPlumbing",
+     "ok": true,
+     "detail": "no onDone within 8000ms \u2014 completion unverified"
+    }
+   ],
+   "brainDown": true,
+   "allOk": false
+  },
+  "splitbrain": {
+   "organ": "SPLITBRAIN",
+   "steps": [
+    {
+     "step": "reflexBaseline",
+     "ok": false,
+     "detail": "minds=[DEEP] report=My local brain is down: the local brain is not awake \u2014 its model server on this phone is not answering. It lives in Term"
+    },
+    {
+     "step": "linkDownForced",
+     "ok": true,
+     "detail": "link=LINK_DOWN"
+    },
+    {
+     "step": "reflexAnswersOffline",
+     "ok": false,
+     "detail": "minds=[DEEP] queueBefore=3 queueAfter=4 report=My local brain is down: the local brain is not awake \u2014 its model server on this phone is not answering. It lives in Term"
+    },
+    {
+     "step": "organAnswersOffline",
+     "ok": true,
+     "detail": "minds=[ORGAN] report=AC powered: true\n  USB powered: false\n  status: 2\n  health: 2\n  level: 28\n  Capacity level: -1\n12-13"
+    },
+    {
+     "step": "reflexBudgetHonoured",
+     "ok": true,
+     "detail": "reflex think wall=1ms"
+    },
+    {
+     "step": "linkRestored",
+     "ok": true,
+     "detail": "link=LIVE"
+    },
+    {
+     "step": "deepClassify",
+     "ok": true,
+     "detail": "compare\u2192DEEP capital\u2192REFLEX"
+    },
+    {
+     "step": "deepEnqueueAndPost",
+     "ok": true,
+     "detail": "minds=[DEEP] state=SENT jobId=job_9140db4fefe7 link=LIVE report=That's beyond my local depth, so I've asked Muse through the hub (queued as dq-dd5edc2cfc51). The answer will come to this conversation when"
+    },
+    {
+     "step": "deepAnswerReturns",
+     "ok": false,
+     "detail": "no worker answered job job_9140db4fefe7 in 300 s \u2014 the \u00a72.5.3 contract is not being worked"
+    },
+    {
+     "step": "deepQueueSurvivesRestart",
+     "ok": true,
+     "detail": "unposted ask refolded from disk as QUEUED=true, then pumped"
+    },
+    {
+     "step": "correctionBaseline",
+     "ok": false,
+     "detail": "minds=[DEEP]"
+    },
+    {
+     "step": "correctionRecorded",
+     "ok": true,
+     "detail": "correctionFor hit=true"
+    },
+    {
+     "step": "correctionSuppresses",
+     "ok": true,
+     "detail": "minds=[SUPPRESSED] brainEvents 0\u21920 report=Not doing that \u2014 you told me: \"probe correction fixture \u2014 do not answer this phrase\"."
+    },
+    {
+     "step": "correctionErasureRestores",
+     "ok": true,
+     "detail": "eraseWhere removed=1 lookupAfter=true"
+    },
+    {
+     "step": "eraseOneFixture",
+     "ok": true,
+     "detail": "removed=1 count 47\u219246"
+    },
+    {
+     "step": "eraseTypeFixture",
+     "ok": true,
+     "detail": "fixture keys absent from the outcome list=true"
+    },
+    {
+     "step": "eraseAllSandboxed",
+     "ok": true,
+     "detail": "typeEraseInSandbox=true restored=true count=45/45"
+    },
+    {
+     "step": "eraseReadbackOnFace",
+     "ok": true,
+     "detail": "count + tail agree with the restored state=true"
+    }
+   ],
+   "allOk": false
+  },
+  "suite": {
+   "organ": "SUITE",
+   "rows": [
+    {
+     "probe": "E2",
+     "ok": true,
+     "detail": "{\"organ\":\"E2\",\"binderPresent\":true,\"alive\":true,\"serverPid\":6418,\"attachedGranted\":true,\"serverUid\":2000,\"idExec\":{\"ok\":true,\"exit\":0,\"stdout\":\"uid=2000(shell) "
+    },
+    {
+     "probe": "DOOR",
+     "ok": false,
+     "detail": "{\"organ\":\"D\",\"channels\":[{\"id\":\"D1\",\"name\":\"Accessibility\",\"state\":\"LIVE\",\"detail\":\"in enabled list: true; service state file: {\\\"channel\\\":\\\"D1\\\",\\\"connected\\\""
+    },
+    {
+     "probe": "DASH",
+     "ok": true,
+     "detail": "{\"rows\":[{\"id\":\"sys-probe-global\",\"page\":\"System\",\"label\":\"Global probe switch\",\"before\":\"on\",\"testValue\":\"on\",\"applyOk\":true,\"readback\":\"on\",\"revertOk\":true,\"a"
+    },
+    {
+     "probe": "POWERS",
+     "ok": false,
+     "detail": "{\"powers\":[{\"name\":\"Hub link \u2014 registration + presence home\",\"state\":\"PROVEN\",\"proof\":\"proof\\/DAY1-PROOF.md\",\"note\":\"Node omnidevient live on the hub. (The mech"
+    },
+    {
+     "probe": "A11Y",
+     "ok": true,
+     "detail": "{\"organ\":\"A11Y_ENGINE\",\"bound\":true,\"steps\":[{\"step\":\"launchOwnFace\",\"ok\":true,\"verified\":true,\"detail\":\"am start exit=0\"},{\"step\":\"fusedRead\",\"ok\":true,\"verifi"
+    },
+    {
+     "probe": "XAPP",
+     "ok": true,
+     "detail": "{\"organ\":\"CROSS_APP\",\"steps\":[{\"step\":\"openSettings\",\"ok\":true,\"verified\":true,\"detail\":\"foreground=com.android.settings elements=173 fusion=AGREE\"},{\"step\":\"cl"
+    },
+    {
+     "probe": "FOLD",
+     "ok": true,
+     "detail": "{\"organ\":\"FOLD_IN\",\"parts\":[{\"module\":\"EventOutbox\",\"ok\":true,\"detail\":\"marker read back from events.jsonl; totalLines=2000\"},{\"module\":\"VersionWatch\",\"ok\":true"
+    },
+    {
+     "probe": "RESOURCE",
+     "ok": true,
+     "detail": "{\"organ\":\"RESOURCE_MANAGER\",\"steps\":[{\"step\":\"readLoad\",\"ok\":true,\"detail\":\"battery=28 loadAvg=3.88 4.38 4.05 memAvailKb=2077216\"},{\"step\":\"suspendCycle\",\"ok\":t"
+    },
+    {
+     "probe": "VOICEACT",
+     "ok": true,
+     "detail": "{\"organ\":\"VOICE_ACTIONS\",\"steps\":[{\"step\":\"actCommand\",\"ok\":true,\"detail\":\"intent=battery mode=ACT result=AC powered: true\\n  USB powered: false\\n  status: 2\\n "
+    },
+    {
+     "probe": "CALL",
+     "ok": true,
+     "detail": "{\"organ\":\"CALL\",\"steps\":[{\"step\":\"commandTurn\",\"ok\":true,\"detail\":\"AC powered: true\\n  USB powered: false\\n  status: 2\\n  health: 2\\n  level: 28\\n  Capacity lev"
+    },
+    {
+     "probe": "CONVO",
+     "ok": false,
+     "detail": "{\"organ\":\"CONVO\",\"steps\":[{\"step\":\"identityTurn\",\"ok\":false,\"detail\":\"not run \u2014 brain down: On \u2014 answers come from Ollama. No models are answering right now \u2014 t"
+    },
+    {
+     "probe": "HEALTH",
+     "ok": true,
+     "detail": "{\"organ\":\"LANE_HEALTH\",\"status\":{\"brokerAttached\":true,\"accessibilityBound\":true,\"hubLink\":\"LIVE\",\"hubLastResult\":\"heartbeat ok\",\"brokerSelfStart\":\"NO_ENDPOINT "
+    },
+    {
+     "probe": "FORGE",
+     "ok": true,
+     "detail": "{\"organ\":\"FORGE_EDITOR\",\"steps\":[{\"step\":\"themeCycle\",\"ok\":true,\"detail\":\"theme Midnight -> set Paper -> readback Paper -> restored Midnight\"},{\"step\":\"customVa"
+    },
+    {
+     "probe": "CHAINS",
+     "ok": true,
+     "detail": "{\"organ\":\"CHAIN_OPERATIONS\",\"rows\":[{\"step\":\"catalogIntegrity\",\"ok\":true,\"detail\":\"chains=100 families=10 perFamily=[10, 10, 10, 10, 10, 10, 10, 10, 10, 10] hel"
+    },
+    {
+     "probe": "SENSE",
+     "ok": true,
+     "detail": "{\"organ\":\"SENSE_RADIAL\",\"steps\":[{\"step\":\"overlayAttached\",\"ok\":true,\"detail\":\"TYPE_ACCESSIBILITY_OVERLAY window live on the accessibility service\"},{\"step\":\"ra"
+    },
+    {
+     "probe": "BRAIN",
+     "ok": false,
+     "detail": "{\"organ\":\"BRAIN\",\"steps\":[{\"step\":\"runtime\",\"ok\":true,\"detail\":\"pref=ollama active=ollama llamaUp=false ollamaModels=0\"},{\"step\":\"serverUp\",\"ok\":false,\"detail\":"
+    },
+    {
+     "probe": "SPLITBRAIN",
+     "ok": false,
+     "detail": "{\"organ\":\"SPLITBRAIN\",\"steps\":[{\"step\":\"reflexBaseline\",\"ok\":false,\"detail\":\"minds=[DEEP] report=My local brain is down: the local brain is not awake \u2014 its mode"
+    },
+    {
+     "probe": "CROWN",
+     "ok": true,
+     "detail": "{\"organ\":\"CROWN\",\"status\":{\"isAdminActive\":true,\"isDeviceOwner\":true,\"dumpsys\":\"Device Owner: \\n    admin=ComponentInfo{com.zachery.omnidevient\\/com.zachery.omn"
+    },
+    {
+     "probe": "CODELIB",
+     "ok": true,
+     "detail": "{\"organ\":\"CODE_LIBRARY\",\"steps\":[{\"step\":\"libraryCounts\",\"ok\":true,\"detail\":\"total=309 skills=189 byCategory={Commands=10, Chains=100, ADB\\/rish=6, Snippets=3, "
+    }
+   ],
+   "allOk": false,
+   "complete": false,
+   "ranAtMs": 1797181278246
+  },
+  "codelib": {
+   "organ": "CODE_LIBRARY",
+   "steps": [
+    {
+     "step": "libraryCounts",
+     "ok": true,
+     "detail": "total=309 skills=189 byCategory={Commands=10, Chains=100, ADB/rish=6, Snippets=3, Build=1, Gamedev=80, House/Ops=26, Security=83}"
+    },
+    {
+     "step": "skillSearchHit",
+     "ok": true,
+     "detail": "search 'audio design' -> skill:local-gamedev-audio-design (Gamedev)"
+    },
+    {
+     "step": "knowledgeCardOpens",
+     "ok": true,
+     "detail": "'AI Behavior Trees Utility AI': AI Behavior Trees Utility AI \u2014 Gamedev skill\n\nEngine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring.\n\nEngine-neutral behavior tr"
+    },
+    {
+     "step": "commandEntryFires",
+     "ok": true,
+     "detail": "'Hub link state': link=LIVE; last: heartbeat ok"
+    },
+    {
+     "step": "skillPayloads",
+     "ok": true,
+     "detail": "15 skills carry a read-only on-device check; brokerAttached=true (payload checks report honestly while the broker is down)"
+    }
+   ],
+   "allOk": true
+  },
+  "a11yFull": {
+   "organ": "A11Y_FULL",
+   "readOnly": true,
+   "health": "LIVE",
+   "steps": [
+    {
+     "step": "enabledInSettings",
+     "ok": true,
+     "detail": "component present in Settings enabled-accessibility list"
+    },
+    {
+     "step": "bound",
+     "ok": true,
+     "detail": "service instance live, connState=CONNECTED"
+    },
+    {
+     "step": "healthVerdict",
+     "ok": true,
+     "detail": "health=LIVE; Accessibility live \u2014 watching omnidevient, 264313 window events"
+    },
+    {
+     "step": "capabilities",
+     "ok": true,
+     "detail": "retrieve=true gestures=true screenshot=true viewIds=true interactiveWindows=true notImportantViews=true isAccessibilityTool=true missing=[]"
+    },
+    {
+     "step": "eventSubscription",
+     "ok": true,
+     "detail": "platform delivers 12 event types: [\"typeWindowStateChanged\",\"typeWindowContentChanged\",\"typeWindowsChanged\",\"typeViewClicked\",\"typeViewLongClicked\",\"typeViewSelected\",\"typeViewScrolled\",\"typeViewFocused\",\"typeViewAccessibilityFocused\",\"typeViewTextChanged\",\"typeTouchInteractionStart\",\"typeTouchInteractionEnd\"]"
+    },
+    {
+     "step": "windowContentReadable",
+     "ok": true,
+     "detail": "windows=8 packages=[\"com.zachery.omnidevient\",\"com.pkyul13.gamepadmouse\",\"com.zachery.ziggyassist\",\"com.umutk.pulse\",\"com.sec.android.app.launcher\",\"com.android.systemui\"] active=com.zachery.omnidevient rootReadable=true"
+    },
+    {
+     "step": "gestureValidatorCaps",
+     "ok": true,
+     "detail": "validPlanPasses=true 21StrokesRejected=true spanOver60sRejected=true outOfBoundsRejected=true negativeRejected=true (display 1080x2195; nothing dispatched)"
+    },
+    {
+     "step": "globalActionCatalog",
+     "ok": true,
+     "detail": "20 actions fitted: BACK,HOME,RECENTS,NOTIFICATIONS,QUICK_SETTINGS,POWER_DIALOG,LOCK_SCREEN,TAKE_SCREENSHOT,TOGGLE_SPLIT_SCREEN,DISMISS_NOTIFICATION_SHADE,ACCESSIBILITY_BUTTON,ACCESSIBILITY_BUTTON_CHOOSER,ACCESSIBILITY_SHORTCUT,ACCESSIBILITY_ALL_APPS,DPAD_UP,DPAD_DOWN,DPAD_LEFT,DPAD_RIGHT,DPAD_CENTER,KEYCODE_HEADSETHOOK (catalog presence only \u2014 no action fired by this probe)"
+    },
+    {
+     "step": "realDisplayGate",
+     "ok": true,
+     "detail": "Q23 word given=false (default off; coordinate dispatch stays gated until his word)"
+    },
+    {
+     "step": "screenshotGuardChain",
+     "ok": true,
+     "detail": "API 37 ok, bound, canTakeScreenshot present \u2014 capture permitted (not captured by this probe)"
+    },
+    {
+     "step": "senseHosted",
+     "ok": true,
+     "detail": "Sense overlay attached=true (hosted from this service as TYPE_ACCESSIBILITY_OVERLAY; disabled-in-Forge also reads false \u2014 check Sense config before calling it a fault)"
+    },
+    {
+     "step": "keepAliveState",
+     "ok": true,
+     "detail": "connects=1 disconnects=0 interrupts=0 rejectedTransitions=0 stateFileAgeMs=997 windowEvents=264313 foreground=com.zachery.omnidevient"
+    }
+   ],
+   "allOk": true,
+   "report": {
+    "enabledInSettings": true,
+    "bound": true,
+    "health": "LIVE",
+    "organLine": "Accessibility live \u2014 watching omnidevient, 264313 window events",
+    "connState": "CONNECTED",
+    "connectCount": 1,
+    "disconnectCount": 0,
+    "interruptCount": 0,
+    "rejectedTransitions": 0,
+    "lastConnectedMs": 1797394403452,
+    "lastDisconnectedMs": 0,
+    "lastEventMs": 1797394455577,
+    "foregroundPackage": "com.zachery.omnidevient",
+    "lastPackage": "com.zachery.omnidevient",
+    "windowEvents": 264313,
+    "capabilities": {
+     "retrieveWindowContent": true,
+     "performGestures": true,
+     "takeScreenshot": true,
+     "reportViewIds": true,
+     "retrieveInteractiveWindows": true,
+     "includeNotImportantViews": true,
+     "isAccessibilityTool": true,
+     "missing": []
+    },
+    "subscribedEventTypes": [
+     "typeWindowStateChanged",
+     "typeWindowContentChanged",
+     "typeWindowsChanged",
+     "typeViewClicked",
+     "typeViewLongClicked",
+     "typeViewSelected",
+     "typeViewScrolled",
+     "typeViewFocused",
+     "typeViewAccessibilityFocused",
+     "typeViewTextChanged",
+     "typeTouchInteractionStart",
+     "typeTouchInteractionEnd"
+    ],
+    "windows": {
+     "count": 8,
+     "packages": [
+      "com.zachery.omnidevient",
+      "com.pkyul13.gamepadmouse",
+      "com.zachery.ziggyassist",
+      "com.umutk.pulse",
+      "com.sec.android.app.launcher",
+      "com.android.systemui"
+     ],
+     "activePackage": "com.zachery.omnidevient",
+     "rootReadable": true
+    },
+    "inboundCounts": {
+     "inboundScroll": 113,
+     "windowChanged": 5,
+     "inboundTap": 1
+    },
+    "stateAgeMs": 997,
+    "sdkInt": 37
+   }
+  },
+  "roles": {
+   "organ": "ROLES",
+   "roles": [
+    {
+     "id": "home",
+     "label": "Home app (launcher face)",
+     "component": "com.zachery.omnidevient/.roles.HomeActivity",
+     "declared": true,
+     "heldOrEnabled": false,
+     "holder": "com.ringside.launcher/com.ringside.launcher.MainActivity",
+     "verdict": "DECLARED_HELD_BY_OTHER",
+     "detail": "HOME resolves to com.ringside.launcher/com.ringside.launcher.MainActivity; RoleManager.isRoleHeld(HOME)=false",
+     "settingsActions": [
+      "android.settings.HOME_SETTINGS",
+      "android.settings.MANAGE_DEFAULT_APPS_SETTINGS",
+      "android.settings.SETTINGS"
+     ]
+    },
+    {
+     "id": "assistant",
+     "label": "Digital assistant",
+     "component": "com.zachery.omnidevient/.door.OmniVoiceInteractionService",
+     "declared": true,
+     "heldOrEnabled": false,
+     "holder": "com.umutk.pulse/com.umutk.pulse.extras.cts.CircleToSearchVoiceService",
+     "verdict": "DECLARED_HELD_BY_OTHER",
+     "detail": "voice_interaction_service='com.umutk.pulse/com.umutk.pulse.extras.cts.CircleToSearchVoiceService'; assistant='com.umutk.pulse/com.umutk.pulse.extras.cts.CircleToSearchVoiceService'; RoleManager.isRoleHeld(ASSISTANT)=false",
+     "settingsActions": [
+      "android.settings.VOICE_INPUT_SETTINGS",
+      "android.settings.MANAGE_DEFAULT_APPS_SETTINGS",
+      "android.settings.SETTINGS"
+     ]
+    },
+    {
+     "id": "ime",
+     "label": "Keyboard (input method)",
+     "component": "com.zachery.omnidevient/.roles.OmniImeService",
+     "declared": true,
+     "heldOrEnabled": false,
+     "holder": "com.menny.android.anysoftkeyboard/.SoftKeyboard",
+     "verdict": "DECLARED_HELD_BY_OTHER",
+     "detail": "default_input_method='com.menny.android.anysoftkeyboard/.SoftKeyboard'; our keyboard enabled in list=false; enabled_input_methods has 0 entries",
+     "settingsActions": [
+      "android.settings.INPUT_METHOD_SETTINGS",
+      "android.settings.SETTINGS"
+     ]
+    },
+    {
+     "id": "a11y",
+     "label": "Accessibility service",
+     "component": "com.zachery.omnidevient/.door.OmniAccessibilityService",
+     "declared": true,
+     "heldOrEnabled": true,
+     "holder": "com.zachery.omnidevient/.door.OmniAccessibilityService",
+     "verdict": "HELD_BY_OMNI",
+     "detail": "in enabled_accessibility_services=true",
+     "settingsActions": [
+      "android.settings.ACCESSIBILITY_SETTINGS",
+      "android.settings.SETTINGS"
+     ]
+    },
+    {
+     "id": "notif",
+     "label": "Notification listener",
+     "component": "com.zachery.omnidevient/.door.OmniNotificationListener",
+     "declared": true,
+     "heldOrEnabled": true,
+     "holder": "com.zachery.omnidevient/.door.OmniNotificationListener",
+     "verdict": "HELD_BY_OMNI",
+     "detail": "in enabled_notification_listeners=true",
+     "settingsActions": [
+      "android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS",
+      "android.settings.SETTINGS"
+     ]
+    }
+   ],
+   "allDeclared": true,
+   "allOk": true,
+   "note": "declared-not-seized: holding any role is Zachary's Settings tap; this probe only reads"
+  },
+  "shizuku": {
+   "organ": "SHIZUKU_BRIDGE",
+   "steps": [
+    {
+     "step": "managerPresent",
+     "ok": true,
+     "detail": "Shizuku-family manager identity present (moe.shizuku.privileged.api or com.hamondev.shevery)"
+    },
+    {
+     "step": "health",
+     "ok": false,
+     "detail": "PERMISSION_NEEDED: Attached to the Shizuku server (uid 2000) but Omni is not authorized yet, so no command will run. Tap Allow on the Shizuku authorization prompt for Omnidevient (or authorize it inside Shizuku+)."
+    },
+    {
+     "step": "binderAlive",
+     "ok": true,
+     "detail": "server binder pings live"
+    },
+    {
+     "step": "attachReplied",
+     "ok": true,
+     "detail": "attach answered: uid=2000 version=13.6 context=u:r:shell:s0"
+    },
+    {
+     "step": "authorized",
+     "ok": false,
+     "detail": "attach-reply granted=false, live checkSelfPermission=false"
+    },
+    {
+     "step": "gatedHeldWithoutApproval",
+     "ok": true,
+     "detail": "HELD: destructive verb 'rm' \u2014 held for Zachary's single-use approval. Nothing ran. Approval is single-use and bound to this exact command."
+    },
+    {
+     "step": "readTierId",
+     "ok": false,
+     "detail": "not run: bridge is not live (PERMISSION_NEEDED) \u2014 no command was executed and none is claimed"
+    }
+   ],
+   "allOk": false
+  },
+  "modules": {
+   "organ": "MODULES",
+   "steps": [
+    {
+     "step": "scan",
+     "ok": true,
+     "detail": "scanned 0 package(s): 0 registered, 0 refused; 0 of 0 module(s) loaded"
+    },
+    {
+     "step": "houseKeyAllowlisted",
+     "ok": true,
+     "detail": "house signer 5acf085176497ffe\u2026 is the default allowlist member"
+    },
+    {
+     "step": "registry",
+     "ok": true,
+     "detail": "broker[ENABLED,built-in,scope=read]; crown[ENABLED,built-in,scope=read]; forge[ENABLED,built-in,scope=read]; modules[ENABLED,built-in,scope=read]; shizuku-bridge[ENABLED,built-in,scope=read]"
+    },
+    {
+     "step": "refusalsHonest",
+     "ok": true,
+     "detail": "no packages refused"
+    },
+    {
+     "step": "lifecycleSelfCheck",
+     "ok": true,
+     "detail": "register=true enable=true disable=true unsignedRefused=true"
+    },
+    {
+     "step": "noUnverifiedLoaded",
+     "ok": true,
+     "detail": "every loaded module's signer is on the allowlist: true"
+    }
+   ],
+   "allOk": true
+  },
+  "devtools": {
+   "organ": "DEVTOOLS",
+   "steps": [
+    {
+     "step": "packageCount",
+     "ok": true,
+     "detail": "installed packages read live=749 (user=257, system=492)"
+    },
+    {
+     "step": "sampleInspectSelf",
+     "ok": true,
+     "detail": "self v2.10.0 (2100) targetSdk=34 size=16.8 MB installer=none exported=18/26 dangerousGranted=3/3 cert=5A:CF:08:51:76:49:7F:FE:\u2026"
+    },
+    {
+     "step": "permissionAudit",
+     "ok": true,
+     "detail": "packages=749 withDangerousGranted=356 top=com.android.shell:36 specialClasses=23"
+    },
+    {
+     "step": "holdersRead",
+     "ok": true,
+     "detail": "accessibility=15 deviceAdmins=2 overlay=12 install=20 listeners=24 (counts read live; zero is a valid verdict)"
+    },
+    {
+     "step": "intentParseAndResolve",
+     "ok": true,
+     "detail": "parse errors=[] preview head: Preview: activity action=android.settings.SETTINGS extras=3 | activities that resolve (1): |   com.android.settings/com.android.settings.homepage.SettingsHomepageActivity [exported]"
+    },
+    {
+     "step": "intentGuard",
+     "ok": true,
+     "detail": "other-app exported unconfirmed=NeedsConfirm confirmed=Allow own=Allow (nothing was fired by this probe)"
+    }
+   ],
+   "allOk": true
+  }
+ },
+ "crashCount": "on-device: not instrumented (no VM-side crash proof per binding adjustment)"
+}
