@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  D1 accessibility config, full base level (v2.10.0). Declarative
+  only: the service never mutates flags from code. Every line is
+  justified; anything not implemented is NOT claimed.
+
+  Event types — only what the organ consumes:
+    typeWindowStateChanged      foreground awareness (APP_ENTER/EXIT, Sense)
+    typeWindowContentChanged    window-event counting / liveness
+    typeWindowsChanged          window-set changes for awareness reads
+    typeViewClicked             inbound vocabulary + macro capture
+    typeViewLongClicked         inbound vocabulary (v2.10)
+    typeViewSelected            inbound vocabulary (v2.10)
+    typeViewScrolled            inbound vocabulary
+    typeViewFocused             focus awareness for node actions
+    typeViewAccessibilityFocused accessibility-focus awareness (v2.10)
+    typeViewTextChanged         Sense typing dim
+    typeTouchInteractionStart/End inbound touch brackets
+  Deliberately absent: typeNotificationStateChanged (D5 listener
+  owns notices), typeAnnouncement (nothing consumes it).
+
+  Flags:
+    flagReportViewIds              view-id lookup for A11yEngine find
+    flagRetrieveInteractiveWindows service.windows enumeration (all windows)
+    flagIncludeNotImportantViews   canvas/custom surfaces stay visible to reads
+  Deliberately absent: flagRequestTouchExplorationMode (would
+  hijack his touch), flagRequestFilterKeyEvents (no key filtering
+  implemented), flagRequestFingerprintGestures, magnification —
+  unimplemented capabilities are never declared.
+
+  Capabilities:
+    canRetrieveWindowContent  window content retrieval (the eyes)
+    canPerformGestures        dispatchGesture (Q23-gated in code)
+    canTakeScreenshot         takeScreenshot API 30+ (guarded in code)
+    isAccessibilityTool       declares a genuine accessibility tool
+                              (Android 12+ / Advanced Protection posture)
+  notificationTimeout 50ms: coalesces content-change floods
+  without blinding foreground awareness.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeWindowsChanged|typeViewClicked|typeViewLongClicked|typeViewSelected|typeViewScrolled|typeViewFocused|typeViewAccessibilityFocused|typeViewTextChanged|typeTouchInteractionStart|typeTouchInteractionEnd"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows|flagIncludeNotImportantViews"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:canTakeScreenshot="true"
+    android:isAccessibilityTool="true"
+    android:description="@string/omni_a11y_description"
+    android:notificationTimeout="50" />

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Omnidevient</string>
+    <string name="omni_a11y_description">Omnidevient\'s eyes and hands of last resort: reads the screen and carries out gestures only when the direct routes cannot.</string>
+    <string name="omni_admin_label">Omnidevient device admin</string>
+    <string name="omni_admin_description">Omnidevient\'s device admin: holds phone policy for Omni if you make it the phone\'s owner.</string>
+    <string name="omni_home_label">Omnidevient Home</string>
+    <string name="omni_ime_label">Omnidevient keyboard</string>
+    <string name="omni_ime_subtype">English (US)</string>
+    <string name="omni_assist_label">Omnidevient assistant</string>
+</resources>

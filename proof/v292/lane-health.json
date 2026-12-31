@@ -1,0 +1,1 @@
+{"organ":"LANE_HEALTH","status":{"brokerAttached":true,"accessibilityBound":true,"hubLink":"LIVE","hubLastResult":"heartbeat ok","brokerSelfStart":"attached — broker server live; self-start leg: never probed (no pairing code needed while attached)","plain":"All legs up: broker attached, accessibility bound, hub linked."},"allOk":true}

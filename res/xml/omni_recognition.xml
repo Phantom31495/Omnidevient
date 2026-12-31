@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recognition-service declaration metadata (v2.10.0 hardening):
+     the android.speech meta-data a RecognitionService declaration
+     is expected to carry. Settings land on Omni's face. -->
+<recognition-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.zachery.omnidevient.face.MainActivity" />

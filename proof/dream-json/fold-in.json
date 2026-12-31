@@ -1,0 +1,1 @@
+{"organ":"FOLD_IN","parts":[{"module":"EventOutbox","ok":true,"detail":"marker read back from events.jsonl; totalLines=83"},{"module":"VersionWatch","ok":true,"detail":"packages=715; syntheticOk=true; stable=true"},{"module":"SpeakBack","ok":true,"detail":"utterance completed (onDone)"}],"allOk":true}
