@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.zachery.omnidevient">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- Hands stack 2026-12-22: outbound relay FGS (specialUse) +
+         wake lock while a control session is live. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <!-- F4: RUN_COMMAND into the phone's external Termux -->
+    <uses-permission android:name="com.termux.permission.RUN_COMMAND" />
+    <!-- v2.10.0: Shizuku API access (declared for the broker lane;
+         the grant itself is Zachary's tap in the Shizuku manager) -->
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+    <!-- AppSense (2026-12-15): usage-stats feed. Special app access —
+         declared here, granted only by Zachary's Settings tap
+         (Special app access > Usage access); never self-granted. -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- v2.10.0: package visibility for the Shizuku manager/provider.
+         QUERY_ALL_PACKAGES above already covers this; the explicit
+         queries keep the dependency named and survive if the broad
+         permission is ever dropped. -->
+    <queries>
+        <package android:name="moe.shizuku.privileged.api" />
+        <provider android:authorities="moe.shizuku.privileged.api.shizuku" />
+    </queries>
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:allowBackup="false">
+
+        <activity
+            android:name=".face.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- GUI fix 2026-12-23: omnidevient:// deep links
+                 (watch/home/pad) had NO handler — DroidPod
+                 last_actions showed no_handler repeatedly, so
+                 "open app on screen" silently failed. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="omnidevient" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".face.OnboardingActivity"
+            android:exported="false" />
+
+        <!-- F4 editor face + F5 console face (console reached via the hidden gate) -->
+        <activity
+            android:name=".call.CallActivity"
+            android:exported="true"
+            android:label="Omnidevient Call" />
+        <activity
+            android:name=".editor.EditorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".console.ConsoleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ops.OpsActivity"
+            android:exported="false"
+            android:label="Omnidevient Ops Console" />
+
+        <!-- F4: RUN_COMMAND result PendingIntent lands here -->
+        <receiver
+            android:name=".editor.TermuxResultReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.editor.TERMUX_RESULT" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".assist.AssistCopyReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.assist.COPY_CODE" />
+                <action android:name="com.zachery.omnidevient.assist.RECORD_REPLY" />
+                <action android:name="com.zachery.omnidevient.assist.RANK_REPLIES" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".engine.EngineService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <receiver
+            android:name=".engine.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- E: the crown component — declared before the Device
+             Owner handover can name it (Dream State workstream E). -->
+        <receiver
+            android:name=".admin.OmniAdminReceiver"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:exported="true">
+            <meta-data android:name="android.app.device_admin"
+                android:resource="@xml/omni_device_admin" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+                <action android:name="android.app.action.PROFILE_PROVISIONING_COMPLETE" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".probe.ProbeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.probe.A11Y" />
+                <action android:name="com.zachery.omnidevient.probe.SYSTEM" />
+                <action android:name="com.zachery.omnidevient.probe.FOLD" />
+                <action android:name="com.zachery.omnidevient.probe.CROWN" />
+                <action android:name="com.zachery.omnidevient.probe.XAPP" />
+                <action android:name="com.zachery.omnidevient.probe.RESOURCE" />
+                <action android:name="com.zachery.omnidevient.probe.VOICEACT" />
+                <action android:name="com.zachery.omnidevient.probe.CALL" />
+                <action android:name="com.zachery.omnidevient.probe.HEALTH" />
+                <action android:name="com.zachery.omnidevient.probe.FORGE" />
+                <action android:name="com.zachery.omnidevient.probe.SUITE" />
+                <action android:name="com.zachery.omnidevient.probe.E3" />
+                <action android:name="com.zachery.omnidevient.probe.E2" />
+                <action android:name="com.zachery.omnidevient.probe.E2S" />
+                <action android:name="com.zachery.omnidevient.probe.DOOR" />
+                <action android:name="com.zachery.omnidevient.probe.DOORFIT" />
+                <action android:name="com.zachery.omnidevient.probe.VOICE" />
+                <action android:name="com.zachery.omnidevient.probe.PIPE" />
+                <action android:name="com.zachery.omnidevient.probe.HANDS" />
+                <action android:name="com.zachery.omnidevient.probe.GEST" />
+                <action android:name="com.zachery.omnidevient.probe.ROUTINES" />
+                <action android:name="com.zachery.omnidevient.probe.EDITOR" />
+                <action android:name="com.zachery.omnidevient.probe.DASH" />
+                <action android:name="com.zachery.omnidevient.probe.POWERS" />
+                <action android:name="com.zachery.omnidevient.probe.CONSOLE" />
+                <action android:name="com.zachery.omnidevient.probe.SWEEP" />
+                <action android:name="com.zachery.omnidevient.probe.BRAIN" />
+                <action android:name="com.zachery.omnidevient.probe.CHAINS" />
+                <action android:name="com.zachery.omnidevient.probe.CONVO" />
+                <action android:name="com.zachery.omnidevient.probe.SPLITBRAIN" />
+                <action android:name="com.zachery.omnidevient.probe.CODELIB" />
+                <action android:name="com.zachery.omnidevient.probe.ROLES" />
+                <action android:name="com.zachery.omnidevient.probe.MODULES" />
+                <action android:name="com.zachery.omnidevient.probe.SHIZUKU" />
+                <action android:name="com.zachery.omnidevient.probe.DEVTOOLS" />
+                <action android:name="com.zachery.omnidevient.probe.A11YFULL" />
+                <action android:name="com.zachery.omnidevient.probe.HANDSTOOLS" />
+            </intent-filter>
+        </receiver>
+
+        <!-- D1: accessibility channel (declarative config; enablement via the broker lane) -->
+        <service
+            android:name=".door.OmniAccessibilityService"
+            android:exported="true"
+            android:label="Omnidevient accessibility"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/omni_accessibility_config" />
+        </service>
+
+        <!-- D5: notification-trigger channel -->
+        <service
+            android:name=".door.OmniNotificationListener"
+            android:exported="true"
+            android:label="Omnidevient notifications"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- D3: digital-assistant triple -->
+        <service
+            android:name=".door.OmniVoiceInteractionService"
+            android:exported="true"
+            android:label="Omnidevient assistant"
+            android:permission="android.permission.BIND_VOICE_INTERACTION">
+            <intent-filter>
+                <action android:name="android.service.voice.VoiceInteractionService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.voice_interaction"
+                android:resource="@xml/omni_voice_interaction" />
+        </service>
+        <service
+            android:name=".door.OmniVoiceSessionService"
+            android:exported="true"
+            android:permission="android.permission.BIND_VOICE_INTERACTION" />
+        <service
+            android:name=".door.OmniRecognitionService"
+            android:exported="true"
+            android:label="Omnidevient recognition"
+            android:permission="android.permission.BIND_RECOGNITION_SERVICE">
+            <intent-filter>
+                <action android:name="android.speech.RecognitionService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.speech"
+                android:resource="@xml/omni_recognition" />
+        </service>
+
+        <!-- v2.10.0 role components: DECLARED, NOT SEIZED. Each is
+             eligible for its role; enabling/defaulting is Zachary's
+             tap in Android Settings (Forge "Omni's roles" rows
+             deep-link to the exact screens). Nothing here requests
+             a role or writes a default. -->
+
+        <!-- HOME face (Nexus-face-ready minimal launcher) -->
+        <activity
+            android:name=".roles.HomeActivity"
+            android:exported="true"
+            android:label="@string/omni_home_label"
+            android:launchMode="singleTask"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- ASSIST activity (the front door of the assistant triple) -->
+        <activity
+            android:name=".door.AssistActivity"
+            android:exported="true"
+            android:label="@string/omni_assist_label"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- IME (keyboard): declared, not enabled -->
+        <service
+            android:name=".roles.OmniImeService"
+            android:exported="true"
+            android:label="@string/omni_ime_label"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+        <activity
+            android:name=".roles.ImeSettingsActivity"
+            android:exported="true"
+            android:label="@string/omni_ime_label" />
+
+        <!-- HANDS WATCH (2026-12-22): flash/watch overlay triggers.
+             Broadcast lane (rish/am) + deep-link lane (DroidPod
+             open-url). Overlay itself is TYPE_ACCESSIBILITY_OVERLAY
+             from the a11y service — no Appear-on-top grant. -->
+        <receiver
+            android:name=".hands.HandsWatchReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.hands.WATCH" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:name=".hands.HandsWatchActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity="">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="omnidevient" android:host="watch" />
+            </intent-filter>
+        </activity>
+
+        <!-- HANDS STACK (2026-12-22, non-commercial/private scope):
+             outbound relay FGS — phone dials out, no listening
+             socket — plus the paced background-display preview. -->
+        <service
+            android:name=".hands.HandsRelayService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-enabled outbound remote-control relay with persistent notification and local stop" />
+        </service>
+        <receiver
+            android:name=".hands.HandsProvisionReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.HANDS_PROVISION" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:name=".hands.HandsPreviewActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:label="Hands Preview" />
+
+        <!-- D6: gesture surface -->
+        <activity
+            android:name=".door.GestureActivity"
+            android:exported="true"
+            android:label="Omnidevient Gestures" />
+
+        <provider
+            android:name=".broker.BrokerProvider"
+            android:authorities="com.zachery.omnidevient.broker"
+            android:exported="true" />
+
+        <!-- Crown room + lending proxy (v2.9.0, Q13): the screen
+             is Zachary's; the service is bindable by any app but
+             authorizes every call against an empty-by-default
+             allowlist (see src/crown/Lending.kt). -->
+        <activity
+            android:name=".crown.CrownActivity"
+            android:exported="false"
+            android:label="Omnidevient Crown" />
+        <service
+            android:name=".crown.LendingService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.crown.LENDING" />
+            </intent-filter>
+        </service>
+
+        <!-- ML Kit (H2 OCR tier): the manifest merge a Gradle build
+             would do automatically — Firebase component registrars
+             live inside the discovery service element. Hand-merged
+             from the vendored AAR manifests (Day 3 fitting). -->
+        <service
+            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+            android:exported="false">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+        </service>
+        <provider
+            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+            android:authorities="com.zachery.omnidevient.mlkitinitprovider"
+            android:exported="false" />
+            <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true" />
+        <provider
+            android:name=".shizuku.ShizukuProvider"
+            android:authorities="com.zachery.omnidevient.shizuku"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+        <service android:name=".appfunctions.OmniAppFunctionService"
+            android:permission="android.permission.BIND_APP_FUNCTION_SERVICE"
+            android:exported="true">
+            <property android:name="android.app.appfunctions.schema"
+                android:value="app_functions_schema.xsd" />
+            <property android:name="android.app.appfunctions.v2"
+                android:value="omni_app_function_service.xml" />
+            <intent-filter>
+                <action android:name="android.app.appfunctions.AppFunctionService" />
+            </intent-filter>
+        </service>
+        <activity
+            android:name=".connections.ConnectionsActivity"
+            android:exported="true"
+            android:label="Omni Connections">
+            <intent-filter>
+                <action android:name="com.zachery.omnidevient.CONNECTIONS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name=".connections.McpBridgeService"
+            android:exported="false" />
+        <property android:name="android.app.appfunctions.app_metadata"
+            android:resource="@xml/app_metadata" />
+    </application>
+</manifest>
