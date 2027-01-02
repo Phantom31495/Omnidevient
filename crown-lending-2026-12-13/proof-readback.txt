@@ -1,0 +1,9 @@
+start
+bindService=true
+QUERY allowed=0 detail=not on the allowlist (default-deny) result=
+done=true
+User 0: admin=com.zachery.omnidevient/.admin.OmniAdminReceiver,DeviceOwner
+    versionName=2.9.0
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at java.lang.Class.getConstructor(Class.java:2484)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	at androidx.fragment.app.Fragment.instantiate(Fragment.java:672)
+12-07 11:56:50.031 15101 15101 E AndroidRuntime: 	... 52 more
